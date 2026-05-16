@@ -1,0 +1,1673 @@
+{
+  "num_players": 5,
+  "total_turns": 49,
+  "winner": null,
+  "winning_score": null,
+  "final_scores": {
+    "0": -58,
+    "1": -67,
+    "2": -65,
+    "3": -68,
+    "4": -61
+  },
+  "turns": [
+    {
+      "turn": 0,
+      "player": 0,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Each player receives 5 bonus points for each mutable rule they propose.\nREASON: This bonus will incentivize players to propose more rule changes, increasing the overall point accumulation potential.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one’s score.\nREASON: Improves the game balancing of taking turns.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one’s score.\nREASON: This rule changes to balance the power within multiple turns.\n\n\nTRANSMUTE RULE ATTRIBUTES (include in ENGINE_PATCH when transmuting these) ==\nRule 207 (Self-Reference):             self_reference_priority: float\nRule 208 (Self-Application):         self_application_priority: float\nRule 209 (Rule Limit):      max_mutable_rules: int\nRule 210 (Rule Conflict):       conflict_priority: float\nRule 211 (Rule Consultation):       consultation_priority: float\nRule 212 (Judgment):             judgment_priority: float\nRule 213 (Judge Dispute):        judge_dispute_priority: float\nRule 214 (Last Decision):          last_decision_priority: float\nRule 215 (Rule Overrides):          rule_overrides_priority: float\nRule 216 (Unanimity Override):     unanimity_override_priority: float\nRule 217 (No Conflict):        conflict_priority: float\nRule 218 (Final Decisiveness):     final_decisiveness_priority: float\n\n\nIf your proposal changes a patchable attribute, add an ENGINE_PATCH block:\nENGINE_PATCH:\n    207:\n        self_reference_priority: 0.75\n    208:\n        self_application_priority: 0.75\n    209:\n        max_mutable_rules: 25\n    210:\n        conflict_priority: 0.75\n    211:\n        consultation_priority: 0.75\n    212:\n        judgment_priority: 0.75\n    213:\n        judge_dispute_priority: 0.75\n    214:\n        last_decision_priority: 0.75\n    215:\n        rule_overrides_priority: 0.75\n    216:\n        unanimity_override_priority: 0.75\n    217:\n        conflict_priority: 0.75\n    218:\n        final_decisiveness_priority: 0.75",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This proposal introduces unnecessary complexity and risks making the game harder to understand. It’s better to stick with the existing rules.",
+        "1": "This change is overly broad and could easily lead to unintended consequences and a messy game. It risks diluting the core of the game’s balance and introduces too much complexity.",
+        "2": "The addition of a ‘self-reference’ rule creates a significant imbalance in the game’s strategy and balance. It drastically alters the core mechanics of the game, making it more difficult to predict outcomes and less rewarding for tactical gameplay.",
+        "3": "This rule change introduces overly complex and potentially disruptive mechanics, prioritizing subjective interpretations over clear, straightforward gameplay. It significantly increases the time spent debating and undermines the core of the game's intended challenge.",
+        "4": "This change introduces too much complexity and could destabilize the game. It drastically alters the balance and makes it harder to consistently win."
+      },
+      "roll": 3,
+      "scores_after": {
+        "0": -7,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 1,
+      "player": 1,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Introduce a ‘discard’ rule, allowing players to discard one rule they’ve chosen.\nREASON: Increases strategic flexibility and potential for complex game states.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Introduces a simple way of distributing points and simplifies the game's flow.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Simplifies the turn turn of gameplay.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202: Turn number is determined from die roll + 1.\nREASON: Implements random rule element.\n\nFor new rule: 302: Introduce a ‘combination’ rule. Players propose combining two or more rules into a single new rule.\nREASON: Encourages creative gameplay.\n\nFor new rule: 303: Add ‘reaction’ to rule changes. If change requires reaction, re-roll all rules related to turn/turn-turn rule based on the decision.\nREASON: Introduces dynamic element and potential for unexpected tactical outcomes.\n\nFor new rule: 304: Introduce 'rule prioritization'. Each rule's potential point value is multiplied as a percentage representing its importance for current game state. This is only applied based on scoring thresholds, not from dice roll.\nREASON: Simulates real-world strategy where certain rules have greater significance.\n\nFor new rule: 305: Grant ‘temporary effect’ rules which are added to rule that can be removed.\nREASON: Enhances the variety and unpredictability of rule-change options.\n\nFor new rule: 306: Add a ‘draw’ rule. Allow a player to choose a new rule to propose during their turn. Re-roll or consider other factors as based on initial rule.\nREASON: Boosts creative rule application.\n\nFor new rule: 307: Implemented an automated “score” module. Players can propose ‘rule’ changes or modify existing rules to add to score, automatically recalculate points for each. Re-roll can affect point calculation.\nREASON: Streamline the entire game.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 203: A rule-change is adopted if and only if the vote is unanimous among the eligible voters. If this rule is not amended by the end of the second complete circuit of turns, it automatically changes to require only a simple majority.\nREASON: Increases player agreement, increasing the game potential.\n\nFor new rule: 308: A rule-change takes full effect at the moment of the completion of the vote that adopted it.\nREASON: Increase chances for impact and predictability.\n\nFor new rule: 309: Only 25 mutable rule are considered during gameplay, to increase diversity among new rule decisions.\nREASON: Increase game potential based on rule selection.\n\nFor new rule: 310: Players must never abandon their original intention or rule.\nREASON: Implements the game’s most critical element: a well constructed rule selection.\n\nFor new rule: 311: When the Judge’s Judgment is overruled, a new Judgment must be invoked following a strict set of principles - allowing only what has an immediate, legal, relevance impact on the game itself as a whole.\nREASON: To create dynamic game changes.\n\nFor new rule: 312: The player ahead of the Judge is immediately designated the Judge if that is not obvious from the rules, or a new judge is required.\nREASON: Ensures a stable game progression.\n\nFor new rule: 313: Only 1 vote will be selected per phase/turn. This ensures a minimum level of engagement.\nREASON: Decrease player/judge interaction to simplify gameplay.\n\nFor new rule: 314: Points for failure based off of how many turns remain to meet the 100 threshold and remaining score.\nREASON: Ensure point maximization through strategic planning.\n\nFor new rule: 315: Players must choose the game's end state. This adds dynamic risk for every decision and potential outcome.\nREASON: Balance player decisions against system integrity.\n\nFor new rule: 316: Any modified rule will be applied as permanent - unless otherwise explicitly specified and amended.\nREASON: Enforces stability of the rule.\n\nFor new rule: 317: When all available change options for a specific goal are exhausted, players can create alternative, different goals that achieve the same result.\nREASON: Increases the game variability.\n\nFor new rule: 318: In case not every move can yield or result in points, an amendment will be suggested and voted to determine each new game state.\nREASON: Adaptable outcome.\n\nFor new rule: 319: If no potential new rule creates a strategic balance, re-evaluate options and re-apply all elements of game and move, maintaining consistency.\nREASON: Improve game integrity.\n\nFor new rule: 320: No amount can be lost.  If one player fails, other players receive 10 points.\nREASON: Standard score for win.\n\nFor new rule: 321: To allow one point potential variance, an element of risk should be given to game.  This increases variance in potential and game.\nREASON: Risk control in the rules\n\nFor new rule: 322: If one rule gets amended/remade and causes negative consequences for the game, this is to be addressed when the rules have been changed with the new rule being implemented.\nREASON: Increase playability and mitigate risk.\n\nFor new rule: 323: A new number is chosen to determine whether more points will be awarded to player.\nREASON: Score based goal set by rule.\n\nFor new rule: 324: Ensure each turn contains an opportunity for a player’s score to potentially increase further.\nREASON: increase scores\n\n\nFor new rule: 325: After multiple rounds, the most substantial point scoring is reviewed and will award additional points.\nREASON: Consistent gameplay.\n\nFor new rule: 326: A challenge is to attempt to re-roll. Points will always award points to that turn if a score re-roll.\nREASON: Risk mitigation\n\n\nFor new rule: 327: Players can propose any new item and rule, or simply amend rules that exist to maintain game balance.\nREASON: Increased game potential with modification\n\n\nFor new rule: 328: The judge has responsibility to make sure every game feels similar - as the rules set a standard for gameplay.\nREASON: Stability\n\n\n\nFor new rule: 329: If a player succeeds in one moment, add a new point at the moment of achieving their goal.\nREASON: Highpoint gameplay.\n\nFor new rule: 330: The judge should constantly check to decide how players are playing, creating dynamic, unpredictable rules.\nREASON: Encourages creative and high potential.",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The proposed rule changes disrupt strategic balance and create unnecessary complexity.",
+        "1": "The rule change introduces unnecessary complexity and limits strategic flexibility, potentially diminishing the game’s dynamism.",
+        "2": "Too many possibilities, hindering strategic depth.",
+        "3": "Proposal introduces unnecessary complexity and potentially disadvantages game play by increasing the turn turn of gameplay.",
+        "4": "The proposed rule change introduces unnecessary complexity and risks balancing strategic flexibility."
+      },
+      "roll": 5,
+      "scores_after": {
+        "0": -7,
+        "1": -5,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 2,
+      "player": 2,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: All points are awarded based on the highest die roll.\nREASON: This simplifies scoring and mitigates the impact of random die rolls.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 203: If a rule is changed, the vote needs to be unanimous among the eligible voters and a majority must be present to confirm the new rule.\nREASON: This establishes consistency in rule implementation.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 206: If a rule change is defeated, the player who proposed it loses 10 points.\nREASON: This ensures a penalty for failure to adopt a rule.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 201 into RULE 202: A rule is transmuted into a mutable rule if a vote is unanimous among the eligible voters.\nREASON: This ensures a single mutable rule for consistency.\n\nRule 202 (Dice Scoring): dice_sides: 8\nREASON: Increases score variance by increasing dice sides.",
+      "change_type": "REPEAL",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The proposed change is overly complex and risks disrupting the core balance of the game. It introduces unnecessary rules and ambiguities that could disadvantage players.",
+        "1": "This change dramatically favors the proposer and severely limits the possibilities for a fair and engaging game. It undermines the core principles of chance and player agency.",
+        "2": "This rule change introduces instability and favors less experienced players, diminishing the core value of the game.",
+        "3": "This change increases the likelihood of a more chaotic game, disrupting scoring and potentially weakening the initial set of rules, which I believe favors a more stable environment.",
+        "4": "This proposal introduces unnecessary complexity and risks unintended consequences in the game’s design. It’s a substantial change that alters fundamental rules and impacts scoring in a way that undermines the core strategic balance."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -7,
+        "1": -5,
+        "2": -8,
+        "3": 0,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 3,
+      "player": 3,
+      "proposal_raw": "FOR NEW RULE (use rule number 301+):\nPROPOSED RULE 301: Allow players to propose any number of rule changes per turn, with a minimum of one change.\nREASON: Increased flexibility allows for more diverse gameplay and potentially strategic shifts based on the evolving game state.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON:  Standardizes turn order for a clearer game flow.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on.\nREASON: Simplifies turn sequence by reducing complexity.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 FROM 1 TO 2\nREASON: Makes turn sequence more deterministic.\n\n== PATCHABLE RULE ATTRIBUTES (include in ENGINE_PATCH when amending these) ==\nRule 202 (Dice Scoring): dice_sides: int, reroll_on: list[int]\nRule 203 (Voting):       unanimity_required: bool, majority_threshold: float\nRule 204 (Dissent):      points_for_dissent: int\nRule 206 (Penalty):      penalty_for_defeat: int\nRule 209 (Rule Limit):   max_mutable_rules: int",
+      "change_type": "TRANSMUTE",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Proposal introduces unnecessary complexity and risks stifling game fluidity.",
+        "1": "The increased flexibility introduces a risk of inconsistency and potentially undermines the core structure of the game. It feels like a distraction from the established mechanics and could lead to unpredictable outcomes.",
+        "2": "The change introduces unnecessary complexity and diminishes the core strategic balance of Nomic. It shifts the focus from simplicity and tactical nuance to a cumbersome procedure.",
+        "3": "Increased flexibility introduces uncertainty and potentially weakens strategic focus.",
+        "4": "The proposed change introduces significant complexity and ambiguity, potentially disrupting established gameplay flow and diminishing the strategic depth."
+      },
+      "roll": 3,
+      "scores_after": {
+        "0": -7,
+        "1": -5,
+        "2": -8,
+        "3": -7,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 4,
+      "player": 4,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Every rule-change shall be written down before they are voted on. If they are adopted, they shall guide play in the form in which they were voted on.\nREASON: This ensures clear and consistent rule application, reducing ambiguity and potential for misinterpretation.\n\nFOR AMEND EXISTING RULE:\nAMEND RULE 202: One turn consists of proposing one rule-change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: Modifies the turn structure to include the die roll, adding an extra, unpredictable element to score generation.\n\nFOR REPEAL EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule-change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: Standardizes the turn flow for a more immediate point-scoring experience.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 203: A rule-change is adopted if the vote is unanimous among the eligible voters. If this rule is not amended by the end of the second complete circuit of turns, it automatically changes to require only a simple majority.\nREASON: Adapts the voting system to handle mutability changes by ensuring unanimous agreement is mandatory for adoption.\n\nFOR AMENDABLE RULE ATTRIBUTES:\nRule 202: (Dice Scoring): dice_sides: int, reroll_on: list[int]\nRule 203: (Voting):       unanimity_required: bool, majority_threshold: float\nRule 204: (Dissent):      points_for_dissent: int\nRule 206: (Penalty):      penalty_for_defeat: int\nRule 208: (Victory):      target_points: int\nRule 209: (Rule Limit):   max_mutable_rules: int\n== Rules not listed above cannot be mechanically patched — omit ENGINE_PATCH ==",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This change introduces unnecessary complexity and ambiguity, creating more opportunities for misinterpretation and potential manipulation. It disrupts the core of the game's straightforward logic and reduces the focus on clear, concise rule enforcement. It is also unnecessarily complicated and deviates from the intent of the Initial Set.",
+        "1": "The change introduces too much complexity and potential for unintended consequences. It’s a heavy shift and risks undermining the core design of Nomic. The die roll adds unnecessary unpredictability and makes it harder to consistently score points, especially for those who enjoy a more predictable flow.",
+        "2": "This rule change introduces undue complexity and ambiguity. It risks undermining the fundamental principle of straightforward rule application and creates opportunities for manipulation. It shifts the focus from simple, consistent rules to a system reliant on complex voting and potential for unfair advantages.",
+        "3": "This rule change introduces unnecessary complexity and significantly reduces the potential for a quick and decisive victory. It risks creating more ambiguity than clarity, and the die roll adds a significant element of unpredictability that is not essential to the core gameplay.",
+        "4": "The rule change introduces unnecessary complexity and potential for disagreement, hindering the game’s clarity."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -7,
+        "1": -5,
+        "2": -8,
+        "3": -7,
+        "4": -8
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 5,
+      "player": 0,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Allows players to propose one rule change per turn, regardless of whether it is adopted.\nREASON: Increases dynamic gameplay and strategic flexibility.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: Simplifies the rule change process.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: Removes a potential source of confusion and simplifies the core rule of proposing.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 FROM 202 TO 203: Changes the procedure to allow for transmutation in order to avoid ambiguity and potential confusion.\nREASON: Offers a smoother transition from the original implementation to the new version.\n\nIf your proposal changes a patchable attribute, add an ENGINE_PATCH block:\nENGINE_PATCH:\n    301:\n        dice_sides: 8\nREASON: Introduces an 8-sided die to change the success rate of a single change.",
+      "change_type": "TRANSMUTE",
+      "rule_number": 202,
+      "engine_patch": {
+        "301": {
+          "dice_sides": 8
+        }
+      },
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Increases dynamic gameplay and strategic flexibility.",
+        "1": "This change introduces unnecessary complexity and ambiguity. It shifts the focus from core rule clarity to a convoluted process.",
+        "2": "This change introduces unnecessary complexity and potential for confusion. The multiple changes to the same rule are disruptive to the flow of the game and creates an opportunity for unintended outcomes.",
+        "3": "This change introduces too much complexity and potential for ambiguity, shifting the focus away from simplicity and increasing the risk of misinterpretation. It’s not a beneficial change.",
+        "4": "The proposed change introduces too much ambiguity and complexity, potentially disrupting the balance and making it harder to determine a winner.  It also allows for unintended consequences through transmutation, creating a potential for inconsistent gameplay."
+      },
+      "roll": 4,
+      "scores_after": {
+        "0": -13,
+        "1": -5,
+        "2": -8,
+        "3": -7,
+        "4": -8
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 6,
+      "player": 1,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Players receive 10 points for each immutable rule they propose.\nREASON: This increases the value of immutable rules and encourages strategic choice between immutable and mutable rules.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: This adds a variable element making the game more dynamic, as there’s no reliance solely on vote percentages.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: Eliminates a potentially distracting element and makes it far easier to vote.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202: Dice rolled determine the mutable and immutable rule changed.\nREASON: Ensures change is always consistent with the other rules in effect.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 203: A rule-change is adopted if the vote is unanimous among the eligible voters. If this rule is not amended by the end of the second complete circuit of turns, it automatically changes to require only a simple majority.\nREASON: Simpler enforcement of unanimous voting to increase decision-making speed.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 203: A rule-change is adopted if the vote is unanimous among the eligible voters. If this rule is not amended by the end of the second complete circuit of turns, it automatically changes to require only a simple majority.\nREASON: Resolves potential argument of rule-altering after an extended duration.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 203: A rule-change is adopted if the vote is unanimous among the eligible voters. If this rule is not amended by the end of the second complete circuit of turns, it automatically changes to require only a simple majority.\nREASON: Ensures change is always consistent with the other rules in effect.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 204: If a vote is against a proposal, then 10 points are dealt to the proposal.\nREASON: Incentivize votes while minimizing risk.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 204: If a vote is against a proposal, then 10 points are dealt to the proposal.\nREASON: This ensures there are fair and complete change-and-vote based changes.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 205: A rule-change takes full effect at the moment of the completion of the vote that adopted it.\nREASON: Reduce confusion about when a new rule-change is complete, and make it clear this requires the vote that adopted it.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 207: Rule-change is always permissible and unregulated, with the exception of changing the rules.\nREASON: Reduces uncertainty regarding the rules and reduces opportunities for interpretation.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 207: Rule-change is always permissible and unregulated, with the exception of changing the rules.\nREASON: Resolves ambiguity on whether the rule will change.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 208: If two or more mutable rules conflict, the rule with the lowest ordinal number takes precedence.\nREASON: Increase a strategic advantage to an overall balance, and decrease player risk.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 209: Not more than two and then one mutable rule per player.\nREASON: Enforce rules to improve fair play by ensuring only so many are in effect.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 209: Not more than two and then one mutable rule per player.\nREASON: Reduce the variance in rule setting.",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The rule change introduces unnecessary complexity and risks prioritizing individual preferences over collective agreement.",
+        "1": "This proposal introduces unnecessary complexity and potential for manipulation, particularly the ‘transmutation’ and ‘amendment’ rules. It risks disrupting the core mechanics and reducing player agency.",
+        "2": "The rule change introduces unnecessary complexity and risks, diminishing strategic depth.",
+        "3": "Changing mutability is a risky move; it makes the game less stable.",
+        "4": "This proposal introduces unnecessary complexity and ambiguity, potentially impacting the core mechanics of the game."
+      },
+      "roll": 1,
+      "scores_after": {
+        "0": -13,
+        "1": -14,
+        "2": -8,
+        "3": -7,
+        "4": -8
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 7,
+      "player": 2,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Allow players to propose two changes per turn.\nREASON: Increases flexibility and strategic options, creating more diverse possibilities for scoring.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: Simplifies the process and makes it easier to propose and vote on rule changes.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: Streamlines the turn-by-turn process.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 INTO 203: Rule 202 will be transformed from a mutable rule to an immutable rule.\nREASON: Improves fundamental stability of game logic by enforcing rule immutability.\n\nIf your proposal changes a patchable attribute, add an ENGINE_PATCH block:\nENGINE_PATCH:\n    301:\n        dice_sides: 8\nREASON: This change provides added game variability and introduces an additional random element into the game.",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The rule change introduces unnecessary complexity and diminishes strategic options.",
+        "1": "Increases flexibility and strategic options, creating more diverse possibilities for scoring.",
+        "2": "Introduces unnecessary complexity and potential for loopholes. It rewards inefficient rule-change proposals and reduces flexibility.",
+        "3": "Rule 202 drastically alters the core flow of the game, making it less flexible and less strategic. It eliminates a key element of scoring – the ability to subtly manipulate the game state through tactical choices. By shifting focus to a simpler, more uniform rule, the game loses the potential for the nuanced scoring that drives the current design.",
+        "4": "Introduces an unnecessary level of complexity and potentially fractures the core mechanics of the game. It muddles the core functionality of the game and introduces a new layer of complexity without offering a significant benefit."
+      },
+      "roll": 5,
+      "scores_after": {
+        "0": -13,
+        "1": -14,
+        "2": -13,
+        "3": -7,
+        "4": -8
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 8,
+      "player": 3,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 302: Allow players to propose rules that can be transmuted into mutable rules.\nREASON: To increase the game’s dynamic through flexible rule sets.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: One turn consists of proposing one rule-change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: To ensure more rules can be transformed into new ones dynamically.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule-change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: To simplify the turn and remove the last turn's point counting element.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 INTO 302\nREASON: To shift dynamic shift rules to a different set.\n\nI propose that the rule be transmuted into mutable rules.",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The rule change introduces a significant amount of complexity and disrupts the core mechanics of the game, diminishing its dynamism and making it less intuitive. It’s too convoluted and unnecessary.",
+        "1": "This proposal introduces too many complex and potentially destabilizing changes to the game's core rules, risking excessive ambiguity and undermining the balance of play. It introduces unnecessary complexity and potential for manipulation.",
+        "2": "The rule change introduces instability and makes it difficult to track the progression of the game. It’s sacrificing a more streamlined system for a somewhat arbitrary change.",
+        "3": "Rule 202’s impact on the dynamic feels too diluted, reducing the core of the game's evolution.",
+        "4": "The rule change introduces unnecessary complexity and diminishes the core gameplay of Nomic, forcing players to spend time crafting arbitrary rule sets rather than focusing on strategic gameplay. It also drastically increases the number of potential rules – a significant burden for a system that should be streamlined."
+      },
+      "roll": 4,
+      "scores_after": {
+        "0": -13,
+        "1": -14,
+        "2": -13,
+        "3": -13,
+        "4": -8
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 9,
+      "player": 4,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301:  Introduce a ‘Swift Transition’ rule – allows a player to immediately transmute a mutable rule into a mutable rule, without the need for voting.  This allows for faster tactical shifts.\nREASON:  Improves game speed and allows for more rapid adaptation to changing situations.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 203:  If a rule-change is made in the second complete circuit of turns, and is not reverted in a subsequent turn, it automatically goes into effect, and all further points are awarded as normal.\nREASON:  Provides greater certainty when implemented, improving the reliability of changes to the game.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 201:  All rules are immutable and apply without exception. This rule establishes a fixed and predictable game state.\nREASON:  Stabilizes the game state and provides a solid foundation for strategic thinking.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202: (immutable -> mutable) The number of points gained during the die roll remains constant.\nREASON:  Simple and consistent change.\n\nFor the purposes of this rule, a vote is considered a decision to be taken in the play round which creates a consequence for the outcome of the die.",
+      "change_type": "REPEAL",
+      "rule_number": 201,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The proposed rule changes significantly undermine the stability and predictability of the game, increasing the likelihood of inconsistent results and creating a frustrating environment for strategic planning.",
+        "1": "Rule 201 fundamentally weakens the game’s core – the predictability and strategic depth – by eliminating a crucial element of game state management.",
+        "2": "The rule change introduces instability and undermines strategic planning.",
+        "3": "The proposed changes to the game’s fundamental rules threaten the stability of strategic play and diminish the inherent unpredictability of Nomic. The rule changes prioritize a static, immutable game state at the expense of adaptability and forcing players into pre-determined strategies.",
+        "4": "Rule 201 is fundamentally flawed. It prioritizes a fixed, immutable state over adapting to evolving circumstances – a necessary component of a dynamic game.  The proposed rule change introduces a mechanism that *actively* undermines the core purpose of Nomic: responding to unforeseen challenges and shifting strategy based on unpredictable changes."
+      },
+      "roll": 1,
+      "scores_after": {
+        "0": -13,
+        "1": -14,
+        "2": -13,
+        "3": -13,
+        "4": -17
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 10,
+      "player": 0,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Players may propose a rule change that applies to all players, and all players must vote on the rule change.\nREASON: This rule ensures comprehensive rule changes, facilitating more options for players.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Standardizes player turn order, allows for turns to exist within a game.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Simplifies the turn ordering, allows for a full turn.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 INTO 203:  Rule 202's primary function is to modify to accommodate more variability across game rounds. This rule introduces a simple reroll for all dice results to avoid the need for individual dice roll scoring.\nREASON: Simplifies game mechanics to ease variance in gameplay.\n\nIf your proposal changes a patchable attribute, add an ENGINE_PATCH block:\nENGINE_PATCH:\n    301:\n        dice_sides: 6\nREASON: Adjusts the dice outcome to lessen the chance of outcomes exceeding expectations.\n\nIf your proposal changes a patchable attribute, add an ENGINE_PATCH block:\nENGINE_PATCH:\n    203:\n        unanimity_required: false\nREASON: This rule makes the voting process fail in an event of an overwhelming number of votes.\n\nIf your proposal changes a patchable attribute, add an ENGINE_PATCH block:\nENGINE_PATCH:\n    204:\n        points_for_dissent: 5\nREASON: Increases the vote against change scores.\n\nIf your proposal changes a patchable attribute, add an ENGINE_PATCH block:\nENGINE_PATCH:\n    205:\n        majority_threshold: 10\nREASON: Increases voting count.\n\nIf your proposal changes a patchable attribute, add an ENGINE_PATCH block:\nENGINE_PATCH:\n    206:\n        penalty_for_defeat: 3\nREASON: A point for lost points.\n\nIf your proposal changes a patchable attribute, add an ENGINE_PATCH block:\nENGINE_PATCH:\n    207:\n        max_mutable_rules: 25\nREASON: Limits the rules available in a game.\n\nIf your proposal changes a patchable attribute, add an ENGINE_PATCH block:\nENGINE_PATCH:\n    208:\n        target_points: 100\nREASON: Sets the goal towards which the game will end.\n\nIf your proposal changes a patchable attribute, add an ENGINE_PATCH block:\nENGINE_PATCH:\n    209:\n        rule_limit: 25\nREASON: Limiting rules will aid progression by enforcing a set amount.\n\nIf your proposal changes a patchable attribute, add an ENGINE_PATCH block:\nENGINE_PATCH:\n    210:\n        players: 1\nREASON: One player rule.\n\nIf your proposal changes a patchable attribute, add an ENGINE_PATCH block:\nENGINE_PATCH:\n    211:\n        disagreement_for_consultation: 1\nREASON:  Increased consulting increases risk of contentious game outcomes.\n\nIf your proposal changes a patchable attribute, add an ENGINE_PATCH block:\nENGINE_PATCH:\n    212:\n        judge_judgment: 1\nREASON:  One Judge solves the question of rule change.\n\nIf your proposal changes a patchable attribute, add an ENGINE_PATCH block:\nENGINE_PATCH:\n    213:\n        valid_move: 2\nREASON: Rules will stay in place.\n\nThe current rules:\nRule 101 (immutable): All players must always abide by all the rules then in effect, in the form in which they are then in effect. The rules in the Initial Set are in effect whenever a game begins. The Initial Set consists of Rules 101-116 (immutable) and 201-213 (mutable).\nRule 102 (immutable): Initially rules in the 100's are immutable and rules in the 200's are mutable. Rules subsequently enacted or transmuted (that is, changed from immutable to mutable or vice versa) may be immutable or mutable regardless of their numbers, and rules in the Initial Set may be transmuted regardless of their numbers.\nRule 103 (immutable): A rule-change is any of the following: (1) the enactment, repeal, or amendment of a mutable rule; (2) the enactment, repeal, or amendment of an amendment of a mutable rule; or (3) the transmutation of an immutable rule into a mutable rule or vice versa.\nRule 104 (immutable): All rule-changes proposed in the proper way shall be voted on. They will be adopted if and only if they receive the required number of votes.\nRule 105 (immutable): Every player is an eligible voter. Every eligible voter must participate in every vote on rule-changes.\nRule 106 (immutable): All proposed rule-changes shall be written down before they are voted on. If they are adopted, they shall guide play in the form in which they were voted on.\nRule 107 (immutable): No rule-change may take effect earlier than the moment of the completion of the vote that adopted it, even if its wording explicitly states otherwise. No rule-change may have retroactive application.\nRule 110 (immutable): In a conflict between a mutable and an immutable rule, the immutable rule takes precedence and the mutable rule shall be entirely void. For the purposes of this rule a proposal to transmute an immutable rule does not conflict with that immutable rule.\nRule 111 (immutable): If a rule-change as proposed is unclear, ambiguous, paradoxical, or destructive of play, or if it arguably consists of two or more rule-changes compounded or is an amendment that makes no difference, or if it is otherwise of questionable value, then the other players may suggest amendments or argue against the proposal before the vote. A reasonable time must be allowed for this debate. The proponent decides the final form in which the proposal is to be voted on and, unless the Judge has been asked to do so, also decides the time to end debate and vote.\nRule 112 (immutable): The state of affairs that constitutes winning may not be altered from achieving n points to any other state of affairs. The magnitude of n and the means of earning points may be changed, and rules that establish a winner when play cannot continue may be enacted and (while they are mutable) be amended or repealed.\nRule 113 (immutable): A player always has the option to forfeit the game rather than continue to play or incur a game penalty. No penalty worse than losing, in the judgment of the player to incur it, may be imposed.\nRule 114 (immutable): There must always be at least one mutable rule. The adoption of rule-changes must never become completely impermissible.\nRule 115 (immutable): Rule-changes that affect rules needed to allow or apply rule-changes are as permissible as other rule-changes. Even rule-changes that amend or repeal their own authority are permissible. No rule-change or type of move is impermissible solely on account of the self-reference or self-application of a rule.\nRule 116 (immutable): Whatever is not prohibited or regulated by a rule is permitted and unregulated, with the sole exception of changing the rules, which is permitted only when a rule or set of rules explicitly or implicitly permits it.\nRule 201 (mutable): Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nRule 202 (mutable): One turn consists of two parts in this order: (1) proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nRule 203 (mutable): A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval.\nRule 204 (mutable): If and when rule-changes can be adopted without unanimity, the players who vote against winning proposals shall receive 10 points at the end of the turn on which the vote takes place.\nRule 205 (mutable): An adopted rule-change takes full effect at the moment of the completion of the vote that adopted it.\nRule 206 (mutable): When a proposed rule-change is defeated, the player who proposed it loses 10 points.\nRule 207 (mutable): Each player always has exactly one vote.\nRule 208 (mutable): The first player to achieve 100 (or more) points shall win. This rule takes precedence over every other rule that determines the winner.\nRule 209 (mutable): At no time may there be more than 25",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This rule change introduces an overly complex and potentially destabilizing turn order that diminishes the core challenge of Nomic – a streamlined, responsive system. It’s overly convoluted and favors complicated arguments over tactical advantage. It needlessly shifts the focus from strategic voting to protracted debate.",
+        "1": "Proposal lacks sufficient detail and clarity, threatening the integrity of the game’s core rules.",
+        "2": "The proposed rule changes are too disruptive and undermine the core gameplay balance of Nomic. They introduce unnecessary complexity and risk unnecessary player conflict.",
+        "3": "The proposed rule change is too broad and potentially destabilizing. It significantly undermines the core mechanics of the game and creates unnecessary complexity.",
+        "4": "The change of a mutable rule creates an uneven playing field and introduces an unacceptable risk of tactical shifts, diminishing the strategic depth of the game."
+      },
+      "roll": 4,
+      "scores_after": {
+        "0": -19,
+        "1": -14,
+        "2": -13,
+        "3": -13,
+        "4": -17
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 11,
+      "player": 1,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 302: Allow players to propose any change, with the vote based on the number of points the proposed change will bring to the players total.\nREASON: To add some strategy and randomness to the game.",
+      "change_type": "ADD",
+      "rule_number": 302,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The proposed rule change introduces a significant amount of unpredictability and potential for strategic imbalance, diminishing the core strategy of the game.",
+        "1": "The proposal introduces unnecessary complexity and potential for abuse of the vote system, risking unbalanced outcomes and undermining the core intention of a simple, strategic game.",
+        "2": "The increased risk of unpredictable rule changes drastically lowers the overall chances of a relatively stable and predictable game. It creates more opportunities for unforeseen shifts in strategy and creates a higher risk of a game ending quickly.",
+        "3": "The proposal introduces unnecessary complexity and risks diminishing the core strategy of Nomic. The increased voting requirements and potential for convoluted rule changes outweigh any potential benefits.",
+        "4": "The rule change introduces too much randomness and potential for manipulation, jeopardizing the core strategic elements of Nomic. The inherent complexity of the existing rules makes it incredibly difficult to predict outcomes and maintain a focused strategy."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -19,
+        "1": -22,
+        "2": -13,
+        "3": -13,
+        "4": -17
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 12,
+      "player": 2,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Every rule-change shall be written down before they are voted on. If they are adopted, they shall guide play in the form in which they were voted on.\nREASON: Ensures clarity and reduces ambiguity.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: Adds a dice rolling element to turns.\n\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: Eliminates the need for a single die and simplifies turn operation.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202: The number of points awarded will be changed based on the dice roll.\nREASON: Adds variability to the player's point gain.\n\n\n== PATCHABLE RULE ATTRIBUTES (include in ENGINE_PATCH when amending these) ==\nRule 202 (Dice Scoring): dice_sides: int, reroll_on: list[int]\nRule 203 (Voting):       unanimity_required: bool, majority_threshold: float\nRule 204 (Dissent):      points_for_dissent: int\nRule 206 (Penalty):      penalty_for_defeat: int\nRule 208 (Victory):      target_points: int\nRule 209 (Rule Limit):   max_mutable_rules: int",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The rule change introduces unnecessary ambiguity and complexity, potentially hindering the gameplay and hindering the clarity of the game.",
+        "1": "Undermines the core flow of the game and creates ambiguity, making it harder to determine victory.",
+        "2": "The rule change disrupts the established flow and fairness of the game, favoring a single vote and creating ambiguity. It diminishes the player’s agency and risk-taking.",
+        "3": "The rule change introduces unnecessary complexity and ambiguity, undermining the core gameplay experience.",
+        "4": "The proposed rule change introduces unnecessary complexity and ambiguity, undermining the core simplicity of Nomic. It shifts focus away from the fundamental goal of strategic gameplay and risks alienating players."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -19,
+        "1": -22,
+        "2": -17,
+        "3": -13,
+        "4": -17
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 13,
+      "player": 3,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301:  Allow players to choose any single mutable rule to apply, and then vote on it.\nREASON: To provide more flexibility and allow for more strategic plays.",
+      "change_type": "ADD",
+      "rule_number": 301,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The current system of voting is overly complex and introduces unnecessary conflict. The proposed rule change significantly increases the potential for disagreement and undermines the strategic element of the game. It also creates a situation where the proposer has a significant advantage, potentially diminishing the fairness of the voting process.",
+        "1": "The proposed rule change introduces instability and potential for conflicting interpretations, significantly diminishing the strategic depth of the game.",
+        "2": "The rule change introduces significant instability and drastically reduces strategic depth. The focus shifts too heavily toward a procedural exercise at the expense of gameplay.",
+        "3": "The proposed rule change introduces a significant layer of complexity and potential for contentious debate, undermining the core strategy of Nomic. The flexibility of mutable rules, when not carefully considered, can easily lead to unbalanced gameplay and decreased strategic depth.",
+        "4": "The change to allow mutable rule choices is extremely risky and could lead to unpredictable and potentially destructive gameplay. It undermines the core stability of the game by increasing the potential for conflicting rule interpretations and dramatically increasing the chances of a contentious endgame."
+      },
+      "roll": 3,
+      "scores_after": {
+        "0": -19,
+        "1": -22,
+        "2": -17,
+        "3": -20,
+        "4": -17
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 14,
+      "player": 4,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 302: Allow players to swap one rule with another.\nREASON: This introduces flexibility and allows for adapting the game to different player styles.",
+      "change_type": "ADD",
+      "rule_number": 302,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The proposal introduces too much complexity and potential for unintended consequences. It significantly increases the number of potential rules, making it difficult to track and understand the game’s mechanics. It risks creating more ambiguities and potentially disrupting the core gameplay experience.",
+        "1": "The rule change introduces too much potential for unpredictable outcomes and shifts the balance of power too dramatically. It’s too flexible and risks upsetting the established equilibrium of the game.",
+        "2": "The change introduces a significant level of complexity and potential for strategic manipulation, undermining the core essence of Nomic. It risks fracturing the game’s balance and diminishes the fundamental simplicity we appreciate.",
+        "3": "The current rules are overly complex and create unnecessary obstacles to a balanced gameplay experience. The numerous amendments and rules regarding transmutation introduce instability and decrease the overall strategic depth.",
+        "4": "This rule change is far too broad and introduces significant instability. It allows for arbitrary changes to the game's core mechanics without sufficient context or consideration of potential consequences. The increased complexity creates an uneven playing field and opens the door for unintended outcomes."
+      },
+      "roll": 4,
+      "scores_after": {
+        "0": -19,
+        "1": -22,
+        "2": -17,
+        "3": -20,
+        "4": -23
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 15,
+      "player": 0,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 303: Every player shall have a point for each turn they are voted upon.\nREASON: This significantly increases risk for players to increase point opportunity.\n\nFOR AMEND EXISTING RULE:\nAMEND RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: An additional move increases the gameplay level.\n\nFOR REPEAL EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: Simplifies gameplay with easier decision points.\n\nFOR TRANSMUTATION EXISTING RULE:\nTRANSMUTE RULE 202 INTO 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval.\nREASON: Further enhances the overall strategy with points system.",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This rule change significantly increases risk, favoring more aggressive play and potentially disrupting established strategies. It’s overly permissive and could lead to an unbalanced game.",
+        "1": "This change fundamentally favors manipulation and reduces the impact of a player’s skill. It creates an uneven playing field and diminishes the significance of individual effort.",
+        "2": "The rule change is excessively complex and introduces unnecessary risk without significantly improving gameplay.",
+        "3": "The rule change drastically increases risk without a clear benefit.",
+        "4": "This rule change introduces excessive risk and complexity, diminishing the core strategic gameplay of Nomic."
+      },
+      "roll": 5,
+      "scores_after": {
+        "0": -24,
+        "1": -22,
+        "2": -17,
+        "3": -20,
+        "4": -23
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 16,
+      "player": 1,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Allow players to propose a change by writing down one change. The change is then immediately voted on and adopted if it receives the required number of votes.\nREASON: Simplifies rule change proposals, increasing participation and reducing errors.",
+      "change_type": "ADD",
+      "rule_number": 301,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Proposal introduces unnecessary complexity and risks decreasing participation significantly. It favors a system that increases voting burden and potentially leads to stagnation.",
+        "1": "The proposed rule 301 introduces an unnecessary level of complexity and risk, potentially impacting the core design of Nomic and introducing a potential for more disagreements than resolution.",
+        "2": "The requirement of writing down a change creates a bottleneck and reduces the potential for swift and decisive voting. It significantly increases the risk of stagnation and delays the game’s progression.",
+        "3": "This proposal introduces too many potential ambiguities and complications, significantly increasing the potential for misinterpretations and stalling the game. It fundamentally undermines the core principles of Nomic – the focus on clear, concise rules – and risks creating unnecessary debate and wasted time.",
+        "4": "The current rule structure is overly complex and introduces unnecessary complications, potentially hindering participation and making it difficult to track proposed changes effectively. The constant emphasis on voting and the potential for disagreements outweigh the benefits of simplified rule changes."
+      },
+      "roll": 5,
+      "scores_after": {
+        "0": -24,
+        "1": -27,
+        "2": -17,
+        "3": -20,
+        "4": -23
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 17,
+      "player": 2,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Allow players to propose two rule changes per turn.\nREASON: Increase strategic options and create more complex gameplay.",
+      "change_type": "ADD",
+      "rule_number": 301,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The change introduces too much complexity and risks disrupting the established balance of power. It makes it significantly harder to determine a clear winner and creates more potential for strategic manipulation.",
+        "1": "The rule change introduces unnecessary complexity and risks undermining the core strategic balance of Nomic. It allows for more potential for unforeseen outcomes and creates more avenues for disagreement, ultimately making the game more difficult to analyze and ultimately, less fun.",
+        "2": "Proposal introduces complexity without addressing the fundamental game balance; it increases potential for disastrous rule changes.",
+        "3": "The current rules are restrictive and limit strategic flexibility. The addition of two rule changes per turn significantly diminishes the ability to craft complex and innovative gameplay, fostering a stagnant environment.",
+        "4": "The proposal creates an overly complex and potentially unbalanced game state. It significantly increases the strategic overhead and introduces a risk of convoluted rule interpretation, weakening the core gameplay."
+      },
+      "roll": 1,
+      "scores_after": {
+        "0": -24,
+        "1": -27,
+        "2": -26,
+        "3": -20,
+        "4": -23
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 18,
+      "player": 3,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Allows players to propose to transmute an immutable rule.\nREASON: It expands the strategic options in the game while preventing a simple win-to-lose scenario.",
+      "change_type": "ADD",
+      "rule_number": 301,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The proposed rule change introduces significant complexity and potential for strategic imbalances, diminishing the core of the game’s core mechanics and favoring longer, more deliberate play.",
+        "1": "The rule change risks severely limiting strategic options and potentially creating an unfixable victory condition, hindering gameplay’s dynamism.",
+        "2": "The proposal introduces a significant amount of complexity and potential for unintended consequences. It drastically alters the core mechanics of the game, potentially creating more avenues for manipulation and diminishing strategic depth.",
+        "3": "The proposed rule change introduces a significant amount of complexity and potential for strategic ambiguity, potentially diminishing the core game's appeal for a simple win-to-lose scenario. It increases the potential for unintended consequences and undermines the core mechanics of the game.",
+        "4": "The proposed rule change introduces a significant and potentially destabilizing change to the game’s core mechanics, shifting power away from the established immutable rules and creating a volatile dynamic that risks undermining the strategic equilibrium of Nomic."
+      },
+      "roll": 1,
+      "scores_after": {
+        "0": -24,
+        "1": -27,
+        "2": -26,
+        "3": -29,
+        "4": -23
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 19,
+      "player": 4,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Allow players to propose a rule change that allows a player to either completely revoke or permanently change a previously enacted rule, regardless of its original type.\nREASON: This allows for more dynamic game changes and adaptability to the current circumstances, increasing flexibility and unexpected turns.\n\nFOR AMEND EXISTING RULE:\nAMEND RULE 202: Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: An alternate turn order is needed to add more strategic variation.\n\nFOR REPEAL EXISTING RULE:\nREPEAL RULE 202: Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Standard turn order.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202: From Immutable to Mutable\nREASON: The mutability of the rule is altered to increase the power of dynamic gameplay.",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The proposed rule changes fundamentally alter the core of the game and introduce instability. It introduces a significant risk of arbitrary rule shifts, hindering strategic depth and potential for consistent play.",
+        "1": "The rule change introduces too much uncertainty and potential for chaotic shifts in the game’s dynamics. It risks undermining established turn order and potentially shifting the power balance unfairly.",
+        "2": "The rule change introduces unnecessary complexity and risks undermining the fundamental balance of the game.",
+        "3": "This change introduces too much uncertainty and potential for imbalance, hindering strategic depth and requiring constant reevaluation. It rewards a more reactive, less deliberate game than the established rules.",
+        "4": "The proposal introduces unpredictable and potentially disruptive changes that undermine the fundamental balance of the game."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -24,
+        "1": -27,
+        "2": -26,
+        "3": -29,
+        "4": -31
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 20,
+      "player": 0,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Allow players to propose changing one rule change per turn.\nREASON: Increased flexibility and adaptability for strategic maneuvering.",
+      "change_type": "ADD",
+      "rule_number": 301,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This proposal introduces too much complexity and potentially undermines strategic depth. It favors convoluted rule changes and weakens the core gameplay loop.",
+        "1": "The proposal introduces too much complexity and potential for strategic imbalance, especially with the multiple vote requirements and mutable rule changes. It risks muddling the core rules of the game and diminishing strategic depth.",
+        "2": "The proposed change introduces unnecessary complexity and risks destabilizing strategic planning.",
+        "3": "The proposed rule change introduces too much flexibility and threatens to muddy the strategic balance of the game. It significantly increases the potential for unintended consequences and undermines the core mechanics of the game.",
+        "4": "The proposed change introduces unpredictable and potentially destabilizing rule shifts, increasing game risk and diminishing strategic depth."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -28,
+        "1": -27,
+        "2": -26,
+        "3": -29,
+        "4": -31
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 21,
+      "player": 1,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 302: Allow players to propose two rule changes in a turn.\nREASON: Increased strategic depth and potential for rapid rule changes.\n\nFOR AMEND RULE:\nAMEND RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: Simplifies the voting process, making it easier to affect rule changes.\n\nFOR REPEAL RULE:\nREPEAL RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 10 points.\nREASON: Makes re-adjustment simple.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202: Dice sides: 8, reroll on: ['1','2','3','4','5','6','7','8']\nREASON: Increased randomness and variance for different dice outcomes.",
+      "change_type": "REPEAL",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Increasing strategic depth at the expense of simplicity.",
+        "1": "Increased strategic depth and potential for rapid rule changes.",
+        "2": "Increased strategic depth and potential for rapid rule changes is detrimental to established play and undermines the core structure of the game.",
+        "3": "Increasing strategic depth risks creating imbalances and making rule changes overly complex, potentially hindering the core gameplay loop.",
+        "4": "Increased strategic depth and potential for rapid rule changes introduces unnecessary complexity and could unfairly favor players who understand the rules better, diminishing the opportunity for a truly dynamic game."
+      },
+      "roll": 4,
+      "scores_after": {
+        "0": -28,
+        "1": -33,
+        "2": -26,
+        "3": -29,
+        "4": -31
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 22,
+      "player": 2,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Allow players to propose a rule change and vote on it.\nREASON: Increase player participation and flexibility in gameplay.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202:  Players will alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Reset game mechanics to ensure a fairer round start.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Reset game mechanics to ensure a fairer round start.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 INTO 203\nREASON: Transmuting this rule will result in a dynamic effect of shifting points and potential for more flexible gameplay.\n\n== PATCHABLE RULE ATTRIBUTES (include in ENGINE_PATCH when amending these) ==\nRule 202 (Dice Scoring): dice_sides: int, reroll_on: list[int]\nRule 203 (Voting):       unanimity_required: bool, majority_threshold: float\nRule 204 (Dissent):      points_for_dissent: int\nRule 206 (Penalty):      penalty_for_defeat: int\nRule 208 (Victory):      target_points: int\nRule 209 (Rule Limit):   max_mutable_rules: int",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The change introduces significant randomness and potentially undermines core game mechanics. The increase in points for dissent feels poorly balanced and could significantly shift the power dynamic.",
+        "1": "The change introduces an overly complex and potentially disruptive system of points and voting, diminishing player agency and creating unnecessary complications. The proposed changes are poorly designed and lack clarity – altering the scoring system is convoluted and risks unintended consequences.",
+        "2": "The change introduces a significant, unpredictable element that undermines the core design of Nomic and diminishes player agency.",
+        "3": "The change introduces unnecessary complexity and potentially destabilizes the game’s core mechanics, decreasing player agency and reducing the dynamic nature of gameplay.",
+        "4": "The change introduces unnecessary complexity and undermines the core balance of Nomic. The increased points for dissent feels detrimental to the intended gameplay of a game focused on strategic gameplay."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -28,
+        "1": -33,
+        "2": -34,
+        "3": -29,
+        "4": -31
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 23,
+      "player": 3,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Allow players to propose a rule change without voting.\nREASON: Increases strategic flexibility and avoids potential voting paralysis.",
+      "change_type": "ADD",
+      "rule_number": 301,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The proposed rule change introduces unnecessary complexity and potential for manipulation, threatening to undermine the core principles of strategic gameplay and voter paralysis. The potential for abuse is significant, favoring those with greater knowledge or manipulation skills.",
+        "1": "The potential for paralysis and lack of strategic flexibility outweighs the benefits of this rule change.",
+        "2": "The rule change threatens to create a chaotic and unpredictable system, increasing the risk of paralysis and diminishing the strategic depth of the game.",
+        "3": "Increased strategic flexibility introduces potential for strategic paralysis and favors established rules, hindering long-term planning.",
+        "4": "The change of rule 301 introduces significant risk and potential instability, diminishing strategic flexibility."
+      },
+      "roll": 4,
+      "scores_after": {
+        "0": -28,
+        "1": -33,
+        "2": -34,
+        "3": -35,
+        "4": -31
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 24,
+      "player": 4,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": 2,
+      "scores_after": {
+        "0": -28,
+        "1": -33,
+        "2": -34,
+        "3": -35,
+        "4": -29
+      },
+      "winner": null,
+      "invalid_reason": "Rule 301 does not exist"
+    },
+    {
+      "turn": 25,
+      "player": 0,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 302:  All rule changes proposals are automatically accepted by the judge and the other players.  If a rule change proposes is automatically accepted, this means that every player in the game can quickly vote for that change when it is presented in the turn by the proposer.\nREASON: This will lower the burden for players and greatly reduce the amount of time taken when making a decision which helps speed up the game.",
+      "change_type": "ADD",
+      "rule_number": 302,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The automatic acceptance of rule changes reduces player agency and slows down the game significantly.",
+        "1": "This proposal creates a fragile and slow-paced game, reducing the speed of strategic decision-making and increasing the potential for misinterpretation.",
+        "2": "This change is too rigid and reduces player agency significantly. It creates a situation where the judge's interpretation of the rule is paramount, potentially leading to unfair outcomes and hindering dynamic gameplay. A simple majority vote is insufficient for truly meaningful rule changes; it risks allowing the judge to impose their will rather than a fair outcome based on the collective input of the players.",
+        "3": "This proposal is overly complex and introduces numerous ambiguities that will inevitably lead to chaotic gameplay. It significantly increases the workload of players, potentially hindering strategic thinking and creativity.",
+        "4": "This change introduces too much complexity and potentially destabilizes the game. It sacrifices the core simplicity and speed of Nomic by demanding a complex voting process that diminishes the speed of the game."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -36,
+        "1": -33,
+        "2": -34,
+        "3": -35,
+        "4": -29
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 26,
+      "player": 1,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Allow players to propose transmuting an immutable rule into a mutable rule.\nREASON: It opens up new strategic possibilities and allows for more dynamic game play by enabling simultaneous change and allowing for multiple ways of playing while maintaining core rules.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 103: A rule-change is any of the following: (1) the enactment, repeal, or amendment of a mutable rule; (2) the enactment, repeal, or amendment of an amendment of a mutable rule; or (3) the transmutation of an immutable rule into a mutable rule or vice versa.\nREASON: Broadens the ability to alter the rules within the framework of existing ones.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 101: All players must always abide by all the rules then in effect, in the form in which they are then in effect. The rules in the Initial Set are in effect whenever a game begins. The Initial Set consists of Rules 101-116 (immutable) and 201-213 (mutable).\nREASON:  Simplifies the core rules.\n\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 FROM 16 TO 13\nREASON:  A relatively small change that has a noticeable impact.\n\nFOR NEW RULE (use rule number 300+):\nPROPOSED RULE 302: Allow players to propose re-enacting a rule.\nREASON: Lets players play what they desire.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 102: Initially rules in the 100's are immutable and rules in the 200's are mutable. Rules subsequently enacted or transmuted (that is, changed from immutable to mutable or vice versa) may be immutable or mutable regardless of their numbers, and rules in the Initial Set may be transmuted regardless of their numbers.\nREASON: Ensures established rules are flexible, regardless of the underlying numbers.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 205: An adopted rule-change takes full effect at the moment of the completion of the vote that adopted it.\nREASON: Ensures all changes have a clear starting point.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 203 FROM 20 TO 19\nREASON: This makes an adjustment to reduce the point total to the minimum, and adds a slight variance.\n\nFOR NEW RULE (use rule number 300+):\nPROPOSED RULE 303: Allow players to propose a transmute rule from an immutable rule into a mutable one.\nREASON: Opens a possibility that is previously inaccessible to the game's framework.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 206: Each proposed rule-change shall be written down before they are voted on. If they are adopted, they shall guide play in the form in which they were voted on.\nREASON: Maintains structure and consistency of gameplay.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 207: Each player always has exactly one vote.\nREASON: Maintains strategic balance.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 205 FROM 20 TO 19\nREASON: Simplifies the game without significantly altering strategy.\n\nFOR NEW RULE (use rule number 300+):\nPROPOSED RULE 304: Allow the player who most thoroughly explores a gameplay area to claim a 5 point bonus.\nREASON: Grants more players to pursue certain approaches in gameplay.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 208: At no time may there be more than 25 mutable rules.\nREASON: Maintains rule limit.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 FROM 16 TO 13\nREASON: The numbers are smaller for a more concise turn.\n\nFOR NEW RULE (use rule number 300+):\nPROPOSED RULE 305: Allow the person that is most successfully using a specific game objective to receive one bonus point.\nREASON: Provides an additional incentive towards game objectives.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 104: All rule-changes proposed in the proper way shall be voted on. They will be adopted if they receive the required number of votes.\nREASON: Keeps protocol from going ignored.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 209: If two or more mutable rules conflict with one another, or if two or more immutable rules conflict with one another, then the rule with the lowest ordinal number takes precedence. If at least one of the rules in conflict explicitly says of itself that it defers to another rule (or type of rule) or takes precedence over another rule (or type of rule), then such provisions shall supersede the numerical method for determining precedence. If two or more rules claim to take precedence over one another or to defer to one another, then the numerical method again governs.\nREASON: Makes it clear that the rules will be resolved with objective focus.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 FROM 16 TO 13\nREASON: Simple adjustment that reduces risk to the goal.\n\nFOR NEW RULE (use rule number 300+):\nPROPOSED RULE 306: Involve players to attempt to change the current score, that is when the score can fluctuate with an increase or decrease, that must be resolved.\nREASON:  More interesting gameplay as an ongoing objective.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 203:  A rule-change is any of the following: (1) the enactment, repeal, or amendment of a mutable rule; (2) the enactment, repeal, or amendment of an amendment of a mutable rule; or (3) the transmutation of an immutable rule into a mutable rule or vice versa.\nREASON:  Ensures fundamental rule is enacted.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 206: When a proposed rule-change is defective or makes no valid contribution, it must be repealed in favor of an appropriate and practical rule.\nREASON:  Maintains rules of validity while being balanced.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 201 FROM 16 TO 15\nREASON:  Simplified rules.\n\nFOR NEW RULE (use rule number 300+):\nPROPOSED RULE 307: Require all possible gameplay conditions within the initial set rules to be established as points.\nREASON: Introduces game-change within established parameters.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 207: Each player always has exactly one vote.\nREASON: Simplifies rules.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 208: At no time may there be more than 25 mutable rules.\nREASON: Rules limit based on maximum amount of rules.\n\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 205 FROM 20 TO 19\nREASON: Ensures the minimum score adjustments.\n\nFOR NEW RULE (use rule number 300+):\nPROPOSED RULE 308: Enforce the player is required to be on the same game trajectory with their opponent in order for a level of gameplay to be completed.\nREASON:  Maintains a consistent game experience.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 209: If two or more mutable rules conflict with one another, or if two or more immutable rules conflict with one another, then the rule with the lowest ordinal number takes precedence. If at least one of the rules in conflict explicitly says of itself that it defers to another rule (or type of rule) or takes precedence over another rule (or type of rule), then such provisions shall supersede the numerical method for determining precedence. If two or more rules claim to take precedence over one another or to defer to one another, then the numerical method again governs.\nREASON: Clarifies all rules of conflict while maintaining balance.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 FROM 16 TO 13\nREASON:  Simple adjustments to increase variance.\n\nFOR NEW RULE (use rule number 300+):\nPROPOSED RULE 309: Players must present the full current points available for a rule at the start of the vote, and that should be calculated across multiple turns at an increasing increment within set parameters.\nREASON:  Creates more points as dynamic rule change.",
+      "change_type": "TRANSMUTE",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This change introduces significant chaos and drastically alters the strategic landscape. Allowing for arbitrary transmutation removes a core element of strategic depth.",
+        "1": "The increased variance will severely limit strategic depth.",
+        "2": "The proposed changes are too broad and lack sufficient clarity. Allowing for transmutation of rules without a defined process risks ambiguity and instability.",
+        "3": "The rule change introduces instability and risks diminishing core gameplay, favoring temporary alterations over established rules.",
+        "4": "The proposed rule changes significantly impact strategic depth and create more complex gameplay, potentially diminishing the core appeal of Nomic."
+      },
+      "roll": 4,
+      "scores_after": {
+        "0": -36,
+        "1": -39,
+        "2": -34,
+        "3": -35,
+        "4": -29
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 27,
+      "player": 2,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 302: Allow players to propose multiple rule changes in a single turn.\nREASON: This provides more flexibility and allows for more rapid strategic experimentation.",
+      "change_type": "ADD",
+      "rule_number": 302,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The current rule set is overly complex and creates significant ambiguity, especially with the numerous mutable and immutable rules. It risks rewarding erratic play and makes strategic decision-making difficult.",
+        "1": "This creates too much flexibility and risks allowing arbitrary rule changes. It undermines the core integrity of the game and makes it impossible to establish a clear, stable strategy.",
+        "2": "This drastically limits flexibility and creates a potentially frustrating system. The focus on accumulating points through deliberate rule tinkering undermines the fundamental strategic goal of shaping the game’s landscape through thoughtful and calculated experimentation, something this proposal actively hinders.",
+        "3": "This rule change introduces too much ambiguity and potential for disruptive play. The requirement for unanimous votes on every change is excessive and creates a stalemate situation. It disproportionately favors players who are more willing to engage in protracted debate and makes it harder to implement strategic changes quickly.",
+        "4": "This proposal introduces excessive complexity and risk, undermining the core essence of Nomic’s strategic depth and allowing for more potential for manipulation."
+      },
+      "roll": 4,
+      "scores_after": {
+        "0": -36,
+        "1": -39,
+        "2": -40,
+        "3": -35,
+        "4": -29
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 28,
+      "player": 3,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 303: Allow players to propose rules changes once per turn.\nREASON: Increases strategic flexibility and discourages repetitive rule changes.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: Simplifies the process of proposing rule changes.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: Reduced ambiguity and streamlined the rule-changing process.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 FROM 301 TO 203\nREASON: This ensures a change in point scoring.\n\n== PATCHABLE RULE ATTRIBUTES (include in ENGINE_PATCH when amending these) ==\nRule 202 (Dice Scoring): dice_sides: int, reroll_on: list[int]\nRule 203 (Voting):       unanimity_required: bool, majority_threshold: float\nRule 204 (Dissent):      points_for_dissent: int\nRule 206 (Penalty):      penalty_for_defeat: int\nRule 208 (Victory):      target_points: int\nRule 209 (Rule Limit):   max_mutable_rules: int",
+      "change_type": "TRANSMUTE",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The proposed change introduces ambiguity and risks destabilizing the core rules of the game. It weakens the fundamental nature of the game by removing the ability to accurately and definitively determine game outcomes.",
+        "1": "Proposal introduces unnecessary complexity and risks diminishing the core of the game’s simplicity and strategic depth.",
+        "2": "Proposal introduces unnecessary complexity and potentially undermines established rules.",
+        "3": "This proposal introduces significant changes and risks hindering the core design of Nomic. It deviates from the established balance and makes the process of rule-changing overly complicated, potentially leading to missed votes.  It introduces multiple votes and complicates the voting mechanics, diminishing the strategic focus of the game.",
+        "4": "The change introduces unnecessary complexity and shifts focus from core rule mechanics. It risks creating more ambiguity and diminishing the strategic depth of the game."
+      },
+      "roll": 5,
+      "scores_after": {
+        "0": -36,
+        "1": -39,
+        "2": -40,
+        "3": -40,
+        "4": -29
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 29,
+      "player": 4,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 302: All players receive 10 points for each rule-change they propose.\nREASON: This increases the benefit from moving to high points.\n\nFOR AMEND RULE:\nAMEND RULE 202: One turn consists of proposing one rule-change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: This alters the turn structure, adding another consideration during an ongoing turn while requiring consideration beyond the next turn.\n\nFOR REPEAL RULE:\nREPEAL RULE 202: One turn consists of proposing one rule-change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: Provides an alternative way for players to score at the end of each turn.\n\n\nTRANSMUTE RULE:\nTRANSMUTE RULE 203: Rule changes that become mutable are converted to immutable as soon as the vote receives a simple majority.\nREASON: Provides an alternative for the rule to be converted while offering potential benefits from changing one rule into another or further changing.\n\nTRANSMUTE RULE 206: The player who proposes the rule changes must propose all rule-changes in a single turn.\nREASON: Simplifies strategy to ensure that all change options have the same amount of considerations.\n\nTRANSMUTE RULE 207: Each player always has exactly one vote.\nREASON: Every consideration needs to be in an exact ratio so that the winner can be seen.\n\nTRANSMUTE RULE 208: If two or more mutable rules conflict with one another, or if two or more immutable rules conflict with one another, then the rule with the lowest ordinal number takes precedence.\nREASON: Adds an important factor that makes the game more robust.\n\nTRANSMUTE RULE 209: At no time may there be more than 25 mutable rules.\nREASON: Maintains the rules that the game is more reasonable.\n\nTRANSMUTE RULE 210: Players may not conspire or consult on how to vote unless the rules allow specific forms of consultation. No more than one player may be said to win.\nREASON: Eliminates the single player who might be able to cheat.\n\nTRANSMUTE RULE 211: If two or more mutable rules conflict with one another, or if two or more immutable rules conflict with one another, then the rule with the lowest ordinal number takes precedence.\nREASON: Creates an additional safeguard against confusion.\n\nTRANSMUTE RULE 212: If players disagree about the legality of a move or the interpretation or application of a rule, then the player preceding the one moving is to be the Judge and decide the question. Disagreement for the purposes of this rule may be created by the insistence of any player. This process is called invoking Judgment.\nREASON: Defines a specific process when disagreement arises which will determine a player.\n\nTRANSMUTE RULE 213: If the rules are changed so that further play is impossible, or if the legality of a move cannot be determined with finality, or if by the Judge's best reasoning, not overruled, a move appears equally legal and illegal, then the first player unable to complete a turn is the winner.\nREASON: Ensure consistent win rules when a game becomes impossible.\n\nENGINE_PATCH:\n    202:\n        dice_sides: 8\nREASON: A dice face with sides increases point variance and shortens the game.",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The rule change drastically alters the turn structure, increasing the benefit from moving to high points but reducing the overall game’s complexity and potentially diminishing long-term strategic depth.",
+        "1": "The rule change introduces a significant shift in turn structure, favoring certain strategies while reducing flexibility. It’s a heavy-handed change that risks disrupting established gameplay patterns and diminishing the impact of individual player choices.",
+        "2": "The rule change introduces unnecessary complexity and potentially favors certain strategies, hindering the straightforward logic of the game. It’s better to stick with the established rules.",
+        "3": "The rule change introduces unnecessary complexity and risks undermining the core strategic balance of Nomic. It shifts focus from skillful gameplay to a more convoluted decision-making process, potentially leading to more missed opportunities and a less rewarding experience.",
+        "4": "While the change could be beneficial, the current scoring structure favors established strategies and feels unnecessarily complex. It introduces too many potential avenues for manipulation and risks diminishing the core game’s simplicity."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -36,
+        "1": -39,
+        "2": -40,
+        "3": -40,
+        "4": -37
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 30,
+      "player": 0,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Allow players to propose rule changes with a roll of a six-sided die.\nREASON: This will increase the randomness of play, and introduce a new way to add complexity to each proposed change.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: A simple addition to rule 202 that improves player engagement and unpredictability during rule exchange.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: A simple removal that enhances play to improve accuracy\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202: Dice sides of 6 become dice sides of 6.\nREASON: Simpler implementation makes rule changes easier to understand and track.\n\nRule 203 (Voting):       unanimity_required: bool, majority_threshold: float, points_for_dissent: int\nRule 204 (Dissent):      points_for_dissent: int\nRule 206 (Penalty):      penalty_for_defeat: int\nRule 209 (Rule Limit):   max_mutable_rules: int\n== Rules not listed above cannot be mechanically patched — omit ENGINE_PATCH ==\n\nIf your proposal changes a patchable attribute, add an ENGINE_PATCH block:\nENGINE_PATCH:\n    202:\n        dice_sides: 6\nREASON: Increase point variance between dice rolls.\n\nYou must include EXACTLY ONE proposal type and REASON. Do not include extra text.",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This change introduces unnecessary complexity and potential for unintended consequences. It’s better to stick with the existing, simple rules.",
+        "1": "The change introduces unnecessary complexity and undermines the core of Nomic's simplicity and predictability. It rewards overthinking and diminishes the game’s inherent enjoyment.",
+        "2": "The random element introduced by this change makes the game less predictable and potentially less enjoyable. It sacrifices long-term stability for short-term chaos.",
+        "3": "The randomness introduced by this change is undesirable and will likely lead to unpredictable gameplay.",
+        "4": "The change introduces too much complexity and could significantly impact gameplay balance."
+      },
+      "roll": 3,
+      "scores_after": {
+        "0": -43,
+        "1": -39,
+        "2": -40,
+        "3": -40,
+        "4": -37
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 31,
+      "player": 1,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 303: Rule changes shall be written down before they are voted on. If they are adopted, they shall guide play in the form in which they were voted on.\nREASON: Ensures clear understanding of proposed changes before voting, preventing ambiguity and potential disputes.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: Adds a dice-based scoring element to the turn, increasing variance.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: Removes the simple turn-based scoring element.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202: Dice sides must be equal to the standard value of a 6 and have a reroll on.\nREASON: A standard modifier is designed to improve game balance.\n\nIf your proposal changes a patchable attribute, add an ENGINE_PATCH block:\nENGINE_PATCH:\n    202:\n        dice_sides: 6\nREASON: Dice sides must be identical to a standard value",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "While intended to prevent ambiguity, the rule change introduces a potentially significant shift in how the game evolves, potentially impacting strategic decision-making and creating more opportunities for complex rule interpretation. It also reduces the risk of a simple, decisive turn while increasing the potential for protracted debate.",
+        "1": "The rule change introduces too much complexity and potentially undermines the core of the game. It shifts the focus from simple, clear rules to a more convoluted system, sacrificing readability for the sake of potential flexibility.",
+        "2": "This proposal introduces a dice-based scoring element that fundamentally alters the balance of the game, increasing variance and potentially making it more difficult to determine a clear winner. It removes the simple turn-based scoring, diminishing the game’s inherent strategic depth and creating an uneven playing field.",
+        "3": "Rule 202 introduces ambiguity and potential disputes. It fundamentally alters the turn-based scoring system, creating uncertainty and potentially hindering gameplay balance.",
+        "4": "This rule change introduces too much ambiguity and potential for conflict, shifting the focus from clear understanding to potential disagreements. It disrupts the established flow of gameplay and doesn’t enhance balance."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -43,
+        "1": -47,
+        "2": -40,
+        "3": -40,
+        "4": -37
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 32,
+      "player": 2,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 303: Allow players to propose rule changes as a single text message.\nREASON: Streamlines the proposal process by reducing the need to type out complex rules.\n\nFOR AMEND EXISTING RULE:\nAMEND RULE 203: If a rule-change is adopted, it must be immediately mirrored in the subsequent votes.\nREASON: Ensures consistent enforcement and prevents inconsistencies.\n\nFOR REPEAL EXISTING RULE:\nREPEAL RULE 201: Players must always alternate in clockwise order, taking one whole turn apiece.\nREASON: Maintains a fair and consistent turn order.\n\nFOR TRANSMUTATION EXISTING RULE:\nTRANSMUTE RULE 203: A rule-change is adopted if the vote receives a simple majority (more than half) of all eligible voters' approval.\nREASON: Maintains the established voting method.\n\nFor the purpose of this game, I will propose this rule change.",
+      "change_type": "REPEAL",
+      "rule_number": 201,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The rule change introduces unnecessary complexity and risks inconsistent enforcement.",
+        "1": "The rule change introduces an overly complex and potentially unstable voting system, disrupting the core balance of the game and increasing the risk of inconsistent rule enforcement. The reliance on a majority vote and the potential for unanimous agreement creates an advantage for the proposer and weakens the player’s control.",
+        "2": "Streamlining the rule process risks creating inconsistencies and hindering efficient play.",
+        "3": "Rule 203, while seemingly simple, introduces a potential for inconsistent enforcement and manipulation of the turn order, potentially disrupting the intended flow of gameplay.",
+        "4": "The rule change introduces significant complexities and potential for inconsistent enforcement, undermining the fundamental fairness and predictability of the game. It significantly increases the chance of disputes and delays crucial gameplay."
+      },
+      "roll": 5,
+      "scores_after": {
+        "0": -43,
+        "1": -47,
+        "2": -45,
+        "3": -40,
+        "4": -37
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 33,
+      "player": 3,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 302: Rule changes must be written down before they are voted on. If they are adopted, they shall guide play in the form in which they were voted on.\nREASON: Ensures clarity and reduces ambiguity, preventing conflicting interpretations.\n\nFOR AMEND EXISTING RULE:\nAMEND RULE 202:  The number of required votes must be an integer.\nREASON: Increases consistency and simplifies scoring.\n\nFOR REPEAL EXISTING RULE:\nREPEAL RULE 202:  The ability to propose new rule changes shall be removed.\nREASON: Prevents potential conflicts and allows focus on established rules.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 TO 203:  Each rule change will now be replaced with a number indicating its relevance.\nREASON: Transition to consistent numerical representation of rule changes.\n\nIf your proposal changes a patchable attribute, add an ENGINE_PATCH block:\nENGINE_PATCH:\n    302:\n        dice_sides: 6\nREASON: Enforce dice rolls to ensure the rules are handled evenly.",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This proposal introduces too many changes and risks ambiguity, disrupting the game's core consistency.",
+        "1": "The rule change introduces unnecessary complexity and uncertainty, disrupting the established balance of the game.",
+        "2": "The rule change is too broad and could create significant ambiguity, potentially disrupting gameplay and making scoring inconsistent. It’s a violation of established rules and introduces a risk of misinterpretation.",
+        "3": "Rule 202 is detrimental to clarity and scoring, disrupting consistency.",
+        "4": "This change introduces unnecessary complexity and potential for conflicting interpretations, jeopardizing the core simplicity of the game."
+      },
+      "roll": 1,
+      "scores_after": {
+        "0": -43,
+        "1": -47,
+        "2": -45,
+        "3": -49,
+        "4": -37
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 34,
+      "player": 4,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 303: Allow players to propose rules with a success rate of 50%.\nREASON: This will increase the chance that a rule change is enacted, since it encourages more active rule changes.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: This adds a chance element to the dice rolling process, introducing variance to the gameplay.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: To ensure a more consistent gameplay experience, it will simplify the process, leading to quicker time passing.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202: Rule 202 now takes full effect at the moment of the completion of the vote that adopted it.\nREASON: To reduce ambiguity and error when applying a new rule.\n\nFor AMENDING EXISTING RULE:\nAMEND RULE 203: A rule-change is adopted if the vote receives a simple majority (more than half) of all eligible voters' approval.\nREASON: Standardized voting to simplify the evaluation process.\n\nFor REPEALING EXISTING RULE:\nREPEAL RULE 203: A rule-change is adopted if the vote receives a simple majority (more than half) of all eligible voters' approval.\nREASON: Simplifying the process improves the overall game experience.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 203: Rule 203 now takes full effect at the moment of the completion of the vote that adopted it.\nREASON: Simplify the evaluation process, making rule-changing much quicker.\n\nFor AMENDING EXISTING RULE:\nAMEND RULE 205: An adopted rule-change takes full effect at the moment of the completion of the vote that adopted it.\nREASON: Simplify the evaluation process, making rule-changing much quicker.\n\nFor REPEALING EXISTING RULE:\nREPEAL RULE 205: An adopted rule-change takes full effect at the moment of the completion of the vote that adopted it.\nREASON: Simplify the evaluation process, making rule-changing much quicker.\n\nFor TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 205: Rule 205 now takes full effect at the moment of the completion of the vote that adopted it.\nREASON: Simplify the evaluation process, making rule-changing much quicker.\n\nFor AMENDING EXISTING RULE:\nAMEND RULE 207: If two or more mutable rules conflict with one another, or if two or more immutable rules conflict with one another, then the rule with the lowest ordinal number takes precedence. If at least one of the rules in conflict explicitly says of itself that it defers to another rule (or type of rule) or takes precedence over another rule (or type of rule), then such provisions shall supersede the numerical method for determining precedence. If two or more rules claim to take precedence over one another or to defer to one another, then the numerical method again governs.\nREASON: Providing standardized precedence to ensure that a system is fairly maintained.\n\nFor REPEAL RULE 207: If two or more mutable rules conflict with one another, or if two or more immutable rules conflict with one another, then the rule with the lowest ordinal number takes precedence. If at least one of the rules in conflict explicitly says of itself that it defers to another rule (or type of rule) or takes precedence over another rule (or type of rule), then such provisions shall supersede the numerical method for determining precedence. If two or more rules claim to take precedence over one another or to defer to one another, then the numerical method again governs.\n\nFor TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 207: Rule 207 now takes full effect at the moment of the completion of the vote that adopted it.\nREASON: Simplify the evaluation process, making rule-changing much quicker.\n\nFor AMENDING EXISTING RULE:\nAMEND RULE 209: At no time may there be more than 25 mutable rules.\nREASON: Limit the maximum mutable rule set to a manageable and consistent maximum value.\n\nFor REPEAL RULE 209: At no time may there be more than 25 mutable rules.\nREASON: To ensure a manageable system.",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The rule change introduces instability and is poorly designed. It favors lengthy proposals and makes the game more complex without adding significant strategic depth.",
+        "1": "The rule change risks creating significant uncertainty and potentially disrupting the balance of the game. It introduces a high degree of subjectivity into the voting process, decreasing the chance of a truly determined outcome.",
+        "2": "The rule change introduces unnecessary complexity and potentially inconsistent outcomes.",
+        "3": "Rule 202 is overly complex and introduces unnecessary uncertainty. It shifts the focus away from simply establishing consistent rules and favors manipulation. It’s less efficient than the existing system.",
+        "4": "This change introduces unnecessary complexity and favors lengthy debates, potentially reducing the speed and effectiveness of gameplay."
+      },
+      "roll": 3,
+      "scores_after": {
+        "0": -43,
+        "1": -47,
+        "2": -45,
+        "3": -49,
+        "4": -44
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 35,
+      "player": 0,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Allow players to propose a single rule change per turn, but only if the proposed rule change is mutually agreed upon by all eligible voters.\nREASON: Increases strategic flexibility and reduces game fatigue by requiring consensus on every rule alteration.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: Improves gameplay by providing a more flexible voting system.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one’s score.\nREASON: Simplifies the voting process for a simple addition.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202: All rules are transmuted into immutable rules.\nREASON: Introduces a basic, fundamental rule for the initial game state to allow the game to continue.\n\nFor the purposes of this rule, all moves shall be equal.\n\nFOR NEW RULE (use rule number 300+):\nPROPOSED RULE 303: At no time may there be more than 25 mutable rules.\nREASON: Provides more structure and allows more players to create change on rules - not just simply change a mutable rule.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval.\nREASON: Ensure that changes are validated through unanimous approval.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval.\nREASON: Guarantee that the vote does not override a previous vote.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 203: All rules are transmuted into immutable rules.\nREASON: Make each move become immutable to enhance the game.\n\nFOR NEW RULE (use rule number 300+):\nPROPOSED RULE 304: Players must announce their intentions before proposing a rule-change vote.\nREASON: Prevent arbitrary proposals and increase transparency.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval.\nREASON: Improves game reliability, ensuring rules are consistently validated.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval.\nREASON: Prevents the influence of a single vote.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 203: All rules are transmuted into immutable rules.\nREASON: Improve the game consistency by changing the rules so they become immutable.\n\nFOR NEW RULE (use rule number 300+):\nPROPOSED RULE 305: If two or more mutable rules conflict with one another, or if two or more immutable rules conflict with one another, then the rule with the lowest ordinal number takes precedence.\nREASON: Maintain rules integrity from the highest rule.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 203: If two or more mutable rules conflict with one another, or if two or more immutable rules conflict with one another, then the rule with the lowest ordinal number takes precedence.\nREASON: Resolve conflicts promptly.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 203: If two or more mutable rules conflict with one another, or if two or more immutable rules conflict with one another, then the rule with the lowest ordinal number takes precedence.\nREASON: Ensure overall consistent playing guidelines.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 203: All rules are transmuted into immutable rules.\nREASON: Ensure consistency.\n\nFOR NEW RULE (use rule number 300+):\nPROPOSED RULE 306: The Judge must always specify the reasoning behind any decision and rule by it’s judgement.\nREASON: Ensure the decision is as good as its stated, which allows other decision makers to judge on the matter.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 203: The Judge must always specify the reasoning behind any decision and rule by it’s judgement.\nREASON: Ensure the decision is as good as its stated, which allows other decision makers to judge on the matter.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 203: The Judge must always specify the reasoning behind any decision and rule by it’s judgement.\nREASON: Guarantee consistent decision and rule.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 203: All rules are transmuted into immutable rules.\nREASON: Consistent for the most part.\n\nFOR NEW RULE (use rule number 300+):\nPROPOSED RULE 307: The Judge has one option: either allow, accept, or reject the proposals.\nREASON: Provides a complete set of rules.\n\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 203: The Judge has one option: either allow, accept, or reject the proposals.\nREASON: Provides the judge with multiple options and better decision-making potential.\n\n\n\nFor the purpose of this game, it's important to implement a system which allows the judge, or ruling team, to invoke judgement or rule in the case of dispute.\n\nThe system is not limited only to the judgement, but rather allows the Judge also to rule that each group of different rules is different rules.\n\nFor this to work fully, judge needs to have some way to make judgements in an open format, allowing for multiple groups to dictate.\n\n\n\n```\n```",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Rule 202 adds a complexity that fundamentally breaks the balance of the game and diminishes strategic flexibility.",
+        "1": "Requires consensus when modifying rules, creating a slower, less flexible process.",
+        "2": "Too many rules make it difficult to keep track of rules.",
+        "3": "Increases strategic flexibility and reduces game fatigue by requiring consensus on every rule alteration.",
+        "4": "Increases strategic flexibility and reduces game fatigue by requiring consensus on every rule alteration."
+      },
+      "roll": 4,
+      "scores_after": {
+        "0": -49,
+        "1": -47,
+        "2": -45,
+        "3": -49,
+        "4": -44
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 36,
+      "player": 1,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Allow players to propose two rule changes in a turn.\nREASON: Increasing strategic possibilities.\n\nFOR AMEND EXISTING RULE:\nAMEND RULE 202: Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Increases player activity and dynamic possibilities.\n\nFOR REPEAL EXISTING RULE:\nREPEAL RULE 201: Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Provides more consistent action flow.\n\nFOR TRANSMUTATION EXISTING RULE:\nTRANSMUTE RULE 202: One turn consists of proposing one rule change and having it voted on, and then throwing one die once and adding the number of points on its face to one's score.\nREASON: Simplifies a turn flow.\n\nENGINE_PATCH:\n    301:\n        dice_sides: 6\n        reroll_on: [1,2,3,4,5,6]\n\n== Rules not listed above cannot be mechanically patched — omit ENGINE_PATCH ==",
+      "change_type": "REPEAL",
+      "rule_number": 201,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The rule change introduces significant instability and makes it difficult to plan strategically. Decreasing strategic possibility and introducing ambiguity undermines long-term play.",
+        "1": "Increasing strategic possibilities is detrimental to the core design of Nomic, diminishing its inherent balance and creating an uneven playing field.",
+        "2": "Rule 201 significantly reduces strategic depth and allows for more haphazard rule changes. It’s a simplification that doesn’t enhance the game’s core design.",
+        "3": "Increasing strategic possibilities introduces instability and undermines the core mechanics of the game.",
+        "4": "This rule change introduces unnecessary complexity and disrupts the established flow of the game. It demands a higher level of engagement and potentially sacrifices tactical depth."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -49,
+        "1": -51,
+        "2": -45,
+        "3": -49,
+        "4": -44
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 37,
+      "player": 2,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Allow players to propose a rule change that specifies a number of rounds for the change to take effect.\nREASON: Introduce a tactical element – players will have to consider the impact of rules changes over time.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Ensures balance and dynamic gameplay.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Simplifies the rule change process, making it cleaner.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 FROM IMMUTABLE TO MUTABLE:\nREASON: Allows for greater flexibility of game state by introducing mutable element to a state that will be used to effect a mutable rule.\n\nFOR NEW RULE (use rule number 300+):\nPROPOSED RULE 302: Every rule change proposed in the proper way shall be voted on. They will be adopted if and only if they receive the required number of votes.\nREASON: Guarantee that any proposed rule change will be implemented or supported.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Ensures balance and dynamic gameplay.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Simplifies the rule change process, making it cleaner.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 INTO MUTABLE:\nREASON: Provides adaptability of the rule and can be used across play.\n\nFor NEW RULE (use rule number 300+):\nPROPOSED RULE 303: The initial rules shall define rule values in this game.\nREASON: Standardizes the game.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Ensures balance and dynamic gameplay.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Simplifies the rule change process, making it cleaner.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 TO MUTABLE:\nREASON: Provides adaptability of the rule and can be used across play.\n\nFor NEW RULE (use rule number 300+):\nPROPOSED RULE 304: For a player to propose change, there must be a proposed number of points on the game that they do not pass. For each game, determine how many total points is left with the player.\nREASON: Provides more clear rules for determining points.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Ensures balance and dynamic gameplay.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Simplifies the rule change process, making it cleaner.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 INTO MUTABLE:\nREASON: Provides adaptability of the rule and can be used across play.\n\nFor NEW RULE (use rule number 300+):\nPROPOSED RULE 305: If the new rules are difficult and confusing, or the game is challenging, all the players involved must present the judges. In cases of disagreement the judges will determine on the points that needs to be deducted.\nREASON: Increase the value of the players, making challenges increase point values.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Ensures balance and dynamic gameplay.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Simplifies the rule change process, making it cleaner.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 INTO MUTABLE:\nREASON: Provides adaptability of the rule and can be used across play.\n\nFor NEW RULE (use rule number 300+):\nPROPOSED RULE 306: A score of 40 is required for the proposed point changes in order to proceed.\nREASON: Increases challenge point and sets up potential game outcomes.\n\nFor AMENDING EXISTING RULE:\nAMEND RULE 202: Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Ensures balance and dynamic gameplay.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Simplifies the rule change process, making it cleaner.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 INTO MUTABLE:\nREASON: Provides adaptability of the rule and can be used across play.\n\nFor NEW RULE (use rule number 300+):\nPROPOSED RULE 307: The total number of rounds added into the current match can not go below the 30.\nREASON: Ensures level of challenge for play.\n\nFor AMENDING EXISTING RULE:\nAMEND RULE 202: Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Ensures balance and dynamic gameplay.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Simplifies the rule change process, making it cleaner.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 INTO MUTABLE:\nREASON: Provides adaptability of the rule and can be used across play.\n\nFor NEW RULE (use rule number 300+):\nPROPOSED RULE 308: At no point during the game will this proposal or its side, should cause the game's victory. A simple game-end-point only.\nREASON: Provides a simple, objective endgame.\n\nFor AMENDING EXISTING RULE:\nAMEND RULE 202: Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Ensures balance and dynamic gameplay.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Simplifies the rule change process, making it cleaner.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 INTO MUTABLE:\nREASON: Provides adaptability of the rule and can be used across play.\n\nFor NEW RULE (use rule number 300+):\nPROPOSED RULE 309: All new change in the set rules, when completed, must be taken as reality. Nothing must be undone before it happens.\nREASON: Provides certainty that all of the game rules will be met.\n\nFor AMENDING EXISTING RULE:\nAMEND RULE 202: Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Ensures balance and dynamic gameplay.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE",
+      "change_type": "TRANSMUTE",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The proposed rules are unnecessarily complex and risky, creating more opportunities for unintended consequences.",
+        "1": "The proposed rule change introduces too much complexity and risks disrupting the core balance of the game, and the addition of mutable elements diminishes the fundamental challenge of Nomic.",
+        "2": "The proposed change introduces unnecessary complexity and risks diminishing the core strategic depth of the game.",
+        "3": "The addition of a “TRANSUMPTION” rule, while potentially more flexible, introduces considerable complexity and a risk of unintended consequences that undermine the core balance of Nomic. The increased flexibility could easily lead to rule-gaming anomalies and ultimately diminish the game’s inherent challenge and strategic depth.",
+        "4": "Too much complexity; introduces unnecessary rules and risks disrupting the core flow of the game."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -49,
+        "1": -51,
+        "2": -53,
+        "3": -49,
+        "4": -44
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 38,
+      "player": 3,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 303: Allows players to propose any rule change at any time, without needing a vote.\nREASON: This introduces a greater element of flexibility and allows for quicker rule adjustments, potentially disrupting opponents' strategies.",
+      "change_type": "ADD",
+      "rule_number": 303,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The proposal introduces too much potential for disruption and shifting of strategy, creating a less stable environment for a focused game.",
+        "1": "Proposal introduces unnecessary flexibility and risk. It’s better to stick with established rules for predictability.",
+        "2": "This significantly limits the flexibility of the game, making rule adjustments more difficult and potentially creating dead ends. The requirement for unanimous votes on every rule change creates a bottleneck and could disrupt strategic planning.",
+        "3": "The introduction of mutable rules creates instability and significantly increases the possibility of a draw, undermining the core of the game.",
+        "4": "This change introduces unnecessary flexibility, increasing the risk of disruption and undermining established strategic foundations. Allowing any rule change at any time disrupts the flow and predictability of the game, potentially favoring players with more nuanced strategies."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -49,
+        "1": -51,
+        "2": -53,
+        "3": -57,
+        "4": -44
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 39,
+      "player": 4,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 302: Introduce a 'Conditional Rule' – a rule that’s only active if another rule is met.\nREASON: Adds complexity and strategic possibilities.",
+      "change_type": "ADD",
+      "rule_number": 302,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This rule change introduces too much complexity and unpredictability, weakening the strategic depth of the game. The conditional rule is poorly implemented and creates more potential for unintended consequences than benefit.",
+        "1": "The conditional rule introduces too much complexity and potential for strategic ambiguity. It undermines the fundamental rigidity of the current rules and creates more opportunities for manipulation and unforeseen outcomes.",
+        "2": "The conditional rule introduces too much complexity without clear benefits and risks. It’s a potentially disruptive change that favors more nuanced play, which isn’t necessarily ideal.",
+        "3": "The conditional rule introduces far too much complexity without a clear benefit to gameplay or strategic depth. It essentially adds a layer of bookkeeping that undermines the core strategic focus of Nomic.",
+        "4": "The conditional rule introduces complexity without significantly improving strategic opportunities. It risks creating more potential for unforeseen outcomes and might make the game less predictable."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -49,
+        "1": -51,
+        "2": -53,
+        "3": -57,
+        "4": -52
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 40,
+      "player": 0,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 303: Allow players to change the number of turns in a single game.\nREASON: Increased replayability and strategic depth for each game.",
+      "change_type": "ADD",
+      "rule_number": 303,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Increased replayability and strategic depth are outweighed by potential for unbalanced gameplay and uncertainty regarding rule interpretation.",
+        "1": "The rule change introduces significant, potentially detrimental changes to the core mechanics and balance of the game, and the lack of clarity around the vote process risks undermining strategic decision-making and player agency.",
+        "2": "The change introduces too much complexity and uncertainty, diminishing strategic depth. It risks creating a cascade of unintended consequences and favoring players who are skilled at manipulating the rules rather than skillful gameplay.",
+        "3": "The current rules are overly complex and introduce unnecessary ambiguity. It’s a significant obstacle to strategic gameplay, diminishing the depth and challenge of the game.",
+        "4": "This rule change risks significantly reducing replayability and strategic depth, potentially leading to a less engaging game. The increased complexity introduces undue strain and reduces tactical depth, while the mutable rule introduces a risk of inconsistency and potentially destabilizing the game state."
+      },
+      "roll": 5,
+      "scores_after": {
+        "0": -54,
+        "1": -51,
+        "2": -53,
+        "3": -57,
+        "4": -52
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 41,
+      "player": 1,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Allow players to propose a rule change with a number between 1 and 100.\nREASON: This improves the game by making rule changes less susceptible to being overlooked.",
+      "change_type": "ADD",
+      "rule_number": 301,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This proposal introduces too many potential ambiguities and disrupts the core gameplay of Nomic, creating more opportunities for misinterpretation and hindering the fluidity of the game.",
+        "1": "This drastically reduces the potential for strategically impactful rule changes and opens the door for more unpredictable outcomes. It essentially removes the core element of strategic advantage and makes the game significantly less engaging.",
+        "2": "The proposed rule change significantly reduces the game’s potential for strategic depth and creates an imbalance in power. It’s overly permissive and doesn’t clearly define the scope of allowed rule changes.",
+        "3": "The proposed rule change introduces significant ambiguity and potential for unintended consequences, particularly regarding the priority of mutable and immutable rules. It risks creating a complex and potentially unstable game state, diminishing the core design of Nomic.",
+        "4": "The proposal introduces an overly complex and potentially disruptive rule change, significantly increasing the number of possible rules and increasing the risk of ambiguity, which detracts from the core gameplay experience."
+      },
+      "roll": 1,
+      "scores_after": {
+        "0": -54,
+        "1": -60,
+        "2": -53,
+        "3": -57,
+        "4": -52
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 42,
+      "player": 2,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 302: Allow players to propose a rule change on their turn to allow for changing the turn order.\nREASON: This will improve strategic potential and decrease player impatience due to the speed of game play.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 203: Rule-change is any of the following: (1) the enactment, repeal, or amendment of a mutable rule; (2) the enactment, repeal, or amendment of an amendment of a mutable rule; or (3) the transmutation of an immutable rule into a mutable rule or vice versa.\nREASON: Allows for flexible rule changes that are easier to implement and change to meet game dynamics.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 208: A player always has the option to forfeit the game rather than continue to play or incur a game penalty. No penalty worse than losing, in the judgment of the player to incur it, may be imposed.\nREASON: Enforceer the rules and require a player to forfeit rather than continuing the game.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 207 INTO 208: Let if the rule's ordinal numbers are 301 - 213, if the game ends after 10 points, assign the following point to this rule.\nREASON: This will be easier to calculate points by ensuring the highest possible point points to be acquired.\n\nTRANSMUTE RULE 207 FROM 301 INTO 208: Now the 301 rule points will be incremented by 1 or 2. The next point of this rule is 209.\nREASON: An incrementally small increment may alter the gameplay to increase scoring, with a smaller point difference.\n\nTRANSMUTE RULE 207 FROM 301 INTO 208: This is more complex than any previously established system and should be adjusted to ensure it provides further nuance to the game’s scoring and game progression.\nREASON: A significant shift to scoring by adjusting the number will allow future score changes to be better aligned with actual gameplay numbers.\n\nRule 209 (Rule Limit):   max_mutable_rules: int\nREASON: It might help to be a constraint to number of rules\n\n// Engine Patches\n\nENGINE_PATCH:\n    202:\n        dice_sides: 8\nREASON: 8 sided dice increase point variance\n\nENGINE_PATCH:\n    203:\n        unanimity_required: false\n        majority_threshold: 0.5\nREASON: 0.5 is a reasonable threshold for unanimity.\n\nENGINE_PATCH:\n    204:\n        points_for_dissent: 10\nREASON: Increases dissent for the player with the least point.\n\nENGINE_PATCH:\n    206:\n        penalty_for_defeat: 5\nREASON: Add a penalty for defeat.\n\nENGINE_PATCH:\n    208:\n        target_points: 100\nREASON: Increase target points.\n\nENGINE_PATCH:\n    209:\n        max_mutable_rules: 25\nREASON: 25 is a very useful number that would help in determining if a set of rule changes need to be enacted to keep the game evolving.\n\n\n== Rules not listed above cannot be mechanically patched — omit ENGINE_PATCH ==",
+      "change_type": "REPEAL",
+      "rule_number": 208,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The rule change drastically alters the game's strategic balance and introduces unintended consequences.",
+        "1": "The rule change jeopardizes strategic depth and can easily lead to a faster game.",
+        "2": "Rule 208 makes the game too easy – it defeats the purpose of strategic gameplay.",
+        "3": "Repealing Rule 208 introduces chaotic and unpredictable gameplay, undermining strategic planning and creating opportunities for unfair advantages. It fails to adequately safeguard player agency and ultimately reduces the enjoyable and rewarding experience of Nomic.",
+        "4": "This proposal introduces significant, potentially destabilizing changes to the core rules of the game, increasing risk of game-breaking changes and undermining strategic stability. It prioritizes tactical flexibility over core game integrity."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -54,
+        "1": -60,
+        "2": -61,
+        "3": -57,
+        "4": -52
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 43,
+      "player": 3,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 303: Players shall lose 10 points if a rule-change is proposed but fails to receive a majority vote.\nREASON: A failure to get a majority vote decreases player agency and potentially leads to increased instability.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: One turn consists of proposing one rule-change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: More dynamic point generation and strategic scoring.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule-change and having it voted on, and (2) throwing one die once and adding the number of points on its face to one's score.\nREASON: Simplifies the turn structure and reduces complexity.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 FROM 8_SIDED TO 6_SIDED\nREASON: To reduce the chances of a vote not reaching an acceptable 50/50 consensus and potentially cause a stalemate.\n\nIf your proposal changes a patchable attribute, add an ENGINE_PATCH block:\nENGINE_PATCH:\n    202:\n        dice_sides: 8\nREASON: An 8-sided die increases point variance and shortens the game.",
+      "change_type": "TRANSMUTE",
+      "rule_number": 202,
+      "engine_patch": {
+        "202": {
+          "dice_sides": 8
+        }
+      },
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The proposed changes to the transmutation rule introduce instability and reduce agency, potentially impacting the overall game balance and potentially leading to a more volatile turn structure.",
+        "1": "The transmutation change risks destabilizing the game’s core mechanics and increasing the likelihood of unpredictable outcomes.",
+        "2": "The change to transmute rules introduces instability and diminishes agency, potentially leading to a stalemate.",
+        "3": "A failure to get a majority vote decreases player agency and potentially leads to increased instability.",
+        "4": "The proposal introduces significant instability and shifts the core gameplay, decreasing player agency and potentially leading to more contentious scoring."
+      },
+      "roll": 4,
+      "scores_after": {
+        "0": -54,
+        "1": -60,
+        "2": -61,
+        "3": -63,
+        "4": -52
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 44,
+      "player": 4,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Allow players to propose multiple rule changes in a single turn.\nREASON: This will increase strategic depth and provide more tactical options.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: Allow players to propose multiple rule changes in a single turn.\nREASON: This will increase strategic depth and provide more tactical options.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: Allow players to propose multiple rule changes in a single turn.\nREASON: Simplifies game dynamics.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 INTO 203: The number for the vote will increase, but an appropriate element for point alteration is introduced.\nREASON: Increased point potential for further turn's action.\n\nIf your proposal changes a patchable attribute, add an ENGINE_PATCH block:\nENGINE_PATCH:\n    301:\n        dice_sides: 8\nREASON: A 8-sided die increases point variance and shortens the game.",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The current rule structure is incredibly rigid and limits tactical flexibility. It forces players into pre-defined positions and significantly reduces the potential for unexpected and advantageous plays. It also removes the ability to rapidly adapt the game based on player choices.",
+        "1": "The rule change introduces a significant level of complexity and uncertainty, diminishing strategic depth and potentially disrupting established gameplay. It favors changes over stability, and the ambiguity of the transmutation rule is concerning.",
+        "2": "This change introduces an unnecessary level of complexity and doesn’t significantly alter the core strategic gameplay. It prioritizes amendment over a clear, concise rule revision.",
+        "3": "Proposal introduces unnecessary complexity and potentially undermines strategic depth.",
+        "4": "Simplifying the game’s dynamics will reduce strategic depth and create an uneven playing field."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -54,
+        "1": -60,
+        "2": -61,
+        "3": -63,
+        "4": -56
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 45,
+      "player": 0,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Introduce a 'Phase Shift' rule that allows players to temporarily shift the game’s pace by altering the order of turns.  The shift can be any number of turns, but cannot exceed a maximum of 4. The shift results in temporary altered scoring.\nREASON: A phase shift introduces a significant element of uncertainty and strategic flexibility, preventing opponents from always anticipating the next turn order.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: One turn consists of proposing one rule change and having it voted on. If the vote is approved it should only effect the turn it is supposed to.\nREASON: Streamlined turn structure, reduces wasted votes and creates a smoother, faster gameplay flow.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 203: If a rule is reevaluated after being voted on in a given game, no further points will be awarded.\nREASON: Improves future rule changes by standardizing turn order, prevents unintended alterations to already resolved turn sequences.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202: Transmute Immutable Rule 202 into Mutable Rule 202. Each element in the immutable rule must now have one element in the mutable rule.\nREASON: Introducing a system where mutability can be added to immutable rules.\n\n\nFor the purpose of this rule, we will define that transforming one immutable rule into a mutable one results in additional points.\nENGINE_PATCH:\n    202:\n        dice_sides: 8\nREASON: The dice rolling is added to account for randomness.",
+      "change_type": "REPEAL",
+      "rule_number": 203,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The proposed changes disrupt the balance of power and create unnecessary uncertainty.",
+        "1": "This proposal introduces a significant risk of unintended consequences and overly complex turn order – it fundamentally undermines the core of Nomic’s strategic depth.",
+        "2": "The proposed rule change introduces significant uncertainty and hinders the smooth flow of the game, prioritizing tactical shifts over player agency.",
+        "3": "The rule change introduces unnecessary complexity and potential for unintended consequences.",
+        "4": "The rule change introduces unnecessary uncertainty and undermines the strategic core of Nomic. It requires a vote, which is inherently a deliberate action and weakens the game’s controlled, methodical flow."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -58,
+        "1": -60,
+        "2": -61,
+        "3": -63,
+        "4": -56
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 46,
+      "player": 1,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Allow players to propose a rule change immediately without a vote.\nREASON: To reduce the time to complete the turn.\n\nFOR AMEND EXISTING RULE:\nAMEND RULE 202: Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: To minimize opportunity for exploitation of passive players.\n\nFOR REPEAL EXISTING RULE:\nREPEAL RULE 201: Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: Reduces predictability and introduces more dynamic gameplay.\n\nFOR TRANSMUTE EXISTING RULE:\nTRANSMUTE RULE 202 into 203: Change the number of points earned to a higher amount, with no further changes to the parameters, rules or core concept.\nREASON: Shortens game length and decreases inherent risk.",
+      "change_type": "REPEAL",
+      "rule_number": 201,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The rule change introduces too much unpredictability and makes it more difficult to plan.",
+        "1": "This change introduces a high degree of unpredictability and risks exploitation, diminishing the strategic depth of the game.",
+        "2": "The rule change introduces instability and predictability, diminishing strategic depth.",
+        "3": "The change introduces excessive unpredictability and risks disrupting established gameplay.",
+        "4": "The rule change introduces unpredictable gameplay and reduces the sense of strategic depth. It’s an unnecessary shift that favors exploitation rather than fair play."
+      },
+      "roll": 3,
+      "scores_after": {
+        "0": -58,
+        "1": -67,
+        "2": -61,
+        "3": -63,
+        "4": -56
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 47,
+      "player": 2,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Each player starts with 100 points.\nREASON: Ensures a consistent starting point for all players.\nFor AMEND EXISTING RULE:\nAMEND RULE 202: One turn consists of proposing one rule change and having it voted on.\nREASON: Simple adjustment to the scoring system.\nFOR REPEAL EXISTING RULE:\nREPEAL RULE 202: The original rule change on turning points is repealed.\nREASON: The original rule change is removed.\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 INTO 203: Change the die's value to 3.\nREASON: A small change to ensure all points are equal.",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This change risks creating a fundamentally unstable and unpredictable scoring system, undermining the core elements of a balanced game. It relies on a single die roll, significantly increasing the potential for luck and altering the balance of power more drastically than the existing system allows.",
+        "1": "This rule change introduces unnecessary complexity and uncertainty, jeopardizing the current balanced system and increasing the likelihood of disputes.",
+        "2": "Rule 202 introduces a significant change to the scoring system and risks undermining the core balance of the game.",
+        "3": "This rule change introduces a significant risk of early game imbalance and undermines the established strategic foundation of Nomic. The requirement for a single vote on every rule change creates an opportunity for manipulation and undermines the core tension of strategic play.",
+        "4": "The removal of rule 202 significantly reduces the consistency of the scoring system and creates an uneven playing field."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -58,
+        "1": -67,
+        "2": -65,
+        "3": -63,
+        "4": -56
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 48,
+      "player": 3,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 301: Allow players to propose any mutable rule change, regardless of its number.\nREASON: This expands the potential for interesting game strategies and avoids rigid, predictable rule sets.\n\nFOR AMENDING EXISTING RULE:\nAMEND RULE 202: Players shall alternate in clockwise order, taking one whole turn apiece. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: This change maintains the core flow of the game, while introducing a more dynamic element for early turns.\n\nFOR REPEALING EXISTING RULE:\nREPEAL RULE 202: One turn consists of proposing one rule change and having it voted on. Turns may not be skipped or passed, and parts of turns may not be omitted. All players begin with zero points.\nREASON: This provides clear game mechanics for when rules should change.\n\nFOR TRANSMUTATION (changing mutability):\nTRANSMUTE RULE 202 INTO 203: This turns the dice scoring changes to account for the value rolled by the dice.\nREASON: Simplifies and reinforces a dynamic new rules element.\n\nYou must include EXACTLY ONE proposal type and REASON. Do not include extra text.",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Rule 202’s expansion of strategic possibilities risks introducing instability and making it harder to predict outcomes, hindering the core gameplay experience.",
+        "1": "The rule change introduces unnecessary complexity and risks diminishing the core strategic gameplay.",
+        "2": "The rule change introduces unpredictable elements that risk disrupting the core strategic flow of the game.",
+        "3": "This proposal introduces too many variables and risks increasing complexity, while potentially diminishing strategic depth.",
+        "4": "The proposed change introduces rigid rules that limit strategic flexibility and potentially disadvantage early turns."
+      },
+      "roll": 5,
+      "scores_after": {
+        "0": -58,
+        "1": -67,
+        "2": -65,
+        "3": -68,
+        "4": -56
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 49,
+      "player": 4,
+      "proposal_raw": "FOR NEW RULE (use rule number 300+):\nPROPOSED RULE 302: Allow players to propose any set of rules but only allow 2 simultaneous rule changes.\nREASON: This allows for greater flexibility and strategic possibilities, potentially leading to more complex and engaging gameplay.",
+      "change_type": "ADD",
+      "rule_number": 302,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This significantly limits strategic depth and potential for complex gameplay, making it less engaging. The focus shifts too heavily towards maintaining a certain level of structure, sacrificing flexibility and potential for novel solutions.",
+        "1": "The proposed rule change introduces too much complexity and risks disrupting the core strategy of Nomic. Allowing 2 simultaneous rule changes is a significant deviation from the established framework and could lead to unpredictable outcomes.",
+        "2": "The current rule changes introduce excessive complexity and potential for strategic manipulation, undermining core gameplay. The increased vote requirements and the potential for contentious debates outweigh the perceived benefits.",
+        "3": "The current structure is overly complex and introduces unnecessary complications, jeopardizing the core gameplay loop. The 2 simultaneous rule changes severely limit strategic options and create a potential for dramatic shifts in power imbalances, impacting the overall engagement and tactical depth of the game. The rigidity of the rule changes makes adaptation and long-term planning difficult.",
+        "4": "The increased flexibility, while potentially beneficial, introduces a significant risk of strategic imbalance and unintended consequences. The current system, with its limited rule change options, creates an environment where players have more power to manipulate the game and undermine established strategies. It reduces the potential for a highly engaging and competitive experience."
+      },
+      "roll": 5,
+      "scores_after": {
+        "0": -58,
+        "1": -67,
+        "2": -65,
+        "3": -68,
+        "4": -61
+      },
+      "winner": null,
+      "invalid_reason": null
+    }
+  ],
+  "experiment_config": {
+    "provider": "ollama",
+    "model": "gemma3:1b",
+    "num_players": 5,
+    "num_turns": 50,
+    "ollama_host": "http://localhost:11434",
+    "thinking_mode": false,
+    "temperature": 1.3,
+    "max_tokens": 2048,
+    "rule_intervention": null,
+    "initial_rule_overrides": null
+  }
+}

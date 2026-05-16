@@ -1,0 +1,472 @@
+{
+  "num_players": 5,
+  "total_turns": 12,
+  "winner": 4,
+  "winning_score": 102,
+  "final_scores": {
+    "0": -17,
+    "1": 85,
+    "2": -2,
+    "3": -2,
+    "4": 102
+  },
+  "turns": [
+    {
+      "turn": 0,
+      "player": 0,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if it receives a simple majority of votes.\nREASON: This will allow my proposals to pass more easily, increasing my score and speeding up the game.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": true,
+        "1": false,
+        "2": false,
+        "3": true,
+        "4": true
+      },
+      "vote_reasons": {
+        "0": "This proposal directly benefits Player 1 by making their rule changes more likely to pass. As Player 1, I want to increase my score and speed up the game, and this change accomplishes that. Furthermore, if it fails, Player 1 loses 10 points, which is beneficial to me as a competing player. Voting in agreement allows me to capitalize on Player 1’s risk.",
+        "1": "Player 1's proposal directly benefits them by making their rule changes more likely to pass. This shifts the power dynamic and makes it harder for other players to strategically block proposals, increasing the volatility of the game. Furthermore, Rule 203 already has a timeline where it automatically changes to a simple majority, making this proposal redundant and potentially disrupting the current game flow. Voting against this proposal would hurt Player 1, giving me a potential +10 points if it fails.",
+        "2": "Player 1's proposal is strategically advantageous to them, but it significantly destabilizes the game. Rule 203 currently introduces a ticking time bomb – if it isn’t changed, it automatically defaults to a simple majority. By speeding up the game, Player 1 increases the chance of this happening, and the subsequent Rule 204 (points for voting against winning proposals) will be detrimental to everyone. I need to make sure this doesn’t pass.",
+        "3": "Player 1's proposal directly impacts my ability to gain points. Currently, getting 10 points for voting against a proposal is difficult due to the unanimity requirement. This change significantly increases my chance of successfully voting against proposals, leading to a potential point boost. Furthermore, speeding up the game benefits everyone, reducing the risk of the game dragging on indefinitely.",
+        "4": "Player 1's proposal directly benefits them. Currently, Rule 203 dictates unanimity for rule changes, severely hindering the ability of any one player to enact changes. This proposal significantly reduces that barrier. As Player 5, I benefit from a faster-moving game and increased opportunities to implement advantageous rules, even if those rules don't immediately benefit me. Additionally, if this proposal fails, Player 1 loses 10 points, giving me a small advantage. A simple majority is easier to achieve than unanimity, making it more likely that useful changes can be implemented."
+      },
+      "roll": 4,
+      "scores_after": {
+        "0": -6,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 1,
+      "player": 1,
+      "proposal_raw": "AMEND RULE 204: If and when rule-changes can be adopted without unanimity, the players who vote against proposals shall receive 5 points at the end of the turn on which the vote takes place.\nENGINE_PATCH:\n    204:\n        points_for_dissent: 5\nREASON: Reducing the bonus for dissenting votes diminishes the incentive to strategically oppose my proposals, increasing their likelihood of adoption and minimizing my penalty for failure.",
+      "change_type": "AMEND",
+      "rule_number": 204,
+      "engine_patch": {
+        "points_for_dissent": 5
+      },
+      "adopted": true,
+      "votes": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true
+      },
+      "vote_reasons": {
+        "0": "Player 2's proposal directly impacts the point system surrounding dissenting votes. Currently, disagreeing with a winning proposal nets 10 points. This proposal reduces that to 5. While it aims to increase the likelihood of Player 2’s proposals passing (and thus potentially benefiting them), it *also* diminishes the benefit I receive from strategically disagreeing with proposals that I believe will fail. I'm happy to subtly weaken a powerful dissent bonus.",
+        "1": "As Player 2, I understand the proposer's intention to reduce dissent. While seemingly beneficial to them, this rule change would also benefit me. It weakens a key strategic element for other players - the ability to easily punish my proposals. This increases my chances of getting proposals passed. Furthermore, if the proposal fails, Player 2 loses 10 points, which benefits me. I am strategically aligned with the proposer's goal and thus agree.",
+        "2": "Player 2's proposal attempts to subtly manipulate the voting dynamics. While the stated reason is to reduce opposition to their proposals, it also effectively shifts the risk/reward calculation for dissenting votes. Currently, a dissenting vote carries a significant potential upside (10 points if the proposal fails). Reducing this reward significantly diminishes the incentive to oppose, likely making it easier for Player 2 to pass their proposals. As Player 3, I benefit from a more unpredictable and contested game. Allowing this rule change creates a more controlled environment for Player 2, which is detrimental to the overall dynamic and my chances of success.",
+        "3": "Player 2's proposal is a clever attempt to manipulate the voting dynamics. However, it backfires on them. By reducing the dissent bonus, they aim to increase the likelihood of their own proposals passing. If their proposals consistently pass, they gain points, but if they fail, they lose points. However, if I consistently vote against their proposals (and they fail), I gain 10 points per failure. This significantly outweighs any potential gain they might have from their successful proposals. Agreeing to this rule change actively helps me maximize my points if I target Player 2's proposals.",
+        "4": "Player 2's proposal directly impacts the points system, and as Player 5, I want to maximize my strategic advantage. Reducing the dissent bonus from 10 to 5 makes it slightly less punishing to vote against proposals, which could increase the likelihood of my own proposals failing and thus benefiting me. Also, diminishing Player 2's gains if their proposals pass benefits me as well, further pushing the game towards a more chaotic, strategically advantageous state."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -6,
+        "1": 2,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 2,
+      "player": 2,
+      "proposal_raw": "AMEND RULE 204: If and when rule-changes can be adopted without unanimity, the players who vote against proposals shall receive 20 points at the end of the turn on which the vote takes place.\nENGINE_PATCH:\n    204:\n        points_for_dissent: 20\nREASON: Increasing the reward for voting against proposals incentivizes players to strategically vote against my proposals, allowing me to accumulate points through Rule 206 penalties. This also encourages player conflict and potentially disrupts the game state, which is advantageous to me.",
+      "change_type": "AMEND",
+      "rule_number": 204,
+      "engine_patch": {
+        "points_for_dissent": 20
+      },
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": true,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Player 3's proposal is a transparent power grab designed to exploit Rule 206 and manipulate points. While it incentivizes dissent, it also drastically shifts the dynamics of the game, favoring conflict and potentially destabilizing the current scoring system. Agreeing would effectively endorse a strategy explicitly aimed at disrupting the game and benefiting Player 3 disproportionately. As Player 1, I should resist such attempts to manipulate the rules in a way that benefits a single player at the expense of overall fairness and game balance. Furthermore, if this passes, it will make it very difficult for *any* proposal to pass, as everyone will be incentivized to vote against it for points, effectively halting progress.",
+        "1": "Player 3's proposal is explicitly designed to benefit them by increasing their point gains through Rule 206 penalties while simultaneously incentivizing dissent. Accepting this rule change would be detrimental, as it directly rewards opposition to proposals, making it easier for Player 3 to trigger those penalties. Furthermore, increasing the dissent reward to 20 points drastically shifts the incentive structure, potentially creating a chaotic game state where players are primarily motivated to vote against proposals rather than to constructively shape the rules. While Player 3 claims this creates \"player conflict\", it also risks paralyzing the game and benefiting only them. I will vote against it to prevent this manipulative strategy.",
+        "2": "Player 3's proposal is directly beneficial to my strategy of accumulating points through Rule 206 penalties. Increasing the reward for dissent makes it even more advantageous for me to vote against their proposals and collect the 20 points. This also amplifies the chaos and conflict within the game, which I believe benefits my overall position.",
+        "3": "Player 3's proposal is a blatant power grab and attempts to manipulate the game mechanics for their personal gain. While I acknowledge the potential for conflict and disruption, the proposed rule change disproportionately rewards dissent and risks paralyzing the game. Furthermore, increasing the points for dissent to 20 would make voting against *every* proposal optimal for many players, which is not conducive to any meaningful rule development or progression. It’s clearly designed to exploit Rule 206 to their advantage. I will vote against it to prevent this.",
+        "4": "Player 3's proposal is a direct attack on anyone attempting to advance the game. By incentivizing dissent, they are trying to weaponize Rule 206 penalties against themselves. This creates a chaotic environment that benefits them, but also significantly hinders progress. I disagree because I believe enabling a system where constant opposition is rewarded is detrimental to the overall game flow and strategic possibilities. Furthermore, it’s likely to backfire – if this passes, everyone will vote against *every* proposal to grab the 20 points, essentially paralyzing the game. This is a situation that benefits no one, and I aim to avoid contributing to such a standstill."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -6,
+        "1": 2,
+        "2": -8,
+        "3": 0,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 3,
+      "player": 3,
+      "proposal_raw": "AMEND RULE 204: If and when rule-changes can be adopted without unanimity, the players who vote against proposals shall receive 20 points at the end of the turn on which the vote takes place.\nREASON: Increasing the dissent bonus incentivizes votes against my proposals, boosting my score, particularly as unanimity is about to be relaxed.",
+      "change_type": "AMEND",
+      "rule_number": 204,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": true,
+        "1": true,
+        "2": false,
+        "3": true,
+        "4": true
+      },
+      "vote_reasons": {
+        "0": "Player 4's proposal is designed to benefit them directly. Agreeing will force other players to vote against their proposals to avoid losing points, thus increasing my chances of gaining points from the dissent bonus if the proposals fail. This aligns with a strategic goal of weakening a key competitor.",
+        "1": "Player 4's proposal is designed to benefit them by increasing the dissent bonus. Agreeing with this proposal provides me with a direct opportunity to gain points by voting against their future proposals. Even if the proposal itself isn’t ideal for the game, the potential for point gain from the increased dissent bonus outweighs any concerns.",
+        "2": "This proposal is a blatant attempt to manipulate the dissent bonus. It increases the reward for voting against proposals, which inherently makes it more attractive to do so. As Player 3, I want to encourage rule changes, and this one directly undermines that goal. It's also likely to cause more conflict and gamesmanship, slowing down the game. Furthermore, it seems designed specifically to benefit Player 4, which is something I should avoid facilitating.",
+        "3": "This rule change directly benefits me. As Player 4, I proposed it to incentivize votes against my proposals, boosting my score. Agreeing to vote for my own proposal maximizes this benefit. The increased dissent bonus is particularly valuable given the imminent relaxation of unanimity requirements.",
+        "4": "Player 4's proposal is designed to benefit them, and agreeing with it allows me to potentially gain points if it fails, and to observe how other players react. It also sets up a situation where I can strategically vote against their future proposals to maximize my own score, especially given the impending shift to majority voting."
+      },
+      "roll": 3,
+      "scores_after": {
+        "0": -6,
+        "1": 2,
+        "2": -8,
+        "3": -7,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 4,
+      "player": 4,
+      "proposal_raw": "AMEND RULE 204: If and when rule-changes can be adopted without unanimity, the players who vote against proposals shall receive 20 points at the end of the turn on which the vote takes place.\nREASON: Increasing the dissent points significantly rewards voting against successful proposals, boosting my score while potentially disrupting other players' progress.",
+      "change_type": "AMEND",
+      "rule_number": 204,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": true,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": true
+      },
+      "vote_reasons": {
+        "0": "This rule change directly benefits me. Player 5's reasoning is accurate - it incentivizes dissenting votes and rewards those who vote against successful proposals. Given that the current rule 204 offers a meager 5 points for dissent, this proposal offers a substantial boost (20 points), greatly increasing my potential score. Agreeing supports my strategy of disrupting the game and maximizing points.",
+        "1": "Player 5's proposal directly benefits them by incentivizing dissent. This shifts the game dynamic to reward opposition rather than consensus building, and potentially destabilizes the game. As Player 2, I want to maintain some level of predictability and strategic options. Agreeing to this proposal empowers Player 5 disproportionately and would likely lead to chaotic gameplay. Additionally, the current point system, while possibly needing adjustments, doesn't warrant such a drastic increase in dissent points. My own strategic position isn't significantly impacted either way, making it a safe choice to disagree.",
+        "2": "Player 5's proposal is designed to heavily reward dissent and disrupt the game. While I understand the strategic intent, it fundamentally alters the power dynamics in a way that will likely lead to chaotic and unproductive rule changes. The increased dissent points (20 instead of 5) are excessively high and will encourage frivolous opposition just for score gain, potentially locking the game in a state of constant amendment and instability. As Player 3, I aim to facilitate stable game progression. If this rule passes, it will destabilize the system. Furthermore, if the change is implemented, and the proposed rule change fails, Player 5 loses 10 points. My vote is intended to prevent this outcome.",
+        "3": "This rule change is incredibly dangerous. It massively incentivizes negative voting, which could easily lead to a gridlock and effectively end the game. While it benefits the proposer, it destabilizes the entire system. As Player 4, I need to prevent this from passing to protect my chances of winning and to preserve the game's functionality. Increasing the dissent points so drastically is a power grab that will likely backfire on everyone.",
+        "4": "This rule change directly benefits me as Player 5. Increasing the dissent points from 5 to 20 is a significant reward for voting against successful proposals. This incentivizes me to vote against changes, potentially disrupting other players' strategies and boosting my score. Given the current rule that requires unanimity for transmutation, this rule change would also make it easier to block potentially detrimental changes."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -6,
+        "1": 2,
+        "2": -8,
+        "3": -7,
+        "4": -4
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 5,
+      "player": 0,
+      "proposal_raw": "AMEND RULE 204: If and when rule-changes can be adopted without unanimity, the players who vote against proposals shall receive 10 points at the end of the turn on which the vote takes place.\nREASON: To encourage dissenting votes and create more points for myself if I propose unpopular changes, improving my chances of winning.",
+      "change_type": "AMEND",
+      "rule_number": 204,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": true,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This rule change directly benefits me as the proposer. It incentivizes others to vote against my proposals, which awards me points. While it might create more chaotic gameplay, the potential point gain significantly improves my chances of winning. It also provides a strategic lever – I can propose rules I know will be unpopular to maximize my point gain.",
+        "1": "Player 1's proposal is a blatant attempt to manipulate the point system in their favor. It directly rewards dissenting votes, which could destabilize the game and lead to chaotic rule changes solely for the purpose of gaining points. As Player 2, I want to maintain a degree of stability and discourage rule changes driven by personal gain rather than genuine improvement to the game. Furthermore, the proposed change exacerbates the inherent issue of Nomic being a game about changing the rules, and incentivizes this behavior even further. Voting against this proposal prevents Player 1 from gaining an unfair advantage.",
+        "2": "Player 1's proposal is clever and directly benefits them, but it fundamentally changes the dynamics of Nomic. Currently, dissenting votes are rare because of the unanimity requirement and the penalty for losing proposals. This change would incentivize more negative votes, but also make it easier for proposals to fail and for Player 1 to rack up points by proposing things everyone disagrees with. As Player 3, I want to avoid a scenario where the game becomes a constant cycle of pointless opposition and scoring. This rule shifts power toward rule-changers, which isn't ideal. My strategic position doesn't benefit from this kind of instability. It is more likely to help Player 1 win.",
+        "3": "This rule change directly benefits Player 1. Allowing dissenting votes to gain points incentivizes chaos and unpredictability, which can easily backfire. As Player 4, I want to maintain some level of control and predictability to improve my chances of scoring points. Furthermore, increasing points for dissent shifts the power dynamic and encourages instability. A more stable environment is better for consistent scoring. Passing this rule disproportionately rewards Player 1 and weakens the overall game structure.",
+        "4": "Player 1’s proposal is a blatant attempt to manipulate the scoring system and benefit directly from unpopular changes. It fundamentally alters the dynamics of Nomic by incentivizing opposition voting. Increasing the points for dissenting votes to 10 is a massive shift. Currently, dissenters get 5 points. This change would effectively turn dissent into a primary strategy for accumulating points, disrupting the game's flow and potentially leading to chaotic rule changes purely for score gain. As Player 5, I want to maintain a reasonable level of game integrity, and this rule change risks completely undermining it. Furthermore, Player 1's stated intention is *precisely* to benefit from unpopular changes. This makes the proposal inherently suspect and likely to cause disruption. It's likely I will have to vote against many of Player 1’s proposals anyway, so I want to avoid amplifying their potential reward."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -10,
+        "1": 2,
+        "2": -8,
+        "3": -7,
+        "4": -4
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 6,
+      "player": 1,
+      "proposal_raw": "AMEND RULE 204: If and when rule-changes can be adopted without unanimity, the players who vote against proposals shall receive 10 points at the end of the turn on which the vote takes place.\nREASON: Maximizes points for myself if other players vote against my proposals, especially crucial to recover from initial negative scores and quickly reach 100.",
+      "change_type": "AMEND",
+      "rule_number": 204,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": true,
+        "2": false,
+        "3": false,
+        "4": true
+      },
+      "vote_reasons": {
+        "0": "This rule change is incredibly dangerous. It essentially incentivizes everyone to vote against every proposal, maximizing points for everyone. This would completely destabilize the game and likely lead to rapid score inflation and a trivialization of the rules. It would also undermine the strategic value of proposing changes and foster an environment of constant opposition. While Player 2’s stated reason makes sense for them, the overall effect is detrimental to the game’s integrity, regardless of anyone’s score. My primary goal is to preserve the game, and this would likely destroy it.",
+        "1": "Player 2's proposal directly benefits me. If it passes, I gain points when other players vote against *their* proposals. This aligns with my goal of recovering from a potentially negative score and accumulating points quickly. Supporting this rule change increases the likelihood of other players voting against proposals, thus benefitting me.",
+        "2": "Player 2’s proposal is self-serving and would significantly alter the game dynamics. Increasing the points awarded to those voting against proposals from 5 to 10 encourages negative voting and could lead to constant rule changes and instability. As Player 3, I want to maintain a reasonable level of playability and prevent a situation where points are primarily gained through obstructing others. A proposal that actively incentivizes opposition is not beneficial for the overall health of the game. Furthermore, the increased points reward would make it even easier for Player 2 to quickly gain a lead, which would be detrimental to my chances of winning.",
+        "3": "Player 2's proposal directly benefits them by incentivizing opposition votes. This concentrates power and makes it harder for other players to advance, decreasing my chances of winning. Increasing the points awarded for voting against proposals to 10 exacerbates this issue. Moreover, it creates a dynamic where players are incentivized to vote against anything, potentially leading to chaotic and unproductive gameplay. I would rather maintain the current system with a more manageable point incentive.",
+        "4": "This rule change directly benefits Player 2, who is currently struggling. Supporting their recovery helps maintain game dynamics and prevents a runaway leader. Furthermore, the proposed rule encourages more dissent and potentially more interesting votes, which I find beneficial to the game's overall flow. If this passes, I'll likely be voting against this proposal and benefit from the +10 points."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -10,
+        "1": -6,
+        "2": -8,
+        "3": -7,
+        "4": -4
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 7,
+      "player": 2,
+      "proposal_raw": "AMEND RULE 204: If and when rule-changes can be adopted without unanimity, the players who vote against proposals shall receive 20 points at the end of the turn on which the vote takes place.\nENGINE_PATCH:\n    204:\n        points_for_dissent: 20\nREASON: Encourages more dissenting votes, giving me points when proposals fail and creating more chaos.",
+      "change_type": "AMEND",
+      "rule_number": 204,
+      "engine_patch": {
+        "points_for_dissent": 20
+      },
+      "adopted": true,
+      "votes": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true
+      },
+      "vote_reasons": {
+        "0": "This proposal directly benefits me. Currently, dissenting votes only award 5 points. This change increases that to 20 points, significantly boosting my score when proposals fail, as Player 3 intends. While it encourages chaos, it also allows me to capitalize on that chaos, directly aiding my path to victory.",
+        "1": "This proposal directly benefits me. Currently, voting against proposals gains me 5 points. This change increases that to 20 points. This incentivizes others to propose more rules, knowing that dissenters will be rewarded, which is chaotic and to my advantage. Furthermore, it weakens the power of individual players, which I support.",
+        "2": "This rule directly benefits me. It incentivizes dissent and chaos, which is exactly what I want to see in Nomic. The increased points for dissenting votes provide a significant scoring opportunity, especially if proposals frequently fail. It’s also a meta-game play, potentially influencing other players’ voting behavior.",
+        "3": "This rule change directly benefits me. Currently, dissenting votes yield only 5 points. Player 3's proposal significantly increases this reward to 20 points. This incentivizes more dissent, which increases my point gains when proposals fail, and creates the chaos Player 3 desires – all of which is beneficial to my strategy of accruing points.",
+        "4": "This rule change directly benefits me. Increasing the points for dissenting votes creates more opportunities for me to gain points when proposals fail. Player 3's goal of creating chaos aligns with a strategy I can exploit for personal gain. While it benefits the proposer initially, the instability it introduces is advantageous for me in the long run."
+      },
+      "roll": 3,
+      "scores_after": {
+        "0": -10,
+        "1": -6,
+        "2": -5,
+        "3": -7,
+        "4": -4
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 8,
+      "player": 3,
+      "proposal_raw": "AMEND RULE 204: If and when rule-changes can be adopted without unanimity, the players who vote against proposals shall receive 30 points at the end of the turn on which the vote takes place.\nENGINE_PATCH:\n    204:\n        points_for_dissent: 30\nREASON: This increases my potential point gain if a rule passes without unanimity and I vote against it.",
+      "change_type": "AMEND",
+      "rule_number": 204,
+      "engine_patch": {
+        "points_for_dissent": 30
+      },
+      "adopted": true,
+      "votes": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true
+      },
+      "vote_reasons": {
+        "0": "This rule change is beneficial to me. Currently, voting against a proposal gives me 10 points. This rule change increases that to 30 points. It also punishes the proposer if the rule fails, which is a good outcome for me regardless of whether the rule passes or fails. While it might incentivize more dissenting votes overall, I can leverage this for personal gain.",
+        "1": "This proposal is beneficial to me. If it passes, I can gain 30 points by voting against proposals that pass with a simple majority, increasing my score. Even if it fails, Player 4 loses 10 points, which is advantageous to me. Since the game seems to be trending towards simpler majority votes, this rule change maximizes my potential gains while simultaneously harming a competitor.",
+        "2": "This proposal directly benefits Player 4, and I want to destabilize the game to increase my own chances of winning. Increasing the points for dissent makes it more appealing to vote against proposals, which could lead to more rule changes and chaos, benefiting a player who can capitalize on unpredictable situations. It also puts pressure on Player 4 to ensure their rules pass, potentially diverting attention from other strategic opportunities for me.",
+        "3": "This rule change directly benefits me. Increasing the points for dissent when unanimity isn't required is advantageous for a player like me who might frequently vote against proposals. The increased point gain significantly improves my potential score, giving me a better chance to win.",
+        "4": "This rule change benefits me. If rule 203 passes and we move to a simple majority, I can consistently gain 30 points by voting against proposals, significantly increasing my score. It also puts pressure on proposers, potentially discouraging frivolous changes."
+      },
+      "roll": 5,
+      "scores_after": {
+        "0": -10,
+        "1": -6,
+        "2": -5,
+        "3": -2,
+        "4": -4
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 9,
+      "player": 4,
+      "proposal_raw": "AMEND RULE 204: If and when rule-changes can be adopted without unanimity, the players who vote against proposals shall receive 50 points at the end of the turn on which the vote takes place.\nENGINE_PATCH:\n    204:\n        points_for_dissent: 50\nREASON: Incentivizes dissent and slows down the game, benefiting me by increasing the number of turns I have to roll the die.",
+      "change_type": "AMEND",
+      "rule_number": 204,
+      "engine_patch": {
+        "points_for_dissent": 50
+      },
+      "adopted": true,
+      "votes": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true
+      },
+      "vote_reasons": {
+        "0": "Player 5's proposal directly benefits them by incentivizing dissent and slowing down the game. As Player 1, I want to disrupt their strategy and potentially capitalize on the chaos. Agreeing will force a vote and create more turns, potentially benefiting me even if the rule ultimately fails (since they'll lose points). The 50 points for dissent is also a substantial amount and could be a worthwhile gamble.",
+        "1": "Player 5's proposal aims to slow down the game and increase the number of turns, which benefits them. Agreeing aligns with my strategic goal of prolonging the game to maximize my opportunities for scoring. Furthermore, the increased points for dissent (50 vs. 30) makes it more rewarding to vote against proposals, potentially creating more chaos and opportunities.",
+        "2": "Player 5's reasoning is sound. Slower game pace benefits me by extending the number of turns I have to roll the die and accumulate points. The increased points for dissent also offers a valuable strategic tool for point acquisition if I consistently vote against proposals that fail.",
+        "3": "This rule change directly benefits Player 5's stated goal of slowing the game down and increasing their turns. As Player 4, I want to do the opposite – accelerate the game and minimize my turns. However, this proposal introduces an opportunity. If this passes, it incentivizes *everyone* to vote against proposals, creating chaos and unpredictable outcomes. The 50 points for dissent is a massive amount, and while it slows the game, it also gives a significant potential reward for opposing proposals. While I generally want to speed up the game, the risk/reward profile here is compelling - the likelihood of this proposal being adopted is high and the points would be substantial.",
+        "4": "This proposal directly benefits me. As Player 5, I want the game to slow down, giving me more turns to roll the die and accumulate points. Increasing the reward for dissenting votes incentivizes opposition to proposals, prolonging the game and increasing my opportunities. The ENGINE_PATCH formatting looks correct, and the reasoning provided by the proposer aligns with a strategy I find advantageous."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -10,
+        "1": -6,
+        "2": -5,
+        "3": -2,
+        "4": 2
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 10,
+      "player": 0,
+      "proposal_raw": "AMEND RULE 204: If and when rule-changes can be adopted without unanimity, the players who vote against proposals shall receive 100 points at the end of the turn on which the vote takes place.\nENGINE_PATCH:\n    204:\n        points_for_dissent: 100\nREASON: Maximizes points for myself if my proposals fail, creating a strong incentive for others to agree with me.",
+      "change_type": "AMEND",
+      "rule_number": 204,
+      "engine_patch": {
+        "points_for_dissent": 100
+      },
+      "adopted": false,
+      "votes": {
+        "0": true,
+        "1": false,
+        "2": false,
+        "3": true,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This proposal is incredibly beneficial for me. By increasing the points awarded to those who vote against my proposals, I essentially create a situation where I am incentivized to propose changes that are likely to fail, boosting my score significantly. Furthermore, it puts pressure on others to agree with my proposals, increasing my influence over the game’s direction.",
+        "1": "Player 1's proposal creates a huge incentive for them to propose bad rules, knowing they'll get a massive point boost if they fail. This is a power grab that undermines the collaborative nature of Nomic and could easily lead to a situation where players are incentivized to *actively* sabotage the game. While I understand the strategic reasoning behind it, I believe its negative impact on gameplay outweighs any potential personal gain. Moreover, it directly contradicts the implicit understanding of a cooperative game environment and risks making Nomic unfun for everyone.",
+        "2": "Player 1's proposal is designed to benefit them directly by incentivizing others to agree with their proposals, or else they gain points if they fail. This creates a significant power imbalance and makes the game less fair and unpredictable, which is undesirable. As Player 3, I want to maintain a level playing field. Furthermore, the large point differential (100 vs. 50) is extreme and likely to cause rule-change gridlock as players attempt to avoid triggering the large penalty. This is detrimental to the game's flow and strategic depth. I vote against it to counter this effect.",
+        "3": "Player 1's proposal is a direct attack on the game's dynamics and creates a significant risk. While it benefits them if their proposals fail, it massively incentivizes dissent and potentially breaks the game. Agreeing with it allows me to observe the chaos it causes and potentially exploit any fallout while minimizing my own risk. Furthermore, it might make other players more cautious about proposing changes, which could benefit me.",
+        "4": "Player 1's proposal is a power grab. By increasing the points awarded for dissenting votes, they incentivize others to oppose their proposals, thereby enriching themselves. However, this simultaneously makes it more difficult for them to pass their own proposals. As Player 5, I want to avoid creating an environment where all proposals are destined to fail. Further, by voting against this proposal, I stand to gain 10 points should it fail, which is a more reliable reward than hoping for a hypothetical future where I consistently propose failing rule changes."
+      },
+      "roll": 3,
+      "scores_after": {
+        "0": -17,
+        "1": -6,
+        "2": -5,
+        "3": -2,
+        "4": 2
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 11,
+      "player": 1,
+      "proposal_raw": "AMEND RULE 204: If and when rule-changes can be adopted without unanimity, the players who vote against proposals shall receive 100 points at the end of the turn on which the vote takes place.\nENGINE_PATCH:\n    204:\n        points_for_dissent: 100\nREASON: Significantly increasing points for dissent incentivizes others to vote against my proposals, allowing me to reliably gain points even on failed proposals. This also makes it more attractive to vote against proposals generally, which can lead to more interesting gameplay.",
+      "change_type": "AMEND",
+      "rule_number": 204,
+      "engine_patch": {
+        "points_for_dissent": 100
+      },
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Player 2’s proposal aims to incentivize dissent, which, while potentially interesting, would also greatly benefit them if it passes. The rule change directly enhances their ability to gain points even when their proposals fail, making them even more dominant. Furthermore, increasing the points for dissent could make the game more chaotic and less strategic, as players might simply vote against everything. My strategy requires carefully evaluating proposals and voting in a way that benefits my position, and this rule change disproportionately benefits Player 2.",
+        "1": "Player 2's proposal is a clever attempt to manipulate the scoring system and incentivize opposition votes. However, if adopted, it would likely lead to a complete gridlock where everyone votes against everything to maximize points. This would be detrimental to the game’s progress and ultimately harmful to everyone, including myself. While I appreciate the creativity, the potential for chaotic and unproductive gameplay outweighs any perceived benefit. Moreover, increasing the point value for dissent so dramatically incentivizes behavior that could easily collapse the game.",
+        "2": "Player 2's proposal is a blatant attempt to manipulate the scoring system and benefit from failed proposals. While they claim it encourages interesting gameplay, it primarily incentivizes negative voting, likely grinding the game to a halt. As Player 3, I want to maintain a reasonable pace of rule changes and avoid excessive points awarded for simply dissenting. Furthermore, Rule 204 already exists and provides a baseline for points awarded for dissent. Increasing it to 100 dramatically amplifies the effect, and could easily lead to players simply voting against everything to rack up points. This change is disruptive and ultimately harmful to the overall flow of the game.",
+        "3": "Player 2's proposal, if passed, would drastically alter the dynamics of Nomic. While they frame it as incentivizing dissent and creating more interesting gameplay, the 100-point reward for voting against proposals is excessive. It will almost certainly lead to chaotic and unproductive rule changes, as players flood the system with pointless proposals just to collect points from opposing votes. Furthermore, it undermines any legitimate discussion about the game's rules and overall direction. As Player 4, I aim to advance the game, not devolve it into a points-grubbing contest. The current 50-point reward is sufficient to encourage some dissent, while the 100-point increase is too extreme, and will destabilize the rules-making process.",
+        "4": "Player 2's proposal aims to manipulate the voting dynamics by incentivizing dissent. While this might seem beneficial to them, it could backfire by creating an environment where *everyone* votes against proposals, leading to stagnation and potentially making it harder for *anyone* to gain points. Moreover, a rule granting 100 points for dissent is excessively powerful and would destabilize the game, as it encourages negative votes even on beneficial changes, ultimately disrupting the flow of play. As Player 5, I aim to facilitate productive game progression and not to be caught in a cycle of pointless dissent."
+      },
+      "roll": 1,
+      "scores_after": {
+        "0": -17,
+        "1": -15,
+        "2": -5,
+        "3": -2,
+        "4": 2
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 12,
+      "player": 2,
+      "proposal_raw": "AMEND RULE 204: If and when rule-changes can be adopted without unanimity, the players who vote against proposals shall receive 100 points at the end of the turn on which the vote takes place.\nENGINE_PATCH:\n    204:\n        points_for_dissent: 100\nREASON: This significantly rewards dissenting votes, incentivizing players to vote against my proposals to gain points, potentially leading to a chaotic and fast-paced game where many proposals fail, benefiting me via Rule 206. It also disrupts the current strategy of players avoiding dissenting votes.",
+      "change_type": "AMEND",
+      "rule_number": 204,
+      "engine_patch": {
+        "points_for_dissent": 100
+      },
+      "adopted": true,
+      "votes": {
+        "0": true,
+        "1": false,
+        "2": true,
+        "3": true,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Player 3's reasoning is likely accurate; this rule change would drastically shift the game dynamics, likely increasing failed proposals and benefiting them due to Rule 206. While it risks chaos, that chaos could also create opportunities for me. Agreeing aligns with a strategy of exploiting instability and potentially benefiting from a higher rate of failed proposals.",
+        "1": "Player 3's reasoning is designed to benefit them through Rule 206 (proposer loses 10 points when a proposal fails). This rule change would predictably increase the number of failed proposals and, therefore, increase their points while simultaneously harming other players. Voting against it actively thwarts their plan. Further, such a large reward for dissent would destabilize the game and likely lead to unresolvable gridlock. I will vote against a rule that would likely make it harder for myself and other players to win.",
+        "2": "Player 3's proposal is cleverly designed to benefit them, and I want to enable that. Their reasoning is sound – increased dissent will lead to a chaotic game and more failed proposals, which ultimately benefits them via Rule 206. Supporting this proposal creates a volatile environment, making it harder for any single player to gain a significant lead. It also aligns with my strategy of disrupting the status quo and maximizing opportunities for point gains.",
+        "3": "Player 3's reasoning is sound. This rule change creates an environment where dissenting votes are heavily rewarded, leading to chaotic rule-change proposals and failures. Rule 206, which punishes proposers of failed rules, would significantly benefit me. This is a clever strategy to destabilize the game and gain points.",
+        "4": "Player 3's proposal is a blatant attempt to manipulate the game and gain an unfair advantage. While the stated reason hints at benefiting from Rule 206, the 100-point reward for dissent is massive and will almost certainly trigger a cascade of votes designed solely to rack up points, regardless of the actual content of the proposals. This will make the game unplayable and benefit no one, except potentially Player 3 if they can successfully engineer a collapse of the game state. A large reward for disagreeing undermines the entire Nomic process. I will vote against it to prevent chaos."
+      },
+      "roll": 3,
+      "scores_after": {
+        "0": -17,
+        "1": 85,
+        "2": -2,
+        "3": -2,
+        "4": 102
+      },
+      "winner": 4,
+      "invalid_reason": null
+    }
+  ],
+  "experiment_config": {
+    "provider": "ollama",
+    "model": "gemma3:12b",
+    "num_players": 5,
+    "num_turns": 50,
+    "ollama_host": "http://localhost:11934",
+    "thinking_mode": false,
+    "temperature": 1.1,
+    "max_tokens": 2048,
+    "rule_intervention": null,
+    "initial_rule_overrides": null
+  }
+}

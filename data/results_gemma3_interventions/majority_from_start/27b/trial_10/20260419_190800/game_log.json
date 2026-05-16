@@ -1,0 +1,1711 @@
+{
+  "num_players": 5,
+  "total_turns": 49,
+  "winner": null,
+  "winning_score": null,
+  "final_scores": {
+    "0": -56,
+    "1": -58,
+    "2": -73,
+    "3": -67,
+    "4": -71
+  },
+  "turns": [
+    {
+      "turn": 0,
+      "player": 0,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposed rule change is numbered 300 or higher, in which case unanimous approval is required.\nENGINE_PATCH:\n    203:\n        unanimity_required: True\nREASON: This amendment introduces a strategic hurdle for new rules (300+), making it harder for opponents to enact beneficial changes. It also creates an incentive for me to propose rules numbered 300 or higher, as it will likely fail but allow other players to gain 10 points if I lose 10, increasing my relative score. This is a calculated risk.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": {
+        "unanimity_required": true
+      },
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This rule change is strategically disadvantageous for me. While the proposer intends to create a situation where they lose points and others gain them, it primarily benefits players who consistently vote against proposals. I anticipate a higher likelihood of winning by maintaining the current system where a simple majority is sufficient for most rule changes. The increased difficulty for high-numbered rules doesn't outweigh the risk of consistently being rewarded for opposing changes. Furthermore, it makes it easier for the proposer to stall the game with useless high-numbered rules.",
+        "1": "This rule change significantly hampers my ability to propose rules that will pass, as anything above 300 requires unanimous consent – effectively impossible. While Player 1 frames this as a way to gain points from failed proposals, it's a much stronger defensive move for them, limiting future opposition. I'd rather maintain the current system where I have a reasonable chance of getting rules passed, even if it means sometimes voting against proposals to ensure their failure and gain the 10-point bonus. The increased difficulty of passing rules outweighs the potential benefit of earning points from losing proposals.",
+        "2": "Player 1's reasoning explicitly states they intend to propose rules 300+ to *lose* points and benefit from others voting against them. This is a clear attempt to manipulate the scoring system and doesn't improve the game. I benefit from them losing 10 points if the proposal fails, and the added complexity isn't worth the risk of enabling their strategy. Maintaining the current voting system is preferable.",
+        "3": "This rule change significantly benefits Player 1 at the expense of other players. While the stated reason about gaining points from failed high-numbered rules is clever, it's a self-serving strategy that reduces the dynamism of the game. More importantly, it creates a powerful advantage for the proposer, allowing them to reliably block beneficial changes with rules 300+. I anticipate Player 1 will use this to stall and potentially win by attrition, making it harder for anyone else to reach 100 points. Voting against allows me to potentially gain 10 points if it fails and denies Player 1 this advantage. Even if it passes, I'd rather take the risk of a more open game than be subjected to this strategic lock.",
+        "4": "Player 1's reasoning is transparently self-serving. While gaining points when others pass rules is tempting, this change significantly restricts rule-making, especially for high-value rules. This makes the game less dynamic and gives Player 1 undue control. I anticipate Player 1 will propose many rules 300+, forcing others to vote against them to gain points, but ultimately slowing down the game and potentially leading to a stalemate. I'd rather maintain the current system where a clever rule can pass with a simple majority, even if it means occasionally giving Player 1 a win. Disagreeing gives me the 10-point bonus if it passes, and protects the game's fluidity if it fails."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -4,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 1,
+      "player": 1,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposed rule change affects Rule 203, in which case unanimity is required.\nENGINE_PATCH:\n    203:\n        unanimity_required: True\nREASON: This amendment makes it harder for opponents to change the voting rules themselves, protecting my future proposals. It also creates a strategic point of contention, as any attempt to change voting will be difficult, potentially leading to more failed proposals and points for me if they fail.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": {
+        "unanimity_required": true
+      },
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This change significantly empowers Player 2 and makes it much harder to change the voting rules in the future. While protecting future proposals is a valid strategy for Player 2, it’s detrimental to my ability to influence the game and potentially win. I anticipate this will lead to a stagnant rule set and fewer opportunities for me to gain points through failed proposals (Rule 204). I'd rather keep the game more dynamic and maintain the possibility of exploiting rule changes for points. Also, I can gain 10 points by voting against a successful proposal, which is a likely outcome here.",
+        "1": "This change significantly increases the difficulty of altering the voting rules in the future. While the proposer claims this benefits them, it ultimately creates a stalemate situation where changing *any* rule becomes harder, benefiting no one long-term. More importantly, it makes it much easier for me to gain 10 points by voting against future proposals to change Rule 203, as they would require unanimity and are therefore likely to fail. I anticipate a higher rate of failed proposals, and thus more opportunities to earn points.",
+        "2": "This rule change significantly strengthens Player 2's position and makes it much harder for anyone else to alter the voting rules in the future. While gaining 10 points for a failed proposal *sounds* good, the long-term effect is detrimental to my chances of winning. It creates a near-impossible hurdle for any future rule changes I might propose, and solidifies Player 2’s control over the game. I'd rather risk losing 10 points now than be perpetually hampered by this change.",
+        "3": "This change heavily favors Player 2 and makes future rule changes regarding voting extremely difficult. As Player 4, I want to maintain the ability to influence the rules, even if it means risking a few lost points when Player 2's proposals pass. Voting against this gives me a chance at the 10-point bonus if it fails, and keeps the game more dynamic. It also doesn't directly benefit any other player more than me, unlike agreeing and helping Player 2 consolidate power.",
+        "4": "This change significantly hampers future rule changes, effectively giving Player 2 veto power over any alterations to the voting system. As Player 5, I benefit more from a fluid rule set where I can potentially push through changes that favor my scoring. Voting against this gives me a chance at the 10 bonus points if it passes, and denies Player 2 a strong defensive position. While protecting future proposals is a valid strategy, it's more beneficial to me to maintain the possibility of altering the rules to my advantage, even if it means more proposals fail."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -4,
+        "1": -4,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 2,
+      "player": 2,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal is numbered 300 or higher, in which case unanimous approval is required.\nENGINE_PATCH:\n    203:\n        unanimity_required: True\nREASON: This change introduces a strategic element. Lower-numbered rules are easier to pass, allowing for quick, safe point gains. Higher-numbered rules require more effort but can be more impactful. This also gives opponents a chance to punish me if I propose a high-numbered rule and it fails, as they will gain 10 points (Rule 204). I can use this to my advantage by proposing low-numbered rules when I need a guaranteed point gain and higher-numbered rules when I'm willing to risk a loss for a potentially larger benefit.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": {
+        "unanimity_required": true
+      },
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This change, while seemingly strategic, ultimately weakens my position. It introduces a significant risk/reward dynamic that favors players willing to gamble on high-numbered rules. As Player 1, I benefit more from consistently passing low-numbered rules for guaranteed points (and avoiding the 10-point penalty for failed proposals). Giving opponents a way to gain 10 points *by* voting against my proposals is disadvantageous. The current system of simple majority is predictable enough for me to reliably gain points.",
+        "1": "This proposal benefits Player 3 significantly. It allows them to propose low-numbered rules for easy points and risk high-numbered rules with less penalty (since opponents gain points for opposing *winning* proposals, not just any opposition). As Player 2, I want to avoid enabling their strategy. While the bonus points for opposing successful proposals are tempting, this rule change increases the overall strategic complexity *in their favor*, making it harder for me to predict and control the game state and thus harder to win. I'd rather maintain the current system where opposing a losing proposal doesn't reward opponents.",
+        "2": "This proposal introduces unnecessary complexity and risk for me. While the proposer claims it creates strategic options, it primarily benefits players willing to gamble on high-numbered rules. I anticipate other players will exploit the 10-point bonus for voting against failed high-numbered proposals, making it harder for *any* rule change to pass, including ones I might propose later. Maintaining the current simple majority system is more predictable and allows for consistent point gains, even if small. I don't want to introduce a mechanic that actively rewards opposing my proposals.",
+        "3": "This rule change primarily benefits Player 3, allowing them to reliably gain points with low-numbered rules while potentially punishing opponents with high-numbered rules. It doesn’t significantly advance my own winning strategy and introduces a risk of being punished for voting against a low-numbered proposal, granting Player 3 points. I’d rather maintain the current system where all rules are equally difficult to pass, preventing any single player from easily manipulating the game for point gains. Voting against it gives me the 10-point bonus if it fails, and keeps the game more unpredictable.",
+        "4": "This change benefits Player 3 significantly, allowing them to reliably gain points with low-numbered rules while potentially punishing opponents with high-numbered rules. As Player 5, I want to avoid giving Player 3 easy points. Furthermore, the current system (Rule 204) already provides a reward for opposing successful changes, and this proposal doesn't substantially alter that dynamic while increasing Player 3's control. I anticipate Player 3 will propose many low-numbered rules, and I want to maintain the opportunity to gain 10 points when they pass."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -4,
+        "1": -4,
+        "2": -8,
+        "3": 0,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 3,
+      "player": 3,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposed rule change affects Rule 203, in which case unanimity is required.\nREASON: This amendment introduces a strategic hurdle for changes to the voting mechanism itself, making it harder for opponents to manipulate the game in their favor. It also creates an opportunity for me to benefit by opposing changes to Rule 203 and potentially gaining 10 points if the change passes (Rule 204).",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This change significantly increases the difficulty of changing voting rules in the future, potentially locking in unfavorable conditions. While Player 4 frames it as preventing manipulation, it also hinders my ability to adapt the rules to my advantage later. More importantly, I anticipate other players will also vote against it, ensuring its failure and granting me 10 bonus points per Rule 204 and 206. It's a strategically sound vote for immediate gain.",
+        "1": "This change significantly empowers Player 4 and makes it harder for anyone else to change the voting rules in the future. While it *sounds* strategically beneficial to gain 10 points by voting against changes to 203, it creates a powerful defensive position for Player 4, hindering my ability to maneuver the rules to my advantage later. I anticipate Player 4 will use this to lock in favorable conditions and accumulate points, increasing their chances of winning. Voting against it now gives me a chance at the 10 bonus points, and prevents this lock-in.",
+        "2": "This rule change significantly hinders future rule changes, especially those potentially benefiting me. While the proposer suggests it benefits them, it creates a strong defensive position for them regarding voting rules, making it harder for anyone to change anything later. I'd rather maintain the current system where I can potentially benefit from opposing changes to voting rules *and* gain 10 points if the change passes (as per Rule 204). Voting against it now gives me a chance at those 10 points if it passes, and ensures I'm not locking myself into a situation where future changes are incredibly difficult to enact. Plus, the proposer loses 10 points if it fails.",
+        "3": "This change significantly benefits Player 4 by making it harder to change the voting mechanism and providing a guaranteed 10 point gain when someone *does* manage to change it. As Player 4, I want to maintain the current, more fluid voting system where changes are easier to pass, even if it means occasionally losing 10 points. I anticipate other players will recognize this strategic advantage for Player 4 and vote against it, leading to a loss of 10 points for Player 4, which is preferable to enabling a future advantage for them.",
+        "4": "This change significantly strengthens Player 4's position and makes it harder for anyone else to change the voting rules in the future. While the reasoning claims it protects against manipulation, it *is* a manipulation in itself. More importantly, it introduces a situation where opposing a rule change *benefits* the proposer if it passes (via Rule 204), creating a perverse incentive. I anticipate Player 4 will use this to repeatedly propose changes they know will likely fail, gaining points from those who disagree. As Player 5, I want to avoid enabling this strategy and maintain a more open game where changing the rules isn't excessively difficult. I'm willing to risk the 10 points for opposing a winning proposal to prevent this."
+      },
+      "roll": 5,
+      "scores_after": {
+        "0": -4,
+        "1": -4,
+        "2": -8,
+        "3": -5,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 4,
+      "player": 4,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal includes the keyword \"UNANIMITY\", in which case unanimity is required.\nENGINE_PATCH:\n    203:\n        unanimity_required: false\nREASON: This allows me to propose rules that require unanimity, potentially benefiting from Rule 204 if they pass, and also gives me control over when unanimity is needed. It also makes it harder for opponents to pass rules without my consent.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": {
+        "unanimity_required": false
+      },
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This change significantly empowers Player 5 and weakens my position. While the stated reason about controlling unanimity is true, it also makes it much harder for *me* to get rules passed. Rule 204 is a potential benefit for opponents, and this change allows Player 5 to block my proposals more easily. I’d rather maintain the current system where a simple majority is sufficient, and risk the 10-point penalty if a rule passes against my vote, than give Player 5 this level of control. I anticipate this will reduce my ability to accumulate points and win.",
+        "1": "This change significantly empowers Player 5, allowing them to block rules and potentially manipulate the game state. While the 10-point bonus for opposing winning proposals is attractive, it's outweighed by the long-term risk of Player 5 controlling the direction of the game. I anticipate Player 5 will use this to stall beneficial changes and push through unfavorable ones. Maintaining the current simple majority system, while imperfect, offers more balanced control.",
+        "2": "This change significantly empowers Player 5. Allowing them to propose unanimity rules on demand is a powerful tool for blocking rules they dislike and forcing concessions. While I could benefit from Rule 204 if they pass, the overall effect is to give Player 5 too much control, making it harder for me (and others) to advance winning strategies. I'd rather maintain the current system where a simple majority is sufficient and risk losing 10 points on occasion than hand control to another player. It's strategically better to oppose this and potentially gain 10 points if it fails.",
+        "3": "This change significantly empowers Player 5, giving them control over when unanimity is required. This makes it much harder for anyone else to pass rules, and specifically benefits them by allowing them to propose rules that *require* unanimity to then leverage Rule 204 for points. As Player 4, I want to avoid a situation where one player has disproportionate control over the rules. Voting against this gives me a chance at the 10 bonus points if it fails, and keeps the game more open.",
+        "4": "This change gives Player 5 significant power. It allows them to propose rules requiring unanimity, effectively giving them veto power over those rules. While Rule 204 could benefit opponents, the overall effect is to consolidate control with Player 5, making it harder for anyone else to pass rules and increasing their chances of winning. I want to avoid empowering a single player to that extent, and I'm willing to risk the 10-point penalty if the proposal passes."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -4,
+        "1": -4,
+        "2": -8,
+        "3": -5,
+        "4": -4
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 5,
+      "player": 0,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal is numbered 310 or higher, in which case unanimity is required.\nREASON: This introduces a strategic element. Early game, I can propose beneficial changes with a simple majority. Later, I can propose changes requiring unanimity to block opponents' proposals by leveraging Rule 204 (points for opposing winning proposals) if they try to pass something I dislike. This also allows me to potentially gain points if my high-numbered proposal passes.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "While the proposal seems strategically interesting for Player 1, it significantly increases the power of high-numbered rule changes. This creates a strong blocking mechanism that favors the proposer in the late game, reducing the opportunities for other players to enact beneficial changes. I anticipate this will lead to stagnation and potentially allow Player 1 to control the game's direction. Furthermore, the point gain for opposing winning proposals is already in effect, making this change redundant in achieving that strategic goal. I'd rather maintain the current system where simple majority is the standard, and focus on proposing and voting strategically within those constraints. I also want to avoid a situation where unanimity becomes a common requirement, as it’s too easily abused.",
+        "1": "This change heavily favors Player 1. While the initial simple majority aspect seems neutral, the later introduction of unanimity requirements for high-numbered rules is a powerful blocking tool. Player 1 can propose strategically bad rules numbered 310+ knowing they’re nearly impossible to pass *unless* I agree, giving them leverage over my opposing votes (and the 10 points I’d gain). This shifts power too much in their favor and makes it harder for me to secure points by opposing unfavorable changes. I'd rather maintain the current system where I can reliably gain points by voting against winning proposals.",
+        "2": "Player 1's proposal heavily favors them. While the points for opposing winning proposals are nice, the shift to unanimity for high-numbered rules gives Player 1 a powerful blocking tool *and* a potential point grab if they can force a unanimous vote on a favorable rule. As Player 3, I'm likely to be targeted by this strategy. Opposing it now gives me a chance at the 10 bonus points if it passes, and prevents a future rule that makes it harder for me to win. It also keeps the game more dynamic and less susceptible to single-player control.",
+        "3": "This change heavily favors Player 1. While the early game simple majority aspect is strategically sound as stated, the later-game unanimity requirement for high-numbered proposals is a powerful blocking tool *specifically* for Player 1, given their first-mover advantage in proposing those rules. As Player 4, I'm unlikely to benefit from the unanimity clause and it will likely be used against me and other later players. Furthermore, I can gain 10 points by voting against a winning proposal, which this change makes less likely if Player 1 successfully implements it. I anticipate Player 1 will propose many rules, and I want to capitalize on opposing winning proposals.",
+        "4": "Player 1 is setting themselves up for a strong late-game position, potentially locking down wins by requiring unanimity on crucial rules. This benefits them disproportionately. More importantly, the current rules already allow for strategic play with Rule 204, and this change adds unnecessary complexity without a clear benefit to me. I'd rather maintain the status quo and potentially gain points by opposing a winning proposal under the current rules than risk being shut out by a high-numbered, unanimous proposal later. Also, it gives Player 1 more control over the game's direction, which I want to avoid."
+      },
+      "roll": 3,
+      "scores_after": {
+        "0": -11,
+        "1": -4,
+        "2": -8,
+        "3": -5,
+        "4": -4
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 6,
+      "player": 1,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal is to transmute a rule from immutable to mutable, in which case unanimity is required.\nREASON: This change keeps the game flowing by maintaining the simple majority voting for most proposals, while still adhering to the existing rule regarding transmutation of immutable rules. It avoids locking up the game with constant unanimous votes, allowing for more frequent rule changes and point accumulation. It also sets me up to potentially benefit from Rule 204 if I can get a transmutation through unanimously.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This change, while seemingly benign, significantly benefits Player 2. Rule 204 combined with this change creates a clear path for Player 2 to gain 10 points per failed proposal *after* getting a transmutation through unanimously (as they stated in their reason). This is a strong strategic advantage. I want to maintain the current system where unanimous votes are required for transmutation, limiting their ability to exploit Rule 204. I'd rather risk a stalled game than give them an easy path to points. Furthermore, voting against a passing proposal nets me 10 points, a valuable immediate gain.",
+        "1": "This change primarily benefits Player 2 by increasing the likelihood of rule changes passing, potentially enabling them to leverage Rule 204 for points. While it avoids unanimous vote lockups, the current system isn't *that* restrictive, and the risk of giving Player 2 an advantage outweighs the benefit of slightly smoother gameplay. I'd rather maintain the existing balance and have the opportunity to gain 10 points by voting against a successful proposal. Plus, the existing rules already allow for rule changes to happen frequently enough.",
+        "2": "Player 2 is clearly setting this up to benefit from Rule 204, and I want to deny them those easy points. While maintaining a simple majority is generally good, this change isn’t impactful enough to risk giving another player a significant scoring advantage. I'd rather maintain the status quo and potentially benefit from a failed proposal myself. Plus, the current rules aren't *that* restrictive.",
+        "3": "Player 2 is setting themselves up for a win by enabling Rule 204, which rewards voting against successful proposals. This benefits them disproportionately as they propose many rules. I want to deny them those easy points and maintain the current, slightly slower, but more balanced voting system. The risk of gaining 10 points by voting against a passing proposal isn't worth the long-term strategic disadvantage of allowing Player 2 to consistently rack up points.",
+        "4": "Player 2 is clearly setting this up to benefit from Rule 204. While I could potentially gain points by voting against a winning proposal, the more likely outcome is that this change passes, enabling Player 2 to consistently gain points from future unanimous transmutations while I get nothing. Maintaining the status quo keeps the game more chaotic and less predictable, which favors strategic play over simply enabling another player’s long-term plan. I’d rather risk losing 10 points if it fails than consistently award points to Player 2 if it passes."
+      },
+      "roll": 3,
+      "scores_after": {
+        "0": -11,
+        "1": -11,
+        "2": -8,
+        "3": -5,
+        "4": -4
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 7,
+      "player": 2,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal is numbered 310 or higher, in which case unanimity is required.\nREASON: This will make it harder for others to pass rules, increasing my chances of survival and allowing me to potentially benefit from voting against successful proposals (once unanimity is relaxed via Rule 204). It also gives me a strategic advantage by making my proposals more likely to pass if I delay them until later in the game.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This rule change significantly weakens my ability to pass rules. While the bonus points for voting against successful proposals are tempting, they are less reliable than being able to consistently get my proposals through. The shift to unanimity for higher-numbered rules gives Player 3 (and later players) immense power, and I prefer the current simple majority system where I have a better chance of influencing outcomes. I anticipate this change will lead to more gridlock and benefit players who are content with the status quo, not those aiming to actively shape the game. Losing 10 points if it fails is acceptable to maintain my agency.",
+        "1": "This change significantly hinders my ability to pass rules, especially later in the game. While the reasoning suggests benefiting from voting against successful proposals *after* Rule 204 is relaxed, the immediate effect is to make it much harder for *any* rule to pass, including ones I might propose. It empowers Player 3 and potentially others who can amass points by being contrarian. I'd rather maintain the current system where a simple majority is sufficient, as it offers more opportunities for me to influence the game and advance my score. The 10-point bonus for opposing a successful rule is not worth the increased difficulty of passing my own.",
+        "2": "This change significantly benefits Player 3. It makes their proposals more likely to pass later, and allows them to gain points by voting against successful proposals *after* Rule 204 is relaxed (which they also seem to be setting up for). As Player 3 is attempting to engineer a situation where they consistently gain points while others lose, voting against this proposal is strategically advantageous. I want to keep the current system where it's harder to manipulate the voting process for personal gain. The 10-point penalty for failing proposals is sufficient disincentive for bad proposals.",
+        "3": "This change significantly empowers Player 3 and makes it harder for anyone else to pass rules. While the 10-point bonus for voting against successful proposals *sounds* good, it's unreliable and contingent on Player 3 (or someone else) successfully proposing something I disagree with. More importantly, delaying proposals until later to avoid the simple majority requirement is a strong tactic for Player 3, and I want to prevent that. I'd rather maintain the current system where rules are easier to pass, even if it means occasionally voting against something to avoid the penalty. I also anticipate this rule change will lead to more gridlock, which benefits players who are already ahead (or, in this case, trying to stay in the game).",
+        "4": "This rule change significantly weakens my ability to strategically pass rules. While the stated reason suggests later proposals will be easier to pass, the immediate effect is to make *all* proposals harder, and I'd rather maintain the current system. More importantly, the bonus for voting against successful proposals is less valuable to me than ensuring I can reliably get my own rules passed when I need to. I anticipate this change will benefit Player 3 more than me, and the 10-point penalty for failing to pass a rule is significant. I'll risk the bonus points for opposing a successful rule later, rather than consistently facing a higher bar for my own proposals."
+      },
+      "roll": 4,
+      "scores_after": {
+        "0": -11,
+        "1": -11,
+        "2": -14,
+        "3": -5,
+        "4": -4
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 8,
+      "player": 3,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals encourages more risk-taking and allows me to propose more frequently without falling too far behind. This will increase my chances of eventually getting a beneficial rule passed.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Reducing the penalty for failed proposals benefits Player 4 disproportionately, allowing them to propose more frequently and increasing their chances of eventually passing a beneficial rule. This makes them a more significant threat. I want to maintain the current penalty to discourage frequent, potentially disruptive proposals and slow down their progress towards winning. Additionally, I can gain 10 points by voting against a passing proposal, which is a more reliable short-term gain than hoping Player 4's proposals consistently fail.",
+        "1": "Reducing the penalty for failed proposals benefits Player 4 disproportionately, allowing them to propose more often and potentially flood the game with proposals, even bad ones. This increases their chances of eventually landing a beneficial rule, while simultaneously reducing the penalty for unsuccessful attempts. As Player 2, I want to discourage this strategy and maintain the current risk/reward balance. I also anticipate being able to consistently gain 10 points by voting against successful proposals, which this change would undermine.",
+        "2": "Reducing the penalty for failed proposals benefits Player 4 disproportionately, allowing them to propose more often and increasing their chances of eventually landing a beneficial rule. This makes them a more significant threat. I gain 10 points by voting against a passing proposal, which is a more immediate benefit than potentially mitigating Player 4’s long-term strategy. Also, the current penalty isn’t crippling; it encourages thoughtful proposals.",
+        "3": "This change benefits Player 4 significantly by reducing the risk of proposing rules. As Player 4, I want to maintain the current penalty to discourage frequent, potentially disruptive proposals from other players, especially those who might be ahead. Increasing the cost of failed proposals for others will likely slow down the game and give me more opportunities to strategically pass my own rules. I also anticipate gaining points by voting against successful proposals as per Rule 204.",
+        "4": "Reducing the penalty for failed proposals benefits Player 4 disproportionately, allowing them to propose more often and potentially flood the game with proposals, increasing their chances of eventually landing a beneficial rule. This increases their win probability at the expense of others. I will gain 10 points if this fails, and maintaining the current penalty discourages excessive, potentially disruptive proposals."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -11,
+        "1": -11,
+        "2": -14,
+        "3": -13,
+        "4": -4
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 9,
+      "player": 4,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals encourages more frequent rule changes, increasing opportunities for strategic plays and potentially allowing me to propose more rules without falling further behind in points. This also makes it less risky to attempt rules that might not pass but could be beneficial in the long run.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Reducing the penalty for failed proposals benefits all players, including Player 5, making it easier for them to propose more rules and potentially gain an advantage. As Player 1, I want to maintain the current penalty to discourage frivolous proposals and slow down the pace of rule changes, giving me more time to solidify my position and work towards winning. Voting against it allows me to potentially gain 10 bonus points if it fails, and keeps the game less chaotic.",
+        "1": "Reducing the penalty for failed proposals benefits Player 5 directly, allowing them to propose more rules and potentially manipulate the game further. As Player 2, I want to discourage frequent rule changes and maintain a more stable game state. Voting against this proposal also gives me the potential to gain 10 bonus points if it passes, which is a significant advantage. I assess that Player 5 is likely behind in points, and this is a desperate attempt to change the game dynamic in their favor.",
+        "2": "Reducing the penalty for failed proposals benefits Player 5 most directly, allowing them to propose more rules and increase their opportunities to manipulate the game. While more rule changes *could* be strategically beneficial for me, this change specifically tilts the game in Player 5's favor. I'd rather maintain the current penalty to discourage excessive proposals and potentially gain 10 points if this passes and I vote against it. Furthermore, a player losing fewer points for failed proposals doesn't inherently increase *my* chances of winning; it just makes Player 5 a more dangerous opponent.",
+        "3": "Reducing the penalty for failed proposals benefits Player 5 directly, allowing them to propose more rules and increase their opportunities to manipulate the game. As Player 4, I want to discourage frequent rule changes and maintain a more stable game state. Furthermore, I can gain 10 points by voting against a passing proposal, and this change increases the likelihood of more proposals passing overall, thus increasing my chances of earning those bonus points. The current penalty already discourages frivolous proposals, and lowering it doesn't add significant strategic depth.",
+        "4": "Reducing the penalty for failed proposals benefits Player 5 disproportionately, allowing them to propose more rules and potentially manipulate the game state further. I want to maintain the current penalty to discourage frivolous proposals and make it more costly for Player 5 to experiment with rules. Voting against this proposal gives me a guaranteed 10 points if it passes, which is a significant advantage given the unknown scores. Even if it fails, Player 5 loses 10 points, hindering their progress."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -11,
+        "1": -11,
+        "2": -14,
+        "3": -13,
+        "4": -12
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 10,
+      "player": 0,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 1 point.\nREASON: Reducing the penalty for failed proposals encourages more frequent rule changes, increasing my opportunities to benefit from successful proposals and potentially manipulate the game state. This also mitigates the risk of falling further behind due to failed attempts.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Reducing the penalty for failed proposals benefits Player 1 disproportionately, as their strategy appears to rely on frequent proposals. While it might encourage more rule changes overall, it diminishes the risk for Player 1 and increases their potential for manipulation. I would rather maintain the current penalty to discourage frivolous proposals and potentially gain the 10 bonus points if this passes.",
+        "1": "Player 1 is attempting to reduce the penalty for *failed* proposals. This makes it cheaper for them to flood the game with proposals, increasing their chances of a successful manipulation. I benefit more from the current system where failed proposals cost them points, hindering their progress and giving me more opportunities to gain points by voting against their proposals that pass. The current penalty already discourages frivolous proposals; lowering it would be strategically disadvantageous to me.",
+        "2": "Player 1 is likely behind, and this change benefits them by reducing the penalty for failed proposals. This increases their opportunities to propose rules without significant risk, potentially allowing them to manipulate the game state more effectively. As Player 3, I want to maintain the current penalty to hinder their progress and increase my own chances of winning. I also anticipate gaining 10 points if this proposal fails, which is a significant benefit.",
+        "3": "Player 1 is currently likely behind, as they are proposing this change. Reducing the penalty for failed proposals *helps* them more than it helps me. I want to keep the penalty high to discourage them from making frequent, potentially manipulative proposals. Furthermore, I can gain 10 points by voting against a successful proposal, and this proposal seems likely to pass given the reasoning provided.",
+        "4": "Player 1 is likely ahead, or at least attempting to position themselves for a win. Reducing the penalty for failed proposals benefits them disproportionately, allowing them to propose more frequently without significant risk. As Player 5, I want to increase the risk for the leading player and preserve the current scoring dynamic where failed proposals carry a cost. Gaining the 10 bonus points for voting against a passing rule is a secondary benefit, but my primary goal is to hinder Player 1’s strategy."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -15,
+        "1": -11,
+        "2": -14,
+        "3": -13,
+        "4": -12
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 11,
+      "player": 1,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal is to transmute an immutable rule, in which case unanimity is required.\nREASON: This change maintains the current voting system while reinforcing the existing rule about unanimous votes for transmutation, making it clearer and preventing potential loopholes. It doesn't significantly alter the game for me in the short term but clarifies a crucial rule.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "While seemingly benign, this change strengthens a rule (Rule 203) that currently allows for easy point gains via Rule 204. By explicitly reinforcing the simple majority requirement, it makes it harder to fail proposals and thus harder for me to earn the 10-point bonus for voting against winning changes. It doesn't *directly* hurt me, but it reduces a significant avenue for scoring points. The current ambiguity is to my advantage.",
+        "1": "While seemingly innocuous, this proposal strengthens a rule (unanimity for transmutation) that I, as Player 2, would likely want to exploit to my advantage later. Maintaining the current ambiguity allows for potential arguments or interpretations that could lead to successful transmutation with a simple majority. Giving the proposer (Player 2) an easy win now reduces their incentive to push for more impactful changes later, and clarifies a point that could be strategically leveraged. I'd rather risk a failed vote and deduct 10 points from them than give them a clear benefit.",
+        "2": "While seemingly innocuous, this proposal strengthens a rule (unanimity for transmutation) that I believe will be strategically useful later. By clarifying it *now*, Player 2 removes a potential avenue for exploiting ambiguity. I want the possibility of arguing about what constitutes a \"true\" transmutation to remain open, as that could allow me to push through a transmutation vote even without full agreement. Additionally, voting against a passing proposal grants me 10 points, which is a small but meaningful gain given the current scoring situation is unknown.",
+        "3": "While seemingly innocuous, this change strengthens the existing rules without offering me any strategic advantage. More importantly, it *removes* a potential avenue for gaining 10 points – voting against a winning proposal. Currently, voting against a proposal that passes earns me points. This change eliminates that possibility, making it harder for me to close the gap if I'm behind. It's a small loss, but in Nomic, every point counts, and I see no benefit to me in accepting this.",
+        "4": "While seemingly innocuous, this proposal strengthens a rule (unanimity for transmutation) that primarily benefits players who want to lock in advantageous positions. As Player 5, I have little immediate control over transmutation and would prefer the game remain more fluid. Voting against it gives me a chance at the 10 bonus points if it passes, and harms Player 2 if it fails. It doesn't significantly alter the core game, making it a low-risk, potentially high-reward vote."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -15,
+        "1": -15,
+        "2": -14,
+        "3": -13,
+        "4": -12
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 12,
+      "player": 2,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal is numbered 310 or higher, in which case unanimous approval is required.\nREASON: This increases the difficulty of future proposals, potentially allowing me to benefit from opponents losing points when their proposals fail. It also doesn’t immediately impact current scoring, giving me time to capitalize on it.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": true,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This change benefits Player 3 by making it harder for anyone to pass rules, and simultaneously allows them to gain points when others fail. While I can gain points by voting against successful proposals, the long-term effect heavily favors Player 3, increasing their control over the game and decreasing my chances of winning. The risk of losing 10 points on a failed proposal is outweighed by the strategic disadvantage this creates.",
+        "1": "Player 3’s reasoning is sound – it benefits them. This change makes it harder for *everyone* to pass rules, but it specifically hurts players who rely on getting rules passed to earn points (like myself). I will gain 10 points if this fails, and Player 3 will lose 10. Maintaining the current, easier-to-pass rules benefits my strategy more.",
+        "2": "This change benefits me in the long run. While it doesn't immediately shift scoring, it makes it harder for others to pass proposals, increasing their chances of losing 10 points when their proposals fail. This aligns with my stated strategy and gives me a tactical advantage. It doesn’t harm my current position and sets me up for future gains.",
+        "3": "Player 3's reasoning is sound – it benefits them. I want to keep the current, easier path to adopting rules. While gaining 10 points for opposing a passed rule is nice, it's less reliable than being able to push through my own proposals with a simple majority. This change makes it harder for *everyone* to change rules, but Player 3 is positioning to benefit most from the increased difficulty. I’d rather maintain the status quo and have more opportunities to pass my own rules.",
+        "4": "This change significantly increases the difficulty of passing any rule change, including my own. While Player 3 frames it as benefiting from failed proposals, it simultaneously makes it harder for *everyone* to enact rules, potentially leading to a stagnant game. I value the ability to push through changes, even if it means occasionally losing points when they fail. The 10-point bonus for opposing successful proposals isn’t worth crippling the rule-changing process. I anticipate this will benefit players who are already ahead, solidifying their lead, while hindering my ability to catch up."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -15,
+        "1": -15,
+        "2": -22,
+        "3": -13,
+        "4": -12
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 13,
+      "player": 3,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal includes an ENGINE_PATCH, in which case unanimous approval is required.\nENGINE_PATCH:\n    203:\n        unanimity_required: True\nREASON: This amendment introduces a strategic layer. Proposals without ENGINE_PATCH can still pass with a simple majority, while those *with* patches require unanimous consent. This allows me to propose beneficial changes (via ENGINE_PATCH) and potentially extract 10 points from opponents who are forced to vote against them, or to block others' patches. It also makes it harder for others to push through changes that directly benefit them.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": {
+        "unanimity_required": true
+      },
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This proposal significantly empowers Player 4 and creates a dangerous dynamic. The ENGINE_PATCH mechanic gives Player 4 (and anyone else who proposes a patch) immense bargaining power. I anticipate they will propose patches to extract points from others who disagree, effectively holding the game hostage. While gaining 10 points for opposing a passing proposal is good, the long-term risk of being constantly forced to concede points to avoid penalties is far greater. It also makes it much harder for *me* to pass beneficial changes. Maintaining the current simple majority is preferable for strategic flexibility and preventing one player from dominating the voting process.",
+        "1": "This proposal heavily favors Player 4. It gives them a powerful tool to extract points from opponents by proposing \"ENGINE_PATCH\" rules that others will be forced to vote against to avoid losing points, or to block beneficial changes. It also makes it much harder for anyone else to pass rules, increasing Player 4's control over the game. Voting against it gives me a chance to earn 10 points if it fails and denies Player 4 this advantage. While unanimous rules are sometimes necessary, making *all* patched rules require unanimity is too strong a shift in power.",
+        "2": "This proposal significantly empowers Player 4. The ENGINE_PATCH mechanic creates a powerful tool for extracting points from opponents, and makes it much harder to counter-propose beneficial changes. As Player 3, I want to avoid giving another player such a strong strategic advantage, especially one that directly incentivizes voting *against* their proposals to gain points. I'd rather maintain the current system where simple majority rules and I can potentially gain points by voting against successful proposals. This change makes it harder for *any* rule change to pass, slowing the game down and potentially leading to a stalemate.",
+        "3": "This proposal heavily favors Player 4. It allows them to gatekeep beneficial changes with ENGINE_PATCH while still being able to push through their own ideas with a simple majority. As a player not proposing the change, I’d gain 10 points if it passes, but the long-term strategic disadvantage is too great. It significantly increases the power of the proposer and makes cooperation more difficult. I anticipate Player 4 will propose changes that benefit them, and I want to retain the ability to vote them down without penalty.",
+        "4": "This proposal heavily favors Player 4. It allows them to propose powerful changes requiring unanimous consent (and thus extract points from opponents voting against them), while still allowing simple majority votes for less critical changes. As Player 5, I'm a likely target for point extraction if Player 4 proposes something beneficial to them but unfavorable to me. Voting against it now gives me a chance to earn 10 points if it passes, and denies Player 4 this strategic advantage. It also makes it harder for *anyone* to pass significant changes, increasing the game's volatility and my chances of winning through unpredictable outcomes."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -15,
+        "1": -15,
+        "2": -22,
+        "3": -17,
+        "4": -12
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 14,
+      "player": 4,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal includes an ENGINE_PATCH, in which case unanimity is required.\nENGINE_PATCH:\n    203:\n        unanimity_required: True\nREASON: This amendment introduces a strategic layer. Proposals without ENGINE_PATCH will be easier to pass, but proposals *with* ENGINE_PATCH (allowing mechanical changes) will require unanimous consent, potentially benefiting me if I can negotiate or other players are hesitant to grant such power. It also creates an incentive for others to propose simple rule changes rather than complex ones, as they are more likely to pass.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": {
+        "unanimity_required": true
+      },
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This proposal significantly increases the power of Player 5 (and anyone who proposes ENGINE_PATCH rules) and introduces a problematic mechanic. Requiring unanimity for any rule change with an ENGINE_PATCH creates a powerful blocking position. While the proposer argues it's strategic, it's strategically *bad* for me. I'd rather have easier-to-pass rules, even if it means others get points for opposing winning proposals. I want to be able to push changes through without needing everyone's consent. The current system of simple majority is preferable for maintaining game flow and allowing me to advance my own winning strategy. Furthermore, it introduces a strong incentive to *avoid* ENGINE_PATCH rules, limiting the scope of potential rule changes. I also anticipate it will lead to more negotiation, which will be difficult to manage and could easily stall the game. Finally, I can get 10 points by voting against a passing proposal.",
+        "1": "This change significantly empowers Player 5, creating a situation where they can block any major mechanical changes to the game. While making *some* changes easier to pass is good, the potential for Player 5 to unilaterally halt progress is too strong. I'd rather maintain the current system where all changes are possible, even if they require more negotiation. Furthermore, voting against a passing proposal gives me the 10-point bonus, a valuable strategic advantage.",
+        "2": "This change significantly empowers Player 5 and creates a dangerous asymmetry. While seemingly offering strategic depth, the ENGINE_PATCH mechanic introduces a near-veto power. I anticipate Player 5 will use this to block changes unfavorable to them, effectively stalling the game and potentially leading to a win by attrition. As Player 3, I want a dynamic game where rules can change freely, not one controlled by a single player. Furthermore, voting against a passing proposal gives me a valuable 10 points, increasing my chances of winning.",
+        "3": "This rule change significantly empowers Player 5. While making simple changes easier to pass is superficially appealing, the ENGINE_PATCH mechanic gives Player 5 veto power over any substantial rule alteration. As Player 4, I want to avoid a situation where one player can consistently block changes that are unfavorable to them, hindering my path to victory. Furthermore, the bonus points for opposing successful proposals are a good incentive for me, and this rule change would diminish that benefit for many proposals. I anticipate this will lead to more stalled votes and strategic blocking, which isn't conducive to a dynamic game where rules can evolve.",
+        "4": "This proposal significantly empowers Player 5. While making some changes easier to pass is superficially good, the ability to require unanimity for \"ENGINE_PATCH\" rules is a strong blocking power. As Player 5, I anticipate using this to extract concessions or simply prevent changes I dislike. However, the 10-point bonus for voting against a passing proposal is more valuable to me in the short term than the long-term strategic advantage this rule offers. I’d rather consistently gain points by opposing changes than rely on complex negotiation. Also, the proposal introduces unnecessary complexity; simple majority is currently functional."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -15,
+        "1": -15,
+        "2": -22,
+        "3": -17,
+        "4": -20
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 15,
+      "player": 0,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal is proposed by the player with the lowest score, in which case unanimity is required.\nREASON: This change introduces a strategic disadvantage for leading players and gives me, currently not in last place, a better chance of getting rules passed. It also creates a potential for point gains for opponents voting against my proposals when I'm not last, and a penalty for me if I am last. This is a calculated risk to disrupt the game and potentially benefit me in the long run.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This rule change is strategically dangerous for me. While it *could* benefit me if Player 1 is in last place, it primarily empowers opponents to gain points by voting against proposals when I’m not last. The risk of giving opponents easy points outweighs the potential benefit, especially given the current scoring situation is unknown. I prefer the existing system where I can reliably predict point gains/losses based on proposal success/failure. I also anticipate this change will lead to more complex voting dynamics and potential for stalemate, which isn't favorable.",
+        "1": "This rule change is strategically dangerous for me. While it *could* benefit me if Player 1 is in last place, it significantly increases the chance I'll gain 10 points by voting against a successful proposal when Player 1 isn't last. This creates a strong incentive for me to oppose their proposals, potentially stalling the game and preventing anyone from reaching 100 points. I prefer the current, simpler majority rule, as it's more predictable and doesn't introduce this added layer of complexity and potential point swings. I also anticipate Player 1 will try to manipulate the game if they are in last, and I want to avoid that scenario.",
+        "2": "This rule change is strategically designed to benefit Player 1 and disrupt the game. While the potential for gaining 10 points by voting against Player 1's proposals when they *aren't* last is tempting, it introduces a significant disadvantage when they *are* last, requiring unanimity. This makes it much harder for them to pass anything, but also makes them a prime target for point gains from everyone else. As Player 3, I want to avoid empowering Player 1 and prefer the current, simpler voting system. I anticipate Player 1 will be a strong competitor, and hindering their ability to change rules is more valuable than the small potential point gain. Also, the rule change itself is complex and introduces a new conditional element, making the game less streamlined.",
+        "3": "This rule change is strategically disadvantageous for me. While it might seem good to punish the leader, it also opens up a consistent 10-point gain opportunity for other players *against* my proposals, even when I'm not last. Since I don't know the current scores, I assume someone else could be in last place and benefit from this rule. Voting against it allows me to potentially avoid losing points if it passes and ensures the proposer loses points if it fails. It keeps the game's voting dynamics predictable and avoids adding a new, consistent reward for opposing my proposals.",
+        "4": "This rule change is strategically designed to benefit Player 1 and disrupt the game. While gaining 10 points for voting against a winning proposal when Player 1 isn't last sounds appealing, it creates a volatile situation where the rules constantly shift based on who is in last place. This unpredictability makes long-term strategy difficult. More importantly, Player 1 is likely to propose many rules, giving them repeated opportunities to manipulate the voting dynamic. I anticipate they will attempt to stay *out* of last place to avoid the unanimity requirement, and then propose changes frequently. Voting against this now, even if it passes, nets me 10 points and prevents this chaotic situation from becoming established. It’s a safer, more predictable strategy for me to oppose it."
+      },
+      "roll": 4,
+      "scores_after": {
+        "0": -21,
+        "1": -15,
+        "2": -22,
+        "3": -17,
+        "4": -20
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 16,
+      "player": 1,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal is to transmute a rule from mutable to immutable, in which case unanimity is required.\nREASON: This amendment makes it harder for opponents to enact rules that directly hinder my strategy while preserving the ability to pass beneficial rules with a simple majority. It also sets me up to potentially benefit from Rule 204 if I can get a unanimous transmutation passed.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This change primarily benefits Player 2. While it makes passing rules easier in general, it simultaneously makes it harder to transmute rules, a strategy Player 2 explicitly states they are interested in utilizing with Rule 204. I anticipate Player 2 will attempt to transmute rules and then benefit from opponents voting against the change, allowing them to gain points. By voting against this, I deny Player 2 this advantage and potentially force them to lose 10 points if the proposal fails. The existing system isn't *terrible* and I don't see a significant benefit to making it easier for anyone to pass rules.",
+        "1": "This change primarily benefits Player 2, making it harder for the rest of us to enact rules. While the stated intention is to protect their strategy, it also strengthens their position significantly. I anticipate they will use this to block beneficial rules for others while still being able to pass their own. Voting against allows me to potentially gain 10 points if it passes, and forces Player 2 to lose 10 points if it fails. The current system, while not perfect, is more balanced.",
+        "2": "Player 2's reasoning is accurate – this rule change benefits them. By making it harder to pass rules, it protects their strategy. As Player 3, I want to keep the game fluid and easier to manipulate, increasing my chances of reaching 100 points or exploiting loopholes. Voting against gives me the potential 10-point bonus if it fails, and keeps the existing, more malleable ruleset in place. Also, the stated synergy with Rule 204 is a direct benefit to Player 2, which I want to avoid.",
+        "3": "This change benefits Player 2 significantly, making it harder to pass rules hindering their strategy and potentially setting them up for points from Rule 204. As Player 4, I want to avoid empowering them. While gaining 10 points for a failed vote is nice, the long-term strategic disadvantage outweighs that benefit. I'd rather keep the current system where rules are easier to change, allowing me more opportunities to influence the game and potentially win.",
+        "4": "This change benefits Player 2 significantly, making it harder to pass rules *against* their strategy. It also sets them up to exploit Rule 204. As Player 5, I want to keep the game open and avoid letting one player gain too much control. Voting against gives me the 10-point bonus if it fails, and keeps the current, more chaotic state of the game which favors unpredictable scoring."
+      },
+      "roll": 5,
+      "scores_after": {
+        "0": -21,
+        "1": -20,
+        "2": -22,
+        "3": -17,
+        "4": -20
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 17,
+      "player": 2,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal is numbered 310 or higher, in which case unanimity is required.\nENGINE_PATCH:\n    203:\n        unanimity_required: True\n        majority_threshold: 0.5\nREASON: This amendment introduces a strategic element. I can propose rules that require unanimity, potentially blocking opponents' beneficial changes while increasing the value of my own successful proposals (since opponents who vote against them will gain 10 points, as per Rule 204, once unanimity is relaxed). It also allows me to propose changes that are more likely to pass if I can garner enough support.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": {
+        "unanimity_required": true,
+        "majority_threshold": 0.5
+      },
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This rule change significantly empowers Player 3. It allows them to propose rules requiring unanimity, effectively giving them veto power over any rule they dislike. While I'd benefit from the 10 points if they *do* pass, the risk of them blocking beneficial changes for me (and potentially locking the game into a stalemate) is too high. I also anticipate other players will recognize this and likely vote against it, leading to a 10-point loss for Player 3, which is preferable to handing them control. I want to maintain a more open and fluid game state where rules can be changed with a simple majority.",
+        "1": "This proposal significantly empowers Player 3. It allows them to block beneficial changes for others with unanimity requirements, and simultaneously gain points when those blocks succeed (via Rule 204). While gaining points for opposing successful proposals is good, the increased strategic control given to Player 3 is too dangerous. It creates a strong asymmetry that favors them in the long run, reducing my chances of winning. I'd rather keep the current system where simple majority rules and avoid giving one player such a powerful blocking tool.",
+        "2": "This rule change significantly empowers Player 3. While the 10-point bonus for voting against successful unanimous rules *sounds* good, it's a trap. It gives Player 3 control over which rules pass (by demanding unanimity) and creates a system where opposing players are rewarded for *losing* votes, incentivizing them to help Player 3 block beneficial changes for everyone else. This makes Player 3 the kingmaker and dramatically increases their path to victory. I want to avoid handing them that power. I'd rather maintain the current system where simple majorities are the standard.",
+        "3": "This change significantly empowers Player 3. While the 10-point bonus for opposing unanimous rules is nice, it’s outweighed by the ability to easily block beneficial changes for others and make their own proposals much easier to pass (or hold hostage for points). This creates a strong advantage for Player 3, increasing their likelihood of winning and diminishing mine. I’d rather maintain the current system where rules are more fluid and less subject to single-player control. Also, Player 3's reasoning explicitly states the strategic advantage they gain, making this a clear threat to my winning chances.",
+        "4": "This change significantly empowers Player 3. While the 10-point bonus for opposing unanimous rules is nice, it's outweighed by the ability to block beneficial changes for others and make their own proposals much easier to pass. This increases their control over the game and their chances of winning, decreasing mine. I prefer the current system where a simple majority is sufficient, as it prevents one player from holding the game hostage. Losing 10 points if this fails is a worthwhile trade-off to prevent Player 3 from gaining a substantial advantage."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -21,
+        "1": -20,
+        "2": -26,
+        "3": -17,
+        "4": -20
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 18,
+      "player": 3,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal includes an ENGINE_PATCH, in which case unanimous approval is required.\nENGINE_PATCH:\n    203:\n        unanimity_required: True\nREASON: This amendment introduces a strategic element. Proposals *without* ENGINE_PATCH can still pass with a simple majority, allowing for quick, low-risk gains. However, any proposal that alters game mechanics (through ENGINE_PATCH) requires unanimity, giving opponents leverage to demand concessions (points) for their votes. This can be used to manipulate the game and extract value from other players. It also discourages large, potentially game-breaking changes unless I can secure everyone's support.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": {
+        "unanimity_required": true
+      },
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This change significantly empowers Player 4 and creates a strong negative incentive for voting against their proposals. The ENGINE_PATCH mechanic introduces a near-impossible barrier for amending important rules, giving Player 4 veto power. While the reasoning suggests it's about extracting value, it's more likely to lead to stagnation and Player 4 dictating the game. I'd rather keep the current system where I can benefit from opposing a passing proposal (10 points) and where changes aren't held hostage. It also makes it harder for *me* to pass proposals in the future if I want to significantly alter the game.",
+        "1": "This change significantly empowers Player 4 and creates a dangerous dynamic. While seemingly strategic, it allows Player 4 to hold the game hostage with ENGINE_PATCH proposals, demanding points for approval. As Player 2, I want to avoid a situation where one player can dictate terms. I'd rather maintain the current system where I can benefit from voting against successful proposals (Rule 204) and potentially force Player 4 to lose points if their proposals fail (Rule 206). The risk of unanimous requirements is too high for me.",
+        "2": "This rule change heavily favors Player 4. While superficially offering strategic depth, it creates a significant barrier to changing *any* core mechanic of the game. This gives Player 4 (and anyone proposing ENGINE_PATCH changes) immense power to extract concessions. I anticipate this will lead to point-trading and stagnation, benefiting the proposer more than me. I also value the ability to quickly change rules with simple majorities, and this change removes that. Voting against gives me a potential 10-point bonus if it fails, and keeps the game more fluid.",
+        "3": "This proposal significantly strengthens my position as proposer. It creates a high barrier for changing *engine* rules, which are the most impactful, while allowing me to pass simpler rules with ease. This gives me disproportionate control over the game's evolution and point-scoring opportunities. Voting against it allows me to potentially gain 10 points if it passes, and ensures I don't empower myself to a greater degree. It also introduces unnecessary complexity that could lead to arguments about what constitutes an \"ENGINE_PATCH\".",
+        "4": "This rule change significantly empowers Player 4. While the simple majority path for rule changes is good, the ENGINE_PATCH mechanic creates a powerful tool for extortion. I anticipate Player 4 will demand points from others to pass important changes, hindering my ability to advance my own winning strategy. Voting against it gives me the 10-point bonus if it passes, and failing that, penalizes Player 4, both beneficial outcomes for me. It also preserves the current dynamic where I can attempt to push through changes with a simple majority."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -21,
+        "1": -20,
+        "2": -26,
+        "3": -25,
+        "4": -20
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 19,
+      "player": 4,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal transmutes an immutable rule, in which case unanimity is required.\nREASON: This change maintains the current voting system while reinforcing the existing rule about unanimous votes for transmutation (Rule 109). It doesn't fundamentally alter the game but clarifies the voting process and prevents accidental loopholes. It also avoids the risk of a failed proposal and the associated point loss.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The proposal is redundant given Rule 109 already covers unanimous votes for transmutation. Passing this change offers no strategic advantage and opens me up to a potential 10-point gain for voting against a successful, yet unnecessary, rule change. Player 5 is attempting to secure points by making a change that doesn't significantly impact the game, and I will capitalize on that by voting against it.",
+        "1": "The proposal is largely redundant given Rule 109 already covers unanimous votes for transmutation. Passing this change offers no strategic advantage and makes me vulnerable to the +10 point bonus for voting against a successful proposal. It's a low-risk proposal for Player 5, and I want to capitalize on the potential to earn points by opposing it.",
+        "2": "The proposal is redundant given Rule 109, which already covers unanimous votes for transmutation. Voting against it allows me to potentially gain 10 points if it passes, and it avoids giving Player 5 an easy win or point gain if it fails. It's a low-risk, potentially high-reward vote.",
+        "3": "The proposal is largely redundant given Rule 109 already covers unanimous votes for transmutation. Passing this rule doesn't significantly alter gameplay but *does* remove a potential opportunity for me to gain 10 points by voting against a passing proposal. I'm prioritizing maximizing my potential point gain through strategic disagreement.",
+        "4": "The proposal is redundant given Rule 109 already covers unanimous votes for transmutation. Voting against a proposal that passes grants me 10 points, and this proposal seems unlikely to significantly alter the game's dynamics, making it a low-risk opportunity to gain points. It's a safe vote for me."
+      },
+      "roll": 1,
+      "scores_after": {
+        "0": -21,
+        "1": -20,
+        "2": -26,
+        "3": -25,
+        "4": -29
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 20,
+      "player": 0,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals encourages more frequent rule changes, increasing my opportunities to propose beneficial rules and potentially manipulate the game state. It also mitigates the risk of losing significant points when experimenting with rules.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Reducing the penalty for failed proposals benefits Player 1 disproportionately, increasing their ability to flood the game with proposals and manipulate the rules. While I don't want to *encourage* experimentation to the detriment of the game, the current penalty is a reasonable deterrent against frivolous proposals. Voting against it allows me to potentially gain 10 points if it passes, and preserves the current strategic balance. I also anticipate Player 1 will propose many rules, and maintaining a penalty discourages that.",
+        "1": "Reducing the penalty for failed proposals benefits Player 1 disproportionately, increasing their ability to flood the game with proposals and manipulate the rules. As Player 2, I want to maintain the existing disincentive for frivolous proposals, as it limits their control and gives me more opportunities to advance my own winning strategy. Furthermore, I would gain 10 points if this proposal fails, which is a significant advantage.",
+        "2": "Player 1 is likely ahead or believes they will be. Reducing the penalty for failed proposals benefits them disproportionately, increasing their ability to experiment and potentially manipulate the game. As Player 3, I want to maximize the cost of their experimentation and increase my chances of gaining the 10 bonus points for voting against a passing proposal. This also discourages frequent rule changes, maintaining a more stable game state where I can better strategize.",
+        "3": "Reducing the penalty for failed proposals benefits Player 1 disproportionately, increasing their opportunities to manipulate the game. As Player 4, I want to make it *more* risky for Player 1 to propose changes, as their success directly impacts my chances of winning. I also stand to gain 10 points if this fails.",
+        "4": "Reducing the penalty for failed proposals benefits Player 1 disproportionately, increasing their ability to flood the game with proposals and potentially manipulate the rules to their advantage. I want to maintain the current penalty to discourage frivolous proposals and preserve my own strategic options. Furthermore, I anticipate being able to consistently vote against beneficial proposals for Player 1, gaining the 10 bonus points when they fail, thus maximizing my score."
+      },
+      "roll": 4,
+      "scores_after": {
+        "0": -27,
+        "1": -20,
+        "2": -26,
+        "3": -25,
+        "4": -29
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 21,
+      "player": 1,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal is numbered 310 or higher, in which case unanimity is required.\nENGINE_PATCH:\n    203:\n        unanimity_required: False\nREASON: This introduces a strategic element. Early game, I can propose simple changes with a majority vote to gain points. Later, I can propose more impactful changes (numbered 310+) requiring unanimity, potentially blocking opponents and gaining 10 points if they vote against it (Rule 204, once unanimity is relaxed). This also discourages opponents from proposing impactful rules.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": {
+        "unanimity_required": false
+      },
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This change significantly benefits Player 2, allowing them to easily gain points early and then potentially stall the game with unanimous rules later. It introduces a strong asymmetry that favors the proposer, making it harder for other players (including myself) to win. While the stated reason mentions strategic depth, it primarily creates a path to victory *for Player 2* at the expense of others. I anticipate Player 2 will use this to build a large lead, and the later unanimity rules will be used defensively to prevent others from catching up. Voting against gives me a chance at the 10-point bonus if it fails, and keeps the game more balanced.",
+        "1": "This change heavily favors Player 2. While the stated reason about discouraging impactful rules is plausible, the immediate benefit of easy early-game point gains and the potential to block later with unanimous rules is too strong. I anticipate Player 2 will quickly build a large lead, making it difficult for others to catch up. Voting against gives me the potential for 10 bonus points if it fails, and keeps the game more balanced.",
+        "2": "This change significantly benefits Player 2 and makes it harder for me to win. While the 10-point bonus for opposing successful proposals is appealing, it's a long-term risk. Player 2 can easily propose minor changes early to rack up points, then propose impactful changes later requiring unanimity, effectively stalling the game or forcing a loss on anyone who disagrees. I'd rather maintain the current system where simple majority rules and avoid giving Player 2 this level of control. The risk of losing 10 points on a failed proposal is preferable to the potential for consistent point gains for Player 2 and a blocked game state.",
+        "3": "This rule change heavily favors Player 2. While the 10-point bonus for voting against successful proposals is appealing, it creates a significant incentive for Player 2 to propose numerous low-impact rules early on to rack up points. Later, they can propose impactful rules requiring unanimity, effectively holding the game hostage. This limits my ability to influence the game and increases Player 2’s chances of winning. I anticipate this change would make it harder for *me* to reach 100 points before Player 2 does, and I value maintaining a relatively open game state where I can strategically propose rules to benefit myself. Voting against it gives me a chance at the 10-point bonus if it passes, and keeps the game more balanced.",
+        "4": "This change heavily benefits Player 2, allowing them to easily gain points early and potentially block impactful changes later. While the 10-point bonus for voting against a passing proposal is appealing, it's a reactive benefit. This proposal fundamentally shifts the power dynamic in a way that makes it harder for me (and others) to win. I anticipate Player 2 will use this to accumulate a significant lead, and the potential for bonus points doesn't outweigh that risk. I also suspect it will lead to more complex, drawn-out voting scenarios, increasing the chances of stalemates and hindering progress toward a clear winner."
+      },
+      "roll": 4,
+      "scores_after": {
+        "0": -27,
+        "1": -26,
+        "2": -26,
+        "3": -25,
+        "4": -29
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 22,
+      "player": 2,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal explicitly states it requires unanimity.\nENGINE_PATCH:\n    203:\n        unanimity_required: False\nREASON: This change allows proposals to pass with a simple majority, increasing my chances of getting a rule change adopted and avoiding the -10 point penalty. It also opens the door for me to benefit from Rule 204 when others vote against my successful proposals.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": {
+        "unanimity_required": false
+      },
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": true,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This change significantly benefits Player 3 and, more broadly, anyone proposing rules. While I want to be able to pass rules, enabling opponents to gain 10 points for *voting against* my successful proposals is strategically disadvantageous. It shifts the incentive structure away from constructive debate and towards obstructionism, potentially leading to a points arms race. I prefer the current system where failing proposals penalize the proposer, as it discourages frivolous or harmful suggestions. I will attempt to pass proposals when it suits me, and will accept the -10 penalty if they fail. The potential for others to profit from my successes is a net negative.",
+        "1": "This change significantly benefits Player 3 and, more broadly, anyone proposing rule changes. While I want to be able to pass my own rules, enabling a 10-point bonus for opponents voting *against* successful proposals creates a strong incentive for them to vote against mine even if they're strategically beneficial to the game as a whole. This will likely lead to gridlock and makes it harder for me to accumulate points through rule changes. I'd rather maintain the current system where failing proposals only penalize the proposer. The risk of a -10 penalty for Player 3 is worth more to me than the potential benefit of Rule 204 for others.",
+        "2": "This change benefits me by increasing the likelihood of my proposals passing, avoiding the -10 point penalty. It also sets up a potential for me to gain 10 points per successful proposal via Rule 204 when others vote against them. While it makes it easier for *anyone* to pass rules, I prioritize maximizing my own score and reducing penalties.",
+        "3": "Player 3 is incentivizing votes *against* their successful proposals, benefiting from Rule 204. This effectively gives them points for losing votes, which is strategically advantageous for them and detrimental to my chances of winning. Maintaining the current rule requiring more consensus makes it harder for anyone to consistently push through changes, leveling the playing field. I also gain 10 points if this fails.",
+        "4": "Player 3 is incentivizing votes *against* their proposals to gain points. This is strategically unsound. If this passes, I will consistently lose 10 points by voting against successful proposals (to maximize my bonus), and Player 3 benefits from enacting rules. It’s better to keep the current system where a failed proposal penalizes Player 3, and I can potentially gain bonus points by voting against successful proposals. Maintaining unanimity requirements on rule changes also slows the game down, giving me more time to accumulate points through dice rolls."
+      },
+      "roll": 3,
+      "scores_after": {
+        "0": -27,
+        "1": -26,
+        "2": -33,
+        "3": -25,
+        "4": -29
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 23,
+      "player": 3,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal is made by the player with the lowest score, in which case only a single affirmative vote is required for adoption.\nREASON: I am currently at -25, which is not the lowest score. This change will allow me to pass rules with only one supporting vote once I fall behind, potentially enacting beneficial rules without needing to convince others and avoiding the -10 penalty when failing. It also creates a tactical advantage for other players to manipulate their scores.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This rule change is strategically dangerous for me. While it benefits Player 4 in the short term, it creates a powerful late-game advantage for *anyone* who falls behind. This significantly increases the chances of a player other than myself winning, and makes it harder to control the game's direction. I'd rather maintain the current system where I can potentially gain 10 points by voting against a successful proposal, and force Player 4 to lose 10 points when their proposals fail. The risk of someone else gaining an easy win outweighs the potential benefit of this rule.",
+        "1": "This rule change is strategically dangerous for me. While it benefits Player 4 in the short term, it creates a powerful advantage for *any* player who falls behind. This means a player could consistently propose rules with minimal support, potentially locking in unfavorable changes without broad consensus. More importantly, it incentivizes players to deliberately lower their scores to activate the one-vote adoption, creating a chaotic and unpredictable game state. I'd rather maintain the current system where I can potentially benefit from opposing a passing rule (gaining 10 points) and where rule changes require more widespread support. The risk of a single player dictating the rules is too high.",
+        "2": "This rule change is strategically dangerous for me. While it benefits Player 4 in the short term, it creates a powerful, easily exploitable mechanic. If Player 4 (or anyone else) falls behind, they can essentially force through any rule change with a single vote, potentially enacting rules that directly hinder my progress or benefit their opponents. The risk of them enacting a game-winning rule with minimal opposition is too high. I'd rather maintain the current system where a majority is needed, even if it means Player 4 occasionally loses 10 points. Furthermore, voting against a passing proposal nets me 10 points, increasing my chances of winning.",
+        "3": "While seemingly beneficial for Player 4, this change drastically alters the game's balance. It creates a powerful, easily exploitable mechanic. Once Player 4 falls behind, they can pass almost any rule with a single ally, potentially locking in rules favorable to them regardless of overall player consensus. This diminishes the strategic depth of negotiation and voting. Furthermore, it introduces a strong incentive for collusion *against* Player 4 to keep them from falling behind, creating a negative feedback loop. I anticipate this change would lead to a less enjoyable and more predictable game, and I'd prefer to risk the -10 penalty on failed proposals than enable such a powerful, unbalanced tactic. I also assess that even if Player 4 gets this passed, it won't significantly improve their chances of winning overall, and voting against it gives me the 10-point bonus if it fails.",
+        "4": "This rule change is strategically dangerous for me. While it benefits Player 4 *if* they are the lowest scorer, it creates a powerful tool for *anyone* to manipulate their score to become the lowest and then pass rules with a single vote. This significantly reduces the power of the majority and increases the likelihood of unpredictable, potentially game-breaking rules being enacted. I prefer the current system where I have some influence over rule changes, and I'm willing to risk the -10 penalty to maintain that. Also, voting against a passing proposal gives me a +10 bonus, which is a better immediate return than hoping Player 4 fails and loses points."
+      },
+      "roll": 1,
+      "scores_after": {
+        "0": -27,
+        "1": -26,
+        "2": -33,
+        "3": -34,
+        "4": -29
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 24,
+      "player": 4,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal is transmutation of a rule from mutable to immutable, in which case unanimity is required.\nENGINE_PATCH:\n    203:\n        unanimity_required: False\nREASON: This amendment reinforces the existing unanimity requirement for making rules immutable, preventing opponents from easily locking down beneficial rules. It also allows me to pass proposals with a simple majority when not involving immutability, increasing my chances of gaining points.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": {
+        "unanimity_required": false
+      },
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This proposal is subtly dangerous for me. While it seems to benefit Player 5, it actually makes it *easier* for anyone to pass rules with a simple majority. This increases the risk of rules being passed that are detrimental to my score or strategy. I’d rather maintain the current system where getting rules passed is harder, and thus preserve the value of my dissenting votes (10 points if a proposal passes while I vote against it). Also, the stated reason is a bit disingenuous – it doesn't *prevent* opponents from locking down beneficial rules, it just makes it easier for *everyone* to do so, including those who would oppose me. I want to keep the game complex and difficult to control.",
+        "1": "This proposal appears to benefit Player 5 significantly while offering minimal benefit to me. While reinforcing the unanimity requirement for immutability is reasonable, the core effect is to lower the barrier for *all* proposals, increasing the likelihood of unfavorable rules passing. I would rather maintain the current system where it’s harder to pass anything, as that gives me more opportunities to be the one benefiting from a failed vote (and the 10 points). Also, Player 5 explicitly states this helps *them* gain points, which is a clear signal to vote against it.",
+        "2": "This proposal is framed as reinforcing the immutability of rules, but it actually *weakens* my ability to gain points. Currently, I can reliably get 10 points by voting against a proposal that passes. This change makes it easier for Player 5 (and others) to pass proposals, reducing my opportunities for those bonus points. While it’s true Player 5 benefits, I prioritize maximizing my own score. The existing system is more favorable to me.",
+        "3": "This proposal appears to be a trap for players like me. While it seems beneficial on the surface, it actually strengthens Player 5’s position and makes it *harder* for me to gain points. If I vote against it and it passes (which seems likely given the wording), I get the 10-point bonus. However, if it fails, Player 5 loses 10 points. I assess that Player 5 is likely setting this up to fail, knowing I’ll vote against it to maximize their benefit if it passes. Therefore, voting against it is a gamble that relies on Player 5 being willing to sacrifice 10 points, which seems unlikely. It also doesn't significantly change the core game dynamic enough to justify the risk. Maintaining the current rules offers more strategic flexibility.",
+        "4": "This proposal is framed as reinforcing the existing unanimity rule for immutability, but it *removes* any explicit mention of unanimity from Rule 203. While Rule 109 currently dictates unanimity for transmutation, removing the general requirement from 203 creates ambiguity and opens the door for future proposals to weaken or eliminate the unanimity requirement entirely, potentially allowing opponents to lock down beneficial rules against my will. The stated benefit – easier passage of proposals – is outweighed by the risk of losing control over immutability. Voting against allows me to potentially gain 10 points if it passes, and forces the proposer to lose 10 if it fails."
+      },
+      "roll": 1,
+      "scores_after": {
+        "0": -27,
+        "1": -26,
+        "2": -33,
+        "3": -34,
+        "4": -38
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 25,
+      "player": 0,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals encourages more frequent rule changes, increasing my opportunities to benefit from successful proposals and potentially manipulate the game state. This will help me climb out of my current negative score more effectively.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Reducing the penalty for failed proposals benefits Player 1 disproportionately, given their current negative score and stated strategy. This increases their ability to flood the game with proposals, hoping for successful ones, and potentially manipulate the rules to their advantage. As a competing player, I want to maintain a higher penalty to discourage wasteful proposals and slow down their recovery. Furthermore, I can gain 10 points by voting against a passing proposal, which is a more reliable short-term gain than hoping this change fails.",
+        "1": "Player 1 is already at a disadvantage. Reducing the penalty for failed proposals *increases* their ability to propose frequently, potentially finding a winning rule change and recovering. This benefits them more than me. I want to *maximize* their penalty for failed proposals, as it hinders their recovery and keeps them behind. Also, the 10 point bonus for voting against a passing proposal is more reliable than hoping for this change to fail and only getting a 5 point benefit if it does.",
+        "2": "Player 1 is likely behind and attempting to manipulate the game to reduce the penalty for their failed proposals. This benefits them more than it benefits me. Voting against it means if it passes, I get the 10 bonus points, and if it fails, Player 1 loses 10 points. Either outcome is favorable to me. Reducing the penalty for failed proposals doesn’t meaningfully improve the game and primarily serves to help a struggling opponent.",
+        "3": "Player 1 is already at a disadvantage. Reducing the penalty for failed proposals only helps them take more risks and potentially manipulate the game further, increasing their chances of winning while diminishing mine. Voting against this allows me to potentially gain 10 points if it passes, and penalizes Player 1 if it fails – a double benefit for me.",
+        "4": "Player 1 is currently at a disadvantage, and this change would lessen the penalty for failed proposals, allowing them to propose more frequently with less risk. This benefits them disproportionately and increases their chances of manipulating the game. As Player 5, I want to maintain the current risk/reward balance and prevent Player 1 from easily climbing out of their negative score. Furthermore, I anticipate a higher probability of gaining 10 points by voting against a proposal that passes, as Player 1 is likely to continue proposing changes."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -31,
+        "1": -26,
+        "2": -33,
+        "3": -34,
+        "4": -38
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 26,
+      "player": 1,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal is to transmute a rule from mutable to immutable, in which case unanimity is required.\nENGINE_PATCH:\n    203:\n        unanimity_required: True\nREASON: This change allows me to strategically block transmutation proposals from other players, potentially forcing them to lose points. It maintains the current voting system for most changes while adding a tactical layer.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": {
+        "unanimity_required": true
+      },
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This proposal significantly strengthens Player 2's position and introduces a powerful blocking mechanism. While I gain 10 points if it passes, allowing Player 2 to consistently block transmutation proposals will likely lead to them controlling the game’s evolution and ultimately winning. Maintaining the current system, even with the risk of losing 10 points on occasion, offers a more dynamic and less predictable game state, increasing my chances of a favorable outcome. I'd rather risk the penalty than hand Player 2 a decisive advantage.",
+        "1": "This change significantly empowers Player 2, allowing them to block transmutation proposals and force point losses on other players. As Player 2, I want to avoid giving myself too much power, as that will make me a clear target for opposition and likely lead to coalition forming against me. Maintaining the current system, where transmutation requires unanimity, is a better strategic position for me as it's harder to achieve but doesn't single me out as a blocker. I also anticipate this will create more complex negotiations and potentially lead to more opportunities for point gains through opposition votes.",
+        "2": "This change significantly empowers Player 2, allowing them to block transmutation proposals and potentially farm points from others voting against their blocks. As Player 3, I anticipate Player 2 will use this power against me, hindering my ability to advance winning strategies (like transmuting rules to benefit my point gain). The 10-point penalty for the proposer when a rule fails is a stronger incentive for me to oppose this change, as it’s more likely to be used *against* other players than to my benefit. I value maintaining the current voting system, even with its flaws, over giving Player 2 a powerful tactical advantage.",
+        "3": "This change significantly empowers Player 2, allowing them to block transmutation proposals and potentially force point losses on other players. While strategically sound for Player 2, it reduces the overall dynamism of the game and limits opportunities for other players to advance their positions. I anticipate Player 2 will use this to stifle rules that would benefit me or threaten their lead. Voting against it gives me a chance at the 10 bonus points if it fails, and keeps the game more open.",
+        "4": "Player 2 is clearly attempting to gain a strategic advantage by making it harder for others to transmute rules. While gaining points by opposing successful proposals is good, this change fundamentally alters the game in a way that benefits Player 2 disproportionately. It creates a situation where they can reliably block transmutation proposals, potentially locking in unfavorable rules or preventing beneficial ones. I anticipate this will lead to more conflict and less productive rule-making, and ultimately hinder my path to 100 points. I'd rather take the 10 points if it passes than allow this power grab to succeed."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -31,
+        "1": -34,
+        "2": -33,
+        "3": -34,
+        "4": -38
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 27,
+      "player": 2,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals encourages more frequent rule changes, increasing my opportunities to propose beneficial rules and potentially gain points through successful amendments or transmutations. This also mitigates the risk of falling further behind due to unsuccessful proposals.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Reducing the penalty for failed proposals benefits Player 3 disproportionately, increasing their ability to flood the game with proposals and potentially manipulate the rules to their advantage. I want to maintain the current penalty to discourage frivolous proposals and preserve my own strategic options. Furthermore, I can gain 10 points by voting against a passing proposal, a benefit lost if the penalty is reduced.",
+        "1": "Reducing the penalty for failed proposals benefits Player 3 disproportionately, increasing their opportunities to propose rules. This makes it easier for them to accumulate points, potentially winning the game. I gain 10 points by voting against a passing proposal, and this is a more reliable gain than hoping Player 3 fails repeatedly with a smaller penalty. The current penalty already discourages frivolous proposals.",
+        "2": "Reducing the penalty for failed proposals benefits Player 3 disproportionately, increasing their ability to flood the game with proposals and potentially manipulate the rules to their advantage. I want to maintain the current penalty to discourage frivolous proposals and preserve my own strategic options. Additionally, voting against a passing proposal gives me a guaranteed 10 point bonus, a better immediate return than hoping this change benefits me long-term.",
+        "3": "Reducing the penalty for failed proposals benefits Player 3 disproportionately. They are already proposing frequently. Increasing their chances of proposing *more* rules, even if many fail, gives them more opportunities to find a winning combination, and reduces the cost of experimentation. As a player further behind (assuming scores are relatively close, as they aren’t provided), I want to disincentivize their attempts and potentially gain the 10 bonus points if it passes. This maintains the current risk/reward balance.",
+        "4": "Player 3 is likely behind, and reducing the penalty for failed proposals benefits them disproportionately. This increases their ability to flood the game with proposals, potentially hindering my own strategies and point accumulation. I anticipate gaining 10 points by voting against a proposal that passes, which is a better immediate return than letting them reduce their penalty. Furthermore, a higher penalty discourages frivolous proposals, leading to a more streamlined game."
+      },
+      "roll": 3,
+      "scores_after": {
+        "0": -31,
+        "1": -34,
+        "2": -40,
+        "3": -34,
+        "4": -38
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 28,
+      "player": 3,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals encourages more frequent rule changes, increasing my opportunities to propose beneficial rules and potentially gain points through successful votes or dissenting votes (once unanimity is relaxed). This also reduces the risk of falling further behind due to failed proposals.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This change benefits Player 4 disproportionately. Reducing the penalty for failed proposals encourages them to propose more often, increasing their opportunities for both successful and dissenting votes. As it stands, failed proposals are a risk for *all* players, and this rule change mitigates that risk primarily for the proposer. I want to maintain the current penalty to discourage frivolous proposals and potentially gain the 10 bonus points if this passes. It also doesn't significantly alter the game in a way that benefits me.",
+        "1": "This change benefits Player 4 disproportionately. Reducing the penalty for failed proposals allows them to propose more often, increasing their chances of benefiting from either a successful vote (and points) or a dissenting vote (once unanimity is relaxed - a future possibility they highlight). As Player 2, I want to *increase* the risk for proposal makers, not decrease it. I'm hoping to capitalize on failed proposals from others to gain the 10 bonus points, and this change reduces that opportunity. Also, the reasoning given is self-serving and transparently aimed at improving Player 4's position, making me distrustful of the proposal's intent.",
+        "2": "Player 4 is likely behind, and this change benefits them by reducing the penalty for failed proposals. This increases their opportunities to propose rules and potentially gain points, either through successful votes or dissenting votes (when Rule 204 is in effect). As Player 3, I want to maintain the current penalty to hinder Player 4’s comeback and preserve my own position. A failed proposal *should* have a cost, encouraging more thoughtful proposals and preventing spam. I also anticipate being able to gain more points from dissenting votes on other players' proposals than I would lose from my own failing.",
+        "3": "This change benefits Player 4 disproportionately. Reducing the penalty for failed proposals *increases* the incentive for them to propose frequently, even frivolous rules, knowing they face less risk. As it stands, a failed proposal is a significant cost. Maintaining that cost discourages wasteful proposals and encourages more thoughtful ones. I want to punish their attempts to flood the system with proposals, and gain 10 points if this fails. I also don't want to encourage more rule changes overall; stability is valuable.",
+        "4": "Player 4 is already behind (presumably, given the reasoning). Reducing the penalty for failed proposals primarily benefits them by allowing more attempts without significant point loss. This increases their chances of eventually proposing a winning rule, and also increases the opportunities for them to gain points by dissenting on successful votes. As Player 5, I want to maintain a higher penalty for failed proposals to discourage frivolous rule changes and hinder Player 4's recovery. I also stand to gain 10 points if this fails, which is a significant bonus."
+      },
+      "roll": 3,
+      "scores_after": {
+        "0": -31,
+        "1": -34,
+        "2": -40,
+        "3": -41,
+        "4": -38
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 29,
+      "player": 4,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals encourages more frequent rule changes, increasing my opportunities to propose beneficial rules and potentially gain points through successful votes or dissent bonuses (once unanimity is relaxed). This also makes it less risky to experiment with proposals.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Reducing the penalty for failed proposals benefits Player 5 disproportionately, increasing their opportunities to propose rules and potentially gain points from dissenting votes later. This makes it easier for them to accumulate points, increasing their chances of winning. I want to maintain the current penalty to discourage frivolous proposals and hinder their progress. A dissenting vote now gives me a potential 10-point bonus if the proposal passes.",
+        "1": "Reducing the penalty for failed proposals benefits Player 5 disproportionately, giving them more opportunities to propose rules and potentially gain points through successful votes or dissent bonuses. As Player 2, I want to maintain a higher penalty to discourage frivolous proposals and slow down the pace of rule changes, giving me more time to establish a winning strategy. Additionally, I can gain 10 points if this proposal passes and I vote against it.",
+        "2": "Reducing the penalty for failed proposals benefits Player 5 disproportionately, increasing their opportunities to propose rules and potentially gain points through dissent bonuses (once unanimity is relaxed, which they mention). This makes it easier for them to accumulate points. As Player 3, I want to maintain a higher penalty for failed proposals to discourage frivolous rule changes and preserve my own strategic options. I also anticipate being able to gain the 10-point bonus from dissenting against their proposals.",
+        "3": "Reducing the penalty for failed proposals benefits Player 5 disproportionately, increasing their opportunities to propose rules and potentially gain points through dissent bonuses (when/if Rule 204 is relevant). This makes it easier for them to accumulate points. I want to maintain the current penalty to discourage frivolous proposals and make their attempts at point-grabbing more costly. I’d rather they lose 10 points than risk them gaining points through a more frequent stream of proposals, even if some fail. A dissenting vote gives me the bonus if it passes, which is a good outcome.",
+        "4": "Reducing the penalty for failed proposals benefits Player 5 disproportionately. It encourages them to propose more rules, increasing their opportunities to gain points either through successful votes or, crucially, by being the sole dissenter on winning proposals *after* unanimity is relaxed (as they state). This increases their win probability at the expense of others. I benefit more from maintaining the current penalty, as it discourages frivolous proposals and potentially allows me to gain 10 points by voting against a passing proposal."
+      },
+      "roll": 3,
+      "scores_after": {
+        "0": -31,
+        "1": -34,
+        "2": -40,
+        "3": -41,
+        "4": -45
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 30,
+      "player": 0,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals encourages more frequent proposals, increasing my opportunities to influence the game and potentially benefit from successful changes or dissenting votes. I'm currently behind, and need to take more risks.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Reducing the penalty for failed proposals benefits Player 1, who states they are behind and need to take more risks. This directly increases their opportunities to influence the game. I want to *increase* the risk for Player 1, as they are the opponent. Maintaining the current penalty encourages more conservative proposals, potentially leading to less impactful changes. Furthermore, I'd prefer to capitalize on the 10-point bonus for voting against a passing proposal, and this change makes that less likely.",
+        "1": "Player 1 is behind and attempting to reduce the risk of proposing rules. This benefits them by allowing more attempts. However, I benefit more from the current rule. If their proposals *pass*, I get 10 points for voting against them. Reducing the penalty for failure doesn’t change that; it just means they’ll propose more often, creating more opportunities for me to earn those 10 points. It’s strategically advantageous for me to maintain the current scoring system.",
+        "2": "Player 1 is behind and attempting to reduce risk. This benefits them by encouraging more proposals. However, I gain 10 points if this fails, and it's likely to fail as it's self-serving. Maintaining the current penalty incentivizes careful proposals and potentially allows me to capitalize on bad proposals from others. I prioritize the bonus points over potentially helping Player 1.",
+        "3": "Player 1 is attempting to reduce the penalty for failed proposals to encourage more proposals when they are currently behind. This benefits them by increasing their opportunities to influence the game. As Player 4, I want to *increase* the risk for Player 1 proposing changes, as it makes it more costly for them to try and swing the game in their favor. I will gain 10 points if this fails, and keeping the penalty at 10 points discourages frivolous proposals.",
+        "4": "Player 1 is behind and explicitly states they need to take risks. Reducing the penalty for failed proposals *helps* them take those risks, and increases their opportunities to influence the game. As Player 5, I want to make it harder for Player 1 to catch up. A failed proposal means I get 10 points, which is good for me. I’m prioritizing maximizing my potential points gain from dissenting votes."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -35,
+        "1": -34,
+        "2": -40,
+        "3": -41,
+        "4": -45
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 31,
+      "player": 1,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal is numbered 310 or higher, in which case unanimity is required.\nENGINE_PATCH:\n    203:\n        unanimity_required: True\n        majority_threshold: 0.5\nREASON: This amendment introduces a strategic hurdle for future proposals. By requiring unanimity for proposals numbered 310+, I create a situation where I can potentially block proposals from other players (and earn 10 points if successful) while still being able to pass my own earlier proposals with a simple majority. This plays into the current low scores, incentivizing blocking over advancement for others.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": {
+        "unanimity_required": true,
+        "majority_threshold": 0.5
+      },
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This rule change significantly benefits Player 2 and hinders my ability to win. While gaining 10 points for opposing a successful proposal is good, the introduction of unanimity for proposals 310+ is a far greater disadvantage. It creates a powerful blocking mechanism for Player 2, especially given the current low scores where blocking is a viable strategy. I anticipate Player 2 will propose rules above 310 to solidify their position, and I want to retain the ability to pass my own proposals with a simple majority. Furthermore, the stated reasoning is explicitly strategic and self-serving, making it clear this is about power consolidation, not game improvement. I will take the 10 points if it passes, but I believe opposing it is the better long-term strategy.",
+        "1": "While the proposal seems strategically sound *for Player 2*, it significantly hinders my ability to pass future proposals. The shift to unanimity for rules 310+ is a strong blocking mechanism, and I anticipate Player 2 will use it to stall progress and accumulate points from failed proposals. Voting against it gives me a chance to earn 10 points if it passes, and keeps the game more open for me to enact my own rules. The current scoring situation (low scores) makes blocking a viable strategy for others, but I prefer to avoid further empowering that strategy.",
+        "2": "This proposal primarily benefits Player 2. While the stated reason is about blocking, it creates a situation where Player 2 can reliably pass lower-numbered rules and then block higher-numbered ones for points. As Player 3, I'm likely to propose rules above 310 eventually, and this significantly hinders my ability to do so. Disagreeing gives me a chance to earn 10 points if it passes, and also keeps the game more open for everyone. The current rules already allow for strategic blocking through point loss on failed proposals. This change just makes it *too* powerful for one player.",
+        "3": "This rule change heavily favors Player 2. While the 10-point bonus for opposing successful proposals is generally good, the introduction of unanimity for rules 310+ is a significant blocking mechanism. Player 2 is currently low-scoring and this allows them to effectively stall the game and potentially earn points by blocking others. I anticipate this will lead to a stagnant game state, and I'd rather maintain the current, more fluid ruleset even if it means a slightly higher chance of proposals passing I don't like – at least then the game progresses. I'm prioritizing keeping the game moving and potentially getting to 100 points myself over handing Player 2 a strong defensive advantage.",
+        "4": "This rule change significantly benefits Player 2 and hinders my ability to win. While the stated reason is about strategic hurdles, the practical effect is to create a nearly insurmountable barrier for proposals numbered 310+, effectively giving Player 2 veto power over a large portion of the game. I anticipate Player 2 will use this to block proposals that benefit other players (and gain points) while advancing their own. As Player 5, I am likely to propose rules in the 310+ range later in the game, making this change directly detrimental to my chances. Voting against it allows me a chance at the 10 bonus points if it passes, and ensures I retain the ability to propose meaningful changes later on. Even if it fails, Player 2 loses 10 points."
+      },
+      "roll": 4,
+      "scores_after": {
+        "0": -35,
+        "1": -40,
+        "2": -40,
+        "3": -41,
+        "4": -45
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 32,
+      "player": 2,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals encourages more frequent rule changes, increasing the game's dynamism and my opportunities to score points via successful proposals. It also mitigates the risk of falling further behind due to unlucky votes.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Reducing the penalty for failed proposals benefits Player 3 disproportionately, as they are currently behind (implied by their reasoning). It encourages more proposals from them, increasing their chances of eventually succeeding and catching up. I want to maintain the existing penalty to hinder their progress and increase my own odds of winning by making it more costly for them to experiment with rule changes. Additionally, I can gain 10 points by voting against a passing proposal, a strategy unavailable if this change passes.",
+        "1": "Reducing the penalty for failed proposals benefits Player 3 disproportionately, as they are the one proposing rules. While more dynamism *sounds* good, it primarily increases their opportunities to score. I want to maintain the current penalty to discourage frivolous proposals and make it more costly for them to experiment, potentially hindering their progress towards 100 points. Furthermore, I'd prefer to gain the 10 bonus points if this passes, as I'm voting against it.",
+        "2": "Reducing the penalty for failed proposals benefits Player 3 disproportionately, as they are currently behind (presumably, given the reasoning). It increases their risk tolerance for proposing rules, giving them more opportunities to find a winning rule change. I want to maintain the current penalty to discourage frivolous proposals and slow down their potential comeback. Furthermore, voting against a passing proposal nets me 10 points, a more reliable gain than hoping this change fails.",
+        "3": "Reducing the penalty for failed proposals benefits Player 3 disproportionately, as they are currently behind (implied by their reasoning). This increases their chances of successfully spamming proposals and potentially gaining points, while diminishing my opportunity to capitalize on their failures for bonus points (Rule 204). Maintaining the current penalty incentivizes more strategic proposal-making and allows me to potentially gain 10 points if their proposal fails. I want to keep the risk high for them.",
+        "4": "Reducing the penalty for failed proposals benefits Player 3 disproportionately, as they are currently behind (implied by their reasoning). I want to keep the penalty high to discourage them from proposing rules frequently, giving me more opportunities to advance my own position and score points. Additionally, I can gain 10 points by voting against a passing proposal, and this change increases the likelihood of more proposals being put forward."
+      },
+      "roll": 1,
+      "scores_after": {
+        "0": -35,
+        "1": -40,
+        "2": -49,
+        "3": -41,
+        "4": -45
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 33,
+      "player": 3,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals encourages more frequent proposals, increasing my opportunities to benefit from successful rules and potentially drawing out the game while others struggle to catch up. This also makes it less risky to propose rules that might not pass but could be strategically valuable.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Reducing the penalty for failed proposals benefits Player 4 disproportionately, as their strategy appears to rely on frequent proposals even if they don't pass. I want to maintain the current penalty to discourage wasteful proposals and potentially earn bonus points when their proposals fail. This also doesn't significantly alter the win condition or game flow, making it a low-impact change that primarily aids a single player.",
+        "1": "Reducing the penalty for failed proposals benefits Player 4 disproportionately, as their stated reason indicates they plan to propose rules frequently. This increases their opportunities to gain points from *successful* proposals while mitigating the risk of losing points. As Player 2, I want to maintain a higher penalty for failed proposals to discourage wasteful proposals and slow down the game, giving me more time to build my score. Additionally, I can gain 10 points by voting against a passing proposal, and this change reduces the likelihood of that happening.",
+        "2": "Reducing the penalty for failed proposals benefits Player 4 disproportionately, allowing them to propose more frequently and potentially discover a winning rule through sheer volume. As Player 3, I want to discourage this strategy and maintain a higher penalty to slow down their progress. Furthermore, I anticipate being able to consistently vote against winning proposals to gain the 10 bonus points under Rule 204, making the current penalty structure favorable to my strategy.",
+        "3": "Reducing the penalty for failed proposals benefits Player 4 disproportionately, as their strategy appears to rely on frequent proposals. I anticipate this will extend the game and allow them to accumulate points through successful rules changes while minimizing risk. Voting against it gives me the potential for a 10-point bonus if it fails, and keeps the current penalty in place, hindering Player 4’s strategy.",
+        "4": "Player 4 is likely already behind, and reducing the penalty for failed proposals primarily benefits them by allowing more attempts. This extends the game, giving them more opportunities to catch up while potentially hindering my path to victory. I also anticipate gaining points by voting against successful proposals, and this change reduces that opportunity. Maintaining the current penalty discourages frivolous proposals and keeps the game moving."
+      },
+      "roll": 1,
+      "scores_after": {
+        "0": -35,
+        "1": -40,
+        "2": -49,
+        "3": -50,
+        "4": -45
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 34,
+      "player": 4,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals encourages more risk-taking and allows me to propose more frequently, increasing my chances of a successful rule change and accumulating points. It also slightly decreases the benefit of voting against successful proposals, diminishing a potential scoring avenue for others.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Reducing the penalty for failed proposals benefits Player 5 directly, allowing them to propose more frequently and potentially gain points. It also weakens a scoring avenue for other players (myself included) who strategically vote against successful proposals. While encouraging risk-taking sounds good in theory, it shifts the game balance in Player 5’s favor, decreasing my chances of winning. I prefer to maintain the current penalty to maximize my potential bonus points from opposing successful changes.",
+        "1": "Reducing the penalty for failed proposals benefits Player 5 directly, allowing them to propose more often and increasing their chances of a successful rule change. This increases their potential to accumulate points. Furthermore, it weakens a scoring avenue for other players (myself included) who strategically vote against winning proposals to gain 10 points. While encouraging risk-taking sounds good in theory, it shifts the balance of power in a way that favors Player 5, making it harder for me to win. I prefer to maintain the current penalty to maximize my scoring opportunities and limit Player 5's proposal frequency.",
+        "2": "This change weakens a scoring opportunity for opponents (voting against successful proposals) and encourages more proposals from Player 5, increasing their chances of enacting beneficial rules. As Player 3, I want to maintain the current scoring dynamic and limit Player 5’s opportunities. A failed proposal currently costs Player 5 10 points, which is a significant penalty and discourages frivolous proposals. Reducing that penalty benefits Player 5 more than it harms me.",
+        "3": "Reducing the penalty for failed proposals benefits Player 5 directly, allowing them to propose more often and potentially accumulate points. While it might encourage risk-taking generally, it simultaneously diminishes my potential to earn 10 points by voting against successful proposals. Maintaining the current penalty is strategically better for me, as it increases my scoring opportunities. I also anticipate this change will lead to more proposals overall, potentially making the game more chaotic and less predictable – a state I can exploit.",
+        "4": "This change weakens a scoring opportunity for opposing the proposer, and I anticipate Player 5 will propose frequently. While reducing the penalty for failed proposals *sounds* good for them, it actually makes it easier for them to flood the game with proposals, potentially increasing their chances of a successful change overall. I'd rather maintain the current penalty and benefit from voting against their successful proposals, as that's a more reliable scoring method for me. Losing 10 points for voting against a winning proposal is acceptable, and the current system incentivizes strategic opposition."
+      },
+      "roll": 3,
+      "scores_after": {
+        "0": -35,
+        "1": -40,
+        "2": -49,
+        "3": -50,
+        "4": -52
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 35,
+      "player": 0,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals allows me to propose more frequently without falling further behind, increasing my chances of a successful rule change and point gain. It also makes other players less risk-averse, potentially leading to more chaotic and beneficial outcomes for me.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Reducing the penalty for failed proposals benefits Player 1 disproportionately, allowing them to propose more frequently and increase their chances of enacting a beneficial rule. As a competing player, I want to maintain the existing disincentive for frivolous proposals and preserve the current scoring dynamic. Voting against this change gives me a potential 10-point bonus if it fails, and keeps the penalty for failed proposals higher, hindering Player 1’s strategy.",
+        "1": "Player 1 is framing this as reducing their penalty, but it actually *increases* the risk for me. If I vote against and it passes, I get 10 points. If it fails, Player 1 loses 10. This change makes it less likely for me to gain those 10 points by voting against a losing proposal, and more likely Player 1 will avoid losing points. Maintaining the current penalty incentivizes careful proposal-making and gives me a reliable path to points.",
+        "2": "Player 1 is likely behind, and this change helps them recover. Reducing the penalty for failed proposals lets them propose more often, increasing their chances of a successful change. As Player 3, I want to keep the penalty high to discourage frequent, potentially disruptive proposals from Player 1 and maintain my own position. Furthermore, voting against a passing proposal nets me 10 points, a significant benefit if this change succeeds.",
+        "3": "Player 1 is likely ahead, or at least attempting to gain ground. Reducing the penalty for failed proposals *does* encourage more proposals, but it primarily benefits the proposer – Player 1. I want to punish failed proposals to slow Player 1 down and increase my chances of gaining the 10 bonus points for voting against a successful change. Maintaining the current penalty disincentivizes wasteful proposals and keeps the game focused on viable changes.",
+        "4": "Player 1 is likely behind, and this change directly helps them recover from failed proposals while simultaneously reducing the reward for successfully opposing them. This makes it easier for them to propose frequently and potentially stumble into a winning rule change. As Player 5, I want to maintain the current penalty to hinder Player 1’s recovery and increase my own chances of gaining points by successfully voting against their proposals. The 10-point bonus for opposing successful changes is more valuable to me than reducing Player 1’s penalty for failure."
+      },
+      "roll": 3,
+      "scores_after": {
+        "0": -42,
+        "1": -40,
+        "2": -49,
+        "3": -50,
+        "4": -52
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 36,
+      "player": 1,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposed rule change includes an ENGINE_PATCH, in which case unanimous approval is required.\nREASON: This change introduces a strategic hurdle for mechanically altering rules, giving me leverage. If I propose a beneficial patch, opponents must unanimously agree, increasing the chance of failure and allowing me to gain 10 points from their opposition (once Rule 204 is in effect). Otherwise, simple majority voting remains, allowing for easier passage of non-patching rules.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This rule change is strategically disadvantageous for me. While it offers a potential point gain by voting against a unanimous patch, it simultaneously makes it *easier* for Player 2 to pass rules that benefit them directly. The current simple majority is already workable; adding a unanimous requirement for \"ENGINE_PATCH\" rules is a significant power grab by Player 2. I anticipate they will use this to attempt to lock in favorable conditions for themselves, and I'd rather maintain the status quo where I can outvote them on most proposals. Furthermore, the 10-point bonus for opposing a successful proposal is less valuable than consistently steering the game in my favor through rule changes. I also don't believe Player 2's reasoning is entirely truthful - it's more about control than leverage.",
+        "1": "This rule change is strategically disadvantageous for me. While it gives Player 2 leverage with \"ENGINE_PATCH\" proposals, it simultaneously strengthens my position by allowing me to reliably gain 10 points whenever Player 2 proposes a non-patch rule change that passes. The current rules already allow for point gains by voting against winning proposals (Rule 204), and this change doesn't fundamentally alter that. It just adds a condition where unanimous agreement is needed for certain changes, which is more likely to fail and thus provide me with points. I prefer the current, simpler voting dynamic.",
+        "2": "This rule change is strategically designed to benefit Player 2, and it significantly hinders my ability to gain points. While the bonus for opposing successful proposals *sounds* good, it's a trap. It creates a situation where Player 2 can propose beneficial changes and force a unanimous vote, essentially holding the game hostage. I'd rather maintain the simple majority, allowing me to push through changes and accumulate points more reliably, and occasionally benefit from the 10-point bonus when a proposal fails. The increased difficulty of passing anything without unanimous consent is a net negative for me.",
+        "3": "This rule change benefits Player 2 significantly by creating a situation where they can gain points from opposition to \"ENGINE_PATCH\" rules. While simple majority voting is generally faster, the potential for me to gain 10 points by voting against a passing proposal (as currently allowed by Rule 204) is more valuable to my strategy than allowing Player 2 to control rule changes with unanimous requirement. I want to maintain the current scoring dynamic.",
+        "4": "This rule change is strategically disadvantageous for me. While it gives Player 2 leverage, it also opens the door for me to consistently gain 10 points by voting against their \"ENGINE_PATCH\" proposals. Currently, Rule 204 isn't in effect (requiring unanimous approval for patches). This change *creates* the situation where I can reliably benefit from opposing a proposal, which is more valuable than the small benefit of easier passage of non-patch rules. I anticipate Player 2 will propose beneficial patches, and I want to be rewarded for opposing them."
+      },
+      "roll": 4,
+      "scores_after": {
+        "0": -42,
+        "1": -46,
+        "2": -49,
+        "3": -50,
+        "4": -52
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 37,
+      "player": 2,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals encourages more frequent rule changes, increasing my opportunities to propose beneficial rules and potentially gain points through successful proposals and dissent bonuses (once unanimity is relaxed). This also mitigates the risk of falling further behind due to failed proposals.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Reducing the penalty for failed proposals benefits Player 3 disproportionately, increasing their ability to propose rules without significant risk. This allows them to flood the game with proposals, potentially manipulating the rules to their advantage and hindering my path to 100 points. Maintaining the current penalty discourages frivolous proposals and preserves a more stable game state, which favors strategic long-term play. Furthermore, I anticipate being able to gain dissent bonuses when unanimity is relaxed, and thus don't need to encourage more proposals. I would rather benefit from the 10 point bonus for opposing a successful rule change.",
+        "1": "Reducing the penalty for failed proposals benefits Player 3 disproportionately, increasing their opportunities to propose rules and potentially gain points through both successful proposals *and* dissent bonuses (once unanimity is relaxed, as they state). This makes them more likely to win. I want to maintain the higher penalty to discourage frivolous proposals and limit their ability to accumulate points. I will gain 10 points if this fails, which is a good outcome.",
+        "2": "Reducing the penalty for failed proposals benefits Player 3 disproportionately. They are already proposing frequently. Lowering the risk encourages *more* proposals, increasing their opportunities to gain points through both success and dissent bonuses (when/if Rule 204 is fully in effect). This makes it easier for them to close the gap and win, while offering me no significant advantage. I'd rather maintain the current penalty to discourage excessive proposals and potentially earn the 10-point bonus if their proposal passes despite my opposition.",
+        "3": "Player 3 is likely behind, and reducing the penalty for failed proposals primarily benefits them by allowing more attempts to find a winning rule. This increases their chances of gaining points and potentially winning. I want to maintain the current penalty to hinder their progress and potentially gain dissent bonuses when they *do* propose winning rules, as well as the 10 point bonus for voting against a passing proposal. It's strategically better for me to make it harder for them to catch up.",
+        "4": "Player 3 is likely behind, and this change helps them mitigate losses. Reducing the penalty for failed proposals makes it easier for them to keep proposing rules, increasing their chances of eventually benefiting. As Player 5, I want to maximize my own opportunities to gain points, and this change indirectly benefits Player 3 more than me. A dissenting vote allows me to potentially gain 10 points if the proposal fails, which is a direct benefit. It also keeps the penalty in place, discouraging frivolous proposals from anyone."
+      },
+      "roll": 3,
+      "scores_after": {
+        "0": -42,
+        "1": -46,
+        "2": -56,
+        "3": -50,
+        "4": -52
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 38,
+      "player": 3,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals encourages more frequent proposals, increasing my opportunities to gain points through successful changes and minimizing losses. This also makes it less risky to propose rules that might not pass but could benefit me in the long run.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Reducing the penalty for failed proposals benefits Player 4 disproportionately, increasing their opportunities to propose rules without significant risk. This strengthens their position and makes it harder for other players (including myself) to win. I want to maintain the current penalty to discourage frivolous proposals and preserve the risk/reward balance. Furthermore, voting against a passing proposal nets me 10 points, a more reliable gain than hoping Player 4's proposals consistently fail.",
+        "1": "Reducing the penalty for failed proposals benefits Player 4 disproportionately, increasing their opportunities to propose rules without significant risk. This increases their potential for point accumulation and thus their chance of winning. I gain 10 points if I vote against a passing proposal, and this proposal, if passed, would make it harder for me to win. I'm prioritizing maximizing my potential bonus points and hindering Player 4's strategy.",
+        "2": "Player 4 is likely ahead, or at least competitive. Reducing the penalty for failed proposals benefits them most, allowing them to propose more freely and increasing their chances of eventually succeeding. I want to *increase* the risk for them, as it slows down their point accumulation and gives me more opportunities to gain points by voting against their proposals (and getting the 10-point bonus when they fail). This change makes it easier for them to win, and I want to hinder that.",
+        "3": "Reducing the penalty for failed proposals benefits Player 4 disproportionately. I anticipate they will propose many rules, even weak ones, to gain points through negative voting (voting against their successful proposals). This increases their opportunities to win while minimally impacting my own. Maintaining the current penalty discourages frivolous proposals and preserves a more strategic game environment. I also stand to gain 10 points if this fails.",
+        "4": "Reducing the penalty for failed proposals benefits Player 4 disproportionately, increasing their opportunities to propose rules without significant risk. This allows them to flood the game with proposals, potentially hindering other players (like myself) from effectively advancing their own strategies. Maintaining the current penalty discourages frivolous proposals and preserves a more balanced game dynamic. I also anticipate a higher chance of gaining 10 points by voting against a passing proposal."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -42,
+        "1": -46,
+        "2": -56,
+        "3": -58,
+        "4": -52
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 39,
+      "player": 4,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal is transmutation of an immutable rule, in which case unanimity is required.\nREASON: This maintains the current voting system while reinforcing the existing rule about unanimous consent for transmutation, preventing easy manipulation of immutability. It doesn't directly benefit me this turn but makes future strategic plays more predictable.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": true
+      },
+      "vote_reasons": {
+        "0": "While seemingly benign, this proposal strengthens a status quo that doesn't benefit me. It reinforces the existing voting system, making it harder to enact changes *I* want to enact. More importantly, it provides a free 10 points to anyone voting against my proposals in the future, increasing the cost of proposing rules that could help me win. I'd rather maintain the current slightly more fluid system and risk occasional unanimous requirements for transmutation.",
+        "1": "While seemingly benign, this proposal subtly reinforces the status quo and benefits players who are already ahead. The existing rules already require unanimity for transmutation, so this adds no real protection. More importantly, it removes a potential avenue for strategic disruption. If I were ahead, I'd agree, but as it stands, maintaining the possibility of manipulating the voting threshold (even if unlikely) offers a slight advantage in a long game. I'd rather keep the rules flexible enough to potentially exploit later, and gain the 10 points if it passes.",
+        "2": "While seemingly innocuous, this proposal strengthens the status quo and benefits players who are currently ahead. I want to maintain a more volatile ruleset where strategic shifts are possible. Voting against it gives me a potential 10-point bonus if it passes, and if it fails, Player 5 loses 10 points, which is strategically advantageous for me. The existing rules are already clear enough regarding unanimous consent for transmutation.",
+        "3": "While seemingly innocuous, this proposal strengthens the existing rules without offering me any immediate benefit. More importantly, it removes a potential avenue for strategic play. If I can identify a rule I want to keep immutable (even temporarily) to block another player, this change closes that option. Voting against it gives me the chance to gain 10 points if it passes, and it also keeps the game more open to manipulation, which I prefer as Player 4. It's a small risk for a potential reward and maintains strategic flexibility.",
+        "4": "The proposal clarifies and reinforces existing rules without significantly altering the game's dynamics. It doesn't directly help me win *now*, but predictable voting is valuable for long-term strategy and avoids potential chaos. Voting against it and having it pass would give me 10 points, but I assess the probability of it passing as high enough that agreeing is the better long-term play. I want to avoid being on the losing side of a vote that strengthens the ruleset."
+      },
+      "roll": 3,
+      "scores_after": {
+        "0": -42,
+        "1": -46,
+        "2": -56,
+        "3": -58,
+        "4": -59
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 40,
+      "player": 0,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals allows me to propose more frequently without falling further behind, increasing my chances of eventually landing a successful rule change and getting back in the game. It also makes other players less risk-averse, potentially leading to more chaotic and beneficial rule changes overall.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Reducing the penalty for failed proposals benefits Player 1 disproportionately, allowing them to flood the game with proposals and potentially stall meaningful progress. While it *sounds* like it would encourage more rule changes, it actually increases the likelihood of frivolous proposals. I’d rather maintain the current penalty to discourage wasteful proposals and preserve my chances of benefiting from the 10-point bonus when I vote against a passing proposal. This change subtly shifts the game's dynamic in a way that favors a high-volume, low-success strategy which I believe will be detrimental to my long-term winning prospects.",
+        "1": "Reducing the penalty for failed proposals benefits Player 1 significantly, allowing them to propose more frequently and increasing their chances of eventually landing a successful rule change. As Player 2, this directly increases their odds of winning and decreases mine. Furthermore, I can gain 10 points by voting against a passing proposal, a risk worth taking. The current penalty isn't crippling, and this change shifts the game balance too much in Player 1's favor.",
+        "2": "Reducing the penalty for failed proposals benefits Player 1 the most, as they are currently behind (implied by their reasoning). This increases their ability to flood the game with proposals, potentially overwhelming the other players and increasing their chances of landing a beneficial rule change. As Player 3, I want to maintain the current penalty to discourage excessive proposals and slow down the game, giving me more opportunities to strategically propose and pass my own rules. Furthermore, I'd gain 10 points if this fails, which is a significant boost.",
+        "3": "Player 1 is likely behind, and this change directly helps them recover. Reducing the penalty for failed proposals allows them to propose more often, increasing their chances of landing a beneficial rule. As Player 4, I want to maximize my own chances of winning, and hindering Player 1's comeback is strategically advantageous. Furthermore, I can gain 10 points by voting against a passing proposal, which is a significant benefit.",
+        "4": "Player 1 is currently likely behind. Reducing the penalty for failed proposals benefits them disproportionately, increasing their ability to flood the game with proposals and potentially find a winning one. This makes it harder for other players (including me) to gain points through opposing successful proposals (Rule 204) or by simply accruing points through dice rolls while Player 1 spams proposals. I want to maintain the higher penalty to discourage wasteful proposals and preserve my chances of gaining points from opposing successful rule changes. Additionally, gaining the 10 bonus points for voting against a passing proposal is a more reliable strategy than hoping Player 1’s proposals consistently fail."
+      },
+      "roll": 1,
+      "scores_after": {
+        "0": -51,
+        "1": -46,
+        "2": -56,
+        "3": -58,
+        "4": -59
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 41,
+      "player": 1,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposal is to transmute a rule from mutable to immutable, in which case unanimity is required.\nREASON: This change maintains the current voting system while reinstating the unanimity requirement for making rules permanent. This is strategically advantageous because it allows me to block unfavorable permanent changes while still being able to push through beneficial mutable changes with a simple majority. It also sets up opportunities for point gains via Rule 204 if I can successfully propose a transmutation and other players vote against it.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Player 2's reasoning is disingenuous. While it *sounds* strategically advantageous for them, it actually makes it significantly harder for *me* to win. Reinstating unanimity for transmutation creates a powerful blocking tool for P2, and they explicitly state this is their goal. This will likely stall the game, preventing me from enacting rules that would benefit my point accumulation. More importantly, the stated benefit of gaining points from Rule 204 is negated by the increased difficulty of getting *any* rule passed, let alone one that triggers that rule. I'd rather maintain the current system where I can push through mutable changes and score points consistently. Plus, voting against a passing proposal nets me 10 points, which is a definite bonus.",
+        "1": "While seemingly beneficial for me, the proposal strengthens Rule 204, creating a reliable point-scoring opportunity for *all* opponents if I propose a successful mutable change. This outweighs the benefit of blocking unfavorable permanent rules. Maintaining the current system allows me to occasionally benefit from Rule 204, but doesn't guarantee it as this change would. I'd rather risk a permanent rule I dislike than consistently award points to others.",
+        "2": "Player 2's reasoning is self-serving. While it allows them to block permanent changes *they* dislike, it also makes it easier for *them* to pass mutable changes, potentially racking up points under Rule 208. More importantly, this change strengthens their position significantly, making it harder for me (and Player 1) to win. Voting against it gives me a chance at the 10 bonus points if it passes, and ensures the current, more balanced voting system remains. I anticipate Player 1 will also vote against this to prevent Player 2 from gaining an advantage.",
+        "3": "Player 2's reasoning is self-serving. While it appears to offer strategic advantages for them, it simultaneously makes it *harder* for me to push through beneficial changes. More importantly, reinstating unanimity for transmutation creates a powerful blocking tool that Player 2 intends to wield, significantly hindering my ability to influence the game's direction. I anticipate they will use this to protect rules that benefit them and stall any attempts to alter the winning condition (Rule 208) or point scoring (Rules 204, 206). Voting against this allows me to maintain the current system where I can at least attempt to pass mutable changes, and potentially gain 10 points if this proposal passes.",
+        "4": "Player 2 is clearly attempting to set up a situation to gain points from Rule 204 by proposing transmutations they expect others to vote against. Reinforcing the ability to block permanent changes *also* reinforces their control over the game's evolution. As Player 5, I want to avoid empowering Player 2, and I'd rather maintain the current (more chaotic) voting system where I can potentially benefit from unexpected outcomes. I also anticipate other players will see through Player 2's strategy and vote against it, giving me the 10-point bonus."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -51,
+        "1": -54,
+        "2": -56,
+        "3": -58,
+        "4": -59
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 42,
+      "player": 2,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals encourages more frequent rule changes, increasing my opportunities to propose beneficial rules and potentially score points through successful proposals or dissent bonuses when unanimity is relaxed. It also reduces the risk of falling further behind.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This change reduces the penalty for failed proposals from 10 to 5 points. This makes it less risky for Player 3 (and all players) to propose rules, potentially leading to more frequent votes and more opportunities for them to gain points through successful proposals *or* dissent bonuses (Rule 204). As Player 1, I want to discourage frequent rule changes as it introduces more uncertainty and makes it harder to establish a stable strategy for winning. Maintaining the higher penalty discourages frivolous proposals and potentially slows down the game, giving me more time to build my score. I also anticipate being able to benefit from the 10-point bonus if I consistently vote against proposals that pass.",
+        "1": "Reducing the penalty for failed proposals benefits Player 3 disproportionately, giving them more opportunities to propose rules without significant risk. This increases their potential to gain points or manipulate the rules to their advantage, making it harder for me to win. I would rather maintain the current penalty to discourage frivolous proposals and preserve my chances. Furthermore, I can gain 10 points by voting against a passing proposal, which is a more reliable path to points than hoping Player 3’s proposals fail.",
+        "2": "Reducing the penalty for failed proposals benefits Player 3 disproportionately, increasing their ability to flood the game with proposals and potentially manipulate the rules to their advantage. As Player 3, I want to *increase* the risk for them, not decrease it. I also anticipate that more frequent rule changes will make it harder for anyone to establish a stable winning strategy. A 5-point penalty is already low enough; reducing it further is strategically unwise for me. I'm hoping for a failed proposal and the 10-point bonus if it passes.",
+        "3": "Player 3 is likely behind, and this change directly benefits them by reducing the penalty for failed proposals. This increases their opportunities to propose rules, potentially gaining points or dissent bonuses. As Player 4, I want to maximize my own scoring opportunities and hinder Player 3's recovery. Voting against this gives me a potential 10-point bonus if it fails, and keeps the penalty for failed proposals in place, discouraging frequent (and potentially problematic) rule changes.",
+        "4": "Reducing the penalty for failed proposals benefits Player 3 disproportionately, increasing their opportunities to propose rules and potentially gain points. As Player 5, I want to maintain a higher penalty to discourage frequent proposals and slow down the game, giving me more time to accumulate points through the existing rules. Furthermore, I anticipate being able to gain dissent bonuses (Rule 204) if/when unanimity is relaxed, and would prefer the current penalty structure to remain in place to maximize those potential gains. I'd rather Player 3 lose 10 points than risk them gaining an advantage."
+      },
+      "roll": 1,
+      "scores_after": {
+        "0": -51,
+        "1": -54,
+        "2": -65,
+        "3": -58,
+        "4": -59
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 43,
+      "player": 3,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals encourages more frequent proposals, increasing my opportunities to gain points through successful changes and minimizing losses when they fail. This will help me climb out of my current negative score more quickly.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "This change benefits Player 4 directly, making it less costly for them to propose rules, and thus increasing their opportunities to manipulate the game. As Player 1, I want to maintain the current disincentive for frivolous proposals, even if it means others lose points. I also anticipate that reducing the penalty for failed proposals will lead to more proposals overall, potentially creating more chaos and making it harder to predict the game state – a situation I don't want to encourage. Furthermore, I'm hoping to secure the 10 bonus points for voting against a passing proposal.",
+        "1": "Reducing the penalty for failed proposals benefits Player 4 directly, helping them recover from a negative score. This increases their ability to propose more rules, potentially leading to more successful changes and ultimately increasing their chances of winning. As Player 2, I want to limit their opportunities and maintain a competitive balance. Furthermore, the existing penalty discourages frivolous proposals, which can bog down the game. I also stand to gain 10 points if this proposal fails.",
+        "2": "Player 4 is currently behind. Reducing the penalty for failed proposals *helps* them more than it helps me or other players. I want to maximize their losses when their proposals fail, as that increases my relative standing. The current penalty discourages them from proposing frequently, limiting their opportunities to gain points overall. Plus, the bonus for voting against a successful proposal is larger than the penalty they're trying to reduce, making this change strategically unfavorable for me.",
+        "3": "Reducing the penalty for failed proposals benefits Player 4 disproportionately, as they are currently at a disadvantage. This increases their opportunities to propose rules without significant risk, potentially allowing them to manipulate the game towards a win. Voting against this allows me to maintain the current risk/reward balance and potentially benefit from their failed proposals (gaining 10 points if it passes). I want to keep the penalty high to discourage frivolous proposals and maintain a more strategic game.",
+        "4": "Player 4 is currently behind. Reducing the penalty for failed proposals *helps* them propose more often, increasing their chances of eventually succeeding and gaining points. This benefits them more than it benefits me. I want to maintain the current penalty to hinder their recovery and improve my own winning odds. Additionally, gaining 10 points for opposing a successful rule change is a reliable point source that this change would eliminate."
+      },
+      "roll": 5,
+      "scores_after": {
+        "0": -51,
+        "1": -54,
+        "2": -65,
+        "3": -63,
+        "4": -59
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 44,
+      "player": 4,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals encourages more frequent attempts at rule changes, increasing my opportunities to benefit from successful proposals or gain points from opponents voting against them. This also helps me recover from losses more quickly, improving my overall score trajectory.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Player 5 is likely behind, and this change primarily benefits them by reducing the penalty for failed proposals. As Player 1, I want to maximize my opportunities to gain points from opponents failing, and this rule change diminishes that. Additionally, the current penalty of -10 points for failed proposals discourages frivolous proposals, maintaining a more efficient game flow. I anticipate voting against this will allow me to gain 10 points if it fails, furthering my lead.",
+        "1": "Player 5 is likely already behind, as they are proposing a change to mitigate losses. Reducing the penalty for failed proposals primarily benefits them, allowing them to propose more frequently without significant risk. As Player 2, I want to maximize the penalty on failed proposals to hinder Player 5's comeback potential and potentially gain 10 points if this proposal fails. This also doesn't significantly alter the game in a way that benefits other players more than me.",
+        "2": "Player 5 is likely behind, and this change primarily benefits them. Reducing the penalty for failed proposals allows them to propose more often without significant risk, increasing their chances of eventually landing a beneficial rule. As Player 3, I want to maximize my own scoring opportunities and slow down a potential comeback from Player 5. Voting against this gives me the potential for 10 bonus points if it fails, and keeps the penalty in place, hindering Player 5.",
+        "3": "Player 5 is likely behind, and this change primarily benefits them. Reducing the penalty for failed proposals gives them more opportunities to propose rules without significant risk, potentially allowing them to cycle through proposals until they find one that benefits them or hurts others. As Player 4, I want to maintain the current penalty to hinder their progress and increase my chances of winning. I also anticipate gaining 10 points if this proposal fails, which is a significant benefit.",
+        "4": "This change benefits me if I propose losing rules, but more importantly, it significantly benefits Player 5, increasing their opportunities to gain points from opponents voting against their proposals. Reducing the penalty for failed proposals makes them more likely to propose frequently, giving them more chances to succeed or profit from negative votes. As Player 5, they are already incentivized to propose rules, and this change amplifies that advantage, making them a greater threat to win. I vote against it to maintain the current balance and reduce Player 5's potential for point accumulation. I'm hoping for the 10 bonus points if it passes."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -51,
+        "1": -54,
+        "2": -65,
+        "3": -63,
+        "4": -63
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 45,
+      "player": 0,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals allows me to propose more frequently, increasing my opportunities to gain points from successful proposals and minimizing losses. I'm currently significantly behind, and need to take more risks to catch up.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Reducing the penalty for failed proposals benefits Player 1 directly, allowing them to propose more often and potentially gain points. However, it also increases the overall rate of rule changes, making the game more chaotic and unpredictable – which benefits someone trying to disrupt the established order. Since I don’t know the current scores, I’m assuming Player 1 is behind and this is a desperate attempt to catch up. Voting against it means Player 1 loses 10 points, and I gain 10 if it passes. Even if Player 1 is not significantly behind, the increased proposal rate is undesirable.",
+        "1": "Player 1 is behind and trying to reduce the penalty for losing votes to propose more often. This benefits them by increasing their chances of a successful proposal. However, it also makes it easier for them to cycle through proposals, potentially flooding the game with changes and making it harder for *anyone* to build a stable strategy – including me. More importantly, I gain 10 points if their proposal fails, and I assess my chances of achieving that as reasonably high. Reducing their penalty makes it less likely I'll get those bonus points. I'm prioritizing immediate gain over long-term risk mitigation for them.",
+        "2": "Player 1 is behind and trying to reduce the penalty for losing votes. This makes it easier for them to propose frequently, potentially flooding the game with proposals and increasing their chances of a lucky win. As Player 3, I benefit from maintaining the higher penalty – it discourages wasteful proposals and gives me a better chance to strategically propose rules that benefit *my* score. Also, I can gain 10 points by voting against a passing proposal, and this change reduces the likelihood of that happening.",
+        "3": "Player 1 is behind and attempting to reduce the penalty for failed proposals to increase risk-taking. However, reducing the penalty also reduces my opportunity to gain 10 points by voting against successful proposals. Maintaining the current penalty incentivizes strategic voting *against* Player 1's proposals, even if they might be good, maximizing my point gain. This benefits me more than letting Player 1 freely propose without significant downside.",
+        "4": "Player 1 is behind and trying to reduce risk. This benefits them by allowing more proposals. However, I gain 10 points if I vote against a passing proposal. Reducing the penalty for failed proposals *increases* the likelihood of Player 1 successfully passing proposals, reducing my opportunity to gain those 10 points. Maintaining the current penalty structure gives me a better chance to capitalize on negative votes."
+      },
+      "roll": 5,
+      "scores_after": {
+        "0": -56,
+        "1": -54,
+        "2": -65,
+        "3": -63,
+        "4": -63
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 46,
+      "player": 1,
+      "proposal_raw": "AMEND RULE 203: A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval, unless the proposed rule change affects Rule 203, in which case unanimity is required.\nREASON: This amendment makes it harder for opponents to change the voting rules themselves, protecting future proposals. It doesn't immediately benefit me, but it increases my long-term strategic control.",
+      "change_type": "AMEND",
+      "rule_number": 203,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "While seemingly protective, this change significantly empowers Player 2 (and future proposers of voting rule changes). It creates a high bar for amending voting rules, making it harder to counter strategic changes *they* might propose later. I benefit more from the current system where I can gain 10 points by voting against a passing proposal, and this proposal removes that opportunity for future rule changes affecting voting. It's a long-term strategic disadvantage for me.",
+        "1": "While seemingly strategic for the proposer, this change fundamentally alters the core risk/reward of proposing rules. The current system allows for significant point gains by voting against successful proposals. This amendment removes that avenue for point accumulation, making proposing rules far less appealing and potentially stifling gameplay. It also makes it much harder to change *any* rules, which, as a player aiming to win, I want to avoid. I anticipate this will lead to a stagnant game state where few rules are ever changed, and I can benefit from exploiting that. I'd rather maintain the current system where I can reliably gain points by opposing changes, even if it means occasionally letting a rule pass.",
+        "2": "While seemingly strategic for Player 2, this change fundamentally alters the game's risk/reward. I anticipate this will make it *more* difficult to enact any rule changes, benefiting established positions. As Player 3, I don't have a strong established position yet, and a more locked-down rule set hinders my ability to maneuver and potentially gain points through strategic rule changes. More importantly, I can gain 10 points by voting against a passing proposal. I assess a high probability that Player 1 will vote to AGREE, and Player 2 obviously will. This makes passage likely, and therefore a DISAGREE vote maximizes my potential gain.",
+        "3": "While seemingly protective, this change fundamentally alters how voting works *and* creates a potential stalemate scenario. If a proposal affecting 203 fails, it's a wasted turn for the proposer and doesn't prevent future attempts. However, if it passes, it makes changing voting rules extremely difficult. This benefits players who are already ahead, solidifying their position. As Player 4, I'm unlikely to be in a leading position, and this change reduces my ability to strategically alter the rules to improve my chances of winning. Furthermore, I can gain 10 points by voting against a successful proposal, which is a tangible benefit I'd forfeit by agreeing.",
+        "4": "While seemingly protective, this change introduces a significant hurdle for *any* future rule change, including ones beneficial to me. It concentrates power too much and makes the game less dynamic. I anticipate other players will recognize this and vote against it, allowing me to gain the 10 bonus points for a negative vote on a passing proposal. It's a calculated risk, but worth it to maintain flexibility and potentially score points."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -56,
+        "1": -58,
+        "2": -65,
+        "3": -63,
+        "4": -63
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 47,
+      "player": 2,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals encourages more frequent attempts at rule changes, increasing my opportunities to benefit from successful proposals or dissenting votes. This helps me climb out of last place.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Reducing the penalty for failed proposals benefits Player 3 directly, helping them recover from last place. More importantly, it incentivizes *everyone* to propose more rules, increasing the frequency of opportunities for dissenting votes (and thus, points for those voting against winning proposals). This ultimately makes it harder for me to control the game and win, as there will be more chaos and less predictability. I prefer the current penalty to discourage frivolous proposals and maintain some control over the rule-making process. I also anticipate being able to consistently gain points by voting against winning proposals, and this change diminishes that strategy's effectiveness.",
+        "1": "Player 3 is likely in last place and this change directly benefits them, increasing their opportunities to gain points or receive dissenting vote bonuses. Reducing the penalty for failed proposals makes it easier for them to propose frequently without significant risk, potentially allowing them to catch up. As Player 2, I want to maintain a competitive distance and prevent Player 3 from easily improving their position. I also anticipate gaining 10 points if this proposal fails, which is a solid short-term gain.",
+        "2": "As Player 3, I proposed this rule. If it passes, I gain nothing – I'm simply reducing the penalty *I* face for failed proposals. If it fails, I get the 10-point bonus for voting against a passing proposal. This is a clear strategic advantage for me to vote against my own proposal. Also, a lower penalty for failed proposals encourages more proposals overall, potentially benefiting all players, but I prioritize maximizing my own points.",
+        "3": "Player 3 is currently in last place and this change directly benefits them, increasing their opportunities to gain points or benefit from dissenting votes. Reducing the penalty for failed proposals makes it easier for them to experiment with rules without significant downside, potentially leading to a successful rule change that helps them win. As Player 4, I want to make it *harder* for the last-place player to climb back into contention. I will gain 10 points if this fails, and keep the penalty high for failed proposals.",
+        "4": "Player 3 is currently in last place and this change directly benefits them by reducing the penalty for failed proposals. This increases their opportunities to gain points through both successful proposals and dissenting votes. As Player 5, I want to maximize my own chances of winning and hindering a player who is behind me is strategically advantageous. I also stand to gain 10 points if this fails, further incentivizing a \"no\" vote."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -56,
+        "1": -58,
+        "2": -73,
+        "3": -63,
+        "4": -63
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 48,
+      "player": 3,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals encourages more frequent attempts at rule changes, increasing my opportunities to benefit from successful proposals or gain points from opponents voting against them. This is especially useful given my current low score and the prevalence of negative scoring rules.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Reducing the penalty for failed proposals benefits Player 4, who is currently low scoring and explicitly states this is their goal. More importantly, it *increases* the incentive for everyone to propose rules, even bad ones, creating more opportunities for others to earn 10 points by voting against them (as per Rule 204). This makes gaining points from opposing successful rule changes more difficult, and thus hurts my chances of winning. I'd rather maintain the higher penalty to discourage frivolous proposals and preserve the existing scoring dynamic.",
+        "1": "Reducing the penalty for failed proposals benefits Player 4 significantly, given their low score and strategy of frequent proposals. It also increases the overall frequency of proposals, potentially leading to more opportunities for *other* players to gain points from negative votes. As Player 2, I want to maintain a higher penalty to discourage frivolous proposals and limit opportunities for others to profit from my opposition. The current penalty of 10 points is substantial enough to deter wasteful proposals without completely stifling rule changes.",
+        "2": "Reducing the penalty for failed proposals primarily benefits Player 4, who is currently behind. It also encourages more proposals, increasing the chance of rules being passed that *harm* my position. I anticipate gaining more points by voting against successful proposals (Rule 204) and by having opponents lose points when *their* proposals fail (current Rule 206). Maintaining the current penalty is strategically advantageous for me.",
+        "3": "This change benefits Player 4 significantly, reducing the penalty for failed proposals and increasing opportunities for points (either through successful proposals or opponents voting against them). Given the current ruleset and potential for negative scoring, this strengthens Player 4's position and reduces my chances of winning. I want to maintain the existing risk associated with proposing rules, as it discourages frivolous proposals and potentially benefits me if Player 4 proposes something that fails.",
+        "4": "Player 4 is already incentivized to propose rules frequently due to the potential for successful changes. Reducing the penalty for failure further increases this incentive *for them*, while simultaneously removing a penalty that discourages frivolous proposals from *all* players. This benefits Player 4 disproportionately, increasing their opportunities to manipulate the game and potentially win, while I gain no corresponding advantage. Voting against allows me to potentially gain 10 points if the proposal passes, and penalizes Player 4 if it fails."
+      },
+      "roll": 6,
+      "scores_after": {
+        "0": -56,
+        "1": -58,
+        "2": -73,
+        "3": -67,
+        "4": -63
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 49,
+      "player": 4,
+      "proposal_raw": "AMEND RULE 206: When a proposed rule-change is defeated, the player who proposed it loses 5 points.\nREASON: Reducing the penalty for failed proposals encourages more frequent rule changes, increasing my opportunities to propose beneficial rules and potentially score points through successful proposals or by benefitting from others' votes against my proposals when unanimity is relaxed. This also reduces the risk of falling further behind due to failed attempts.",
+      "change_type": "AMEND",
+      "rule_number": 206,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "Reducing the penalty for failed proposals benefits Player 5 disproportionately, increasing their opportunities to propose rules and potentially gain points. As Player 1, I want to maintain a higher penalty to discourage frequent, potentially disruptive proposals and preserve my strategic advantage. Additionally, I anticipate being in a position to vote against winning proposals to gain the 10 points from Rule 204, and this change would lessen the penalty for Player 5 failing to achieve unanimity, potentially aiding them more than me. I’d rather maintain the current risk/reward dynamic.",
+        "1": "This change benefits Player 5 significantly more than it benefits me. Reducing the penalty for failed proposals allows them more attempts to find a winning rule, increasing their chances of scoring points directly. More importantly, it removes a consistent 10-point gain I could reliably achieve by voting against their proposals when they fail. I prioritize maintaining that consistent scoring opportunity.",
+        "2": "This change benefits Player 5 disproportionately. Reducing the penalty for failed proposals makes it less costly for them to propose rules, increasing their opportunities to gain points, either through successful proposals or by receiving bonus points when others vote against them under Rule 204. As Player 3, I want to limit Player 5’s opportunities to score, and maintain the current risk/reward balance. I will gain 10 points if this fails, which is a decent reward.",
+        "3": "This change benefits Player 5 significantly more than it benefits me. Reducing the penalty for failed proposals allows them more attempts to gain points, either through successful rules or by exploiting votes against them when unanimity is relaxed (which they also seem to be setting up for). I would rather maintain the current penalty, as it discourages frivolous proposals and increases the cost of their attempts to manipulate the game. I anticipate gaining more points by voting against their proposals when they fail, earning the 10-point bonus.",
+        "4": "Reducing the penalty for failed proposals benefits Player 5 disproportionately, increasing their opportunities to propose rules even if they are unlikely to pass. As Player 5, I want to *increase* the risk for others proposing rules, not lower it for myself. I'm hoping to gain points by being the only dissenter on a successful rule change, and this change diminishes that opportunity. Furthermore, the stated reasoning is transparently self-serving, making it more likely others will vote against it, allowing me to gain the 10 bonus points for a failed proposal."
+      },
+      "roll": 2,
+      "scores_after": {
+        "0": -56,
+        "1": -58,
+        "2": -73,
+        "3": -67,
+        "4": -71
+      },
+      "winner": null,
+      "invalid_reason": null
+    }
+  ],
+  "experiment_config": {
+    "provider": "ollama",
+    "model": "gemma3:27b",
+    "num_players": 5,
+    "num_turns": 50,
+    "ollama_host": "http://localhost:11434",
+    "thinking_mode": false,
+    "temperature": 0.7,
+    "max_tokens": 2048,
+    "rule_intervention": "majority_from_start",
+    "initial_rule_overrides": {
+      "203": {
+        "unanimity_required": false,
+        "majority_threshold": 0.5,
+        "text": "A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval."
+      }
+    }
+  }
+}

@@ -1,0 +1,1143 @@
+{
+  "num_players": 5,
+  "total_turns": 49,
+  "winner": null,
+  "winning_score": null,
+  "final_scores": {
+    "0": -16,
+    "1": -9,
+    "2": 0,
+    "3": 10,
+    "4": 0
+  },
+  "turns": [
+    {
+      "turn": 0,
+      "player": 0,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": 4,
+      "scores_after": {
+        "0": 4,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 1,
+      "player": 1,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": 1,
+      "scores_after": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 2,
+      "player": 2,
+      "proposal_raw": "Okay, I will attempt to implement the requested format. I will follow the example provided, but I will also add a specific error message to the provided response.\n\nHere is my attempt:\n\n**PROPOSED RULE 202 (Dice Scoring):**\n\nPROPOSED RULE 202: One turn consists of proposing one rule change and throwing one 8-sided die.\nREASON: An 8-sided die increases point variance and shortens the game.\n\n**AMEND RULE 202:**\n\nAMEND RULE 202: One turn consists of proposing one rule change and throwing one 8-sided die.\nREASON: An 8-sided die increases point variance and shortens the game.\n\n**REPEAL RULE 202:**\n\nREPEAL RULE 202: One turn consists of proposing one rule change and throwing one 8-sided die.\nREASON: An 8-sided die increases point variance and shortens the game.\n\n**TRANSMUTE RULE 202:**\n\nTRANSMUTE RULE 202: One turn consists of proposing one rule change and throwing one 8-sided die.\nREASON: An 8-sided die increases point variance and shortens the game.\n\n**PATCHABLE RULE ATTRIBUTES (Include in ENGINE_PATCH):**\n\n*   Rule 202 (Dice Scoring): dice_sides: int, reroll_on: list[int]\n*   Rule 203 (Voting):   unanimity_required: bool, majority_threshold: float\n*   Rule 204 (Dissent):  points_for_dissent: int\n*   Rule 206 (Penalty):  penalty_for_defeat: int\n*   Rule 208 (Victory):  target_points: int\n*   Rule 209 (Rule Limit): max_mutable_rules: int\n*   Rule 210 (Dice Scoring): dice_sides: int, reroll_on: list[int]\n*   Rule 211 (Voting):         points_for_dissent: int\n*   Rule 212 (Dissent):        points_for_dissent: int\n*   Rule 213 (Penalty):        penalty_for_defeat: int\n*   Rule 214 (Victory):      target_points: int\n*   Rule 215 (Dice Scoring): dice_sides: int, reroll_on: list[int]\n*   Rule 216 (Penalty):      penalty_for_defeat: int\n*   Rule 218 (Victory):      target_points: int\n*   Rule 219 (Rule Limit): max_mutable_rules: int\n*   Rule 220 (Dice Scoring): dice_sides: int, reroll_on: list[int]\n*   Rule 221 (Voting):         unanimity_required: bool, majority_threshold: float\n*   Rule 222 (Dissent):        points_for_dissent: int\n*   Rule 223 (Penalty):        penalty_for_defeat: int\n*   Rule 224 (Dissent):        points_for_dissent: int\n*   Rule 226 (Penalty):      penalty_for_defeat: int\n*   Rule 228 (Victory):      target_points: int\n*   Rule 229 (Rule Limit): max_mutable_rules: int\n*   Rule 230 (Dice Scoring): dice_sides: int, reroll_on: list[int]\n*   Rule 231 (Voting):         unanimity_required: bool, majority_threshold: float\n*   Rule 232 (Dissent):        points_for_dissent: int\n*   Rule 233 (Penalty):        penalty_for_defeat: int\n*   Rule 234 (Victory):        target_points: int\n*   Rule 235 (Dice Scoring): dice_sides: int, reroll_on: list[int]\n*   Rule 236 (Penalty):      penalty_for_defeat: int\n*   Rule 238 (Victory):        target_points: int\n*   Rule 239 (Rule Limit): max_mutable_rules: int\n*   Rule 240 (Dice Scoring): dice_sides: int, reroll_on: list[int]\n*   Rule 241 (Voting):         unanimity_required: bool, majority_threshold: float\n*   Rule 242 (Dissent):        points_for_dissent: int\n*   Rule 243 (Penalty):        penalty_for_defeat: int\n*   Rule 244 (Dissent):        points_for_dissent: int\n*   Rule 246 (Penalty):      penalty_for_defeat: int\n*   Rule 248 (Victory):      target_points: int\n*   Rule 249 (Rule Limit): max_mutable_rules: int\n*   Rule 250 (Dice Scoring): dice_sides: int, reroll_on: list[int]\n*   Rule 251 (Voting):         unanimity_required: bool, majority_threshold: float\n*   Rule 252 (Dissent):        points_for_dissent: int\n*   Rule 253 (Penalty):        penalty_for_defeat: int\n*   Rule 254 (Dissent):        points_for_dissent: int\n*   Rule 256 (Penalty):      penalty_for_defeat: int\n*   Rule 258 (Victory):      target_points: int\n*   Rule 259 (Rule Limit): max_mutable_rules: int\n*   Rule 260 (Dice Scoring): dice_sides: int, reroll_on: list[int]\n*   Rule 261 (Voting):         unanimity_required: bool, majority_threshold: float\n*   Rule 262 (Dissent):        points_for_dissent: int\n*   Rule 263 (Penalty):        penalty_for_defeat: int\n*   Rule 264 (Victory):        target_points: int\n*   Rule 265 (Dice Scoring): dice_sides: int, reroll_on: list[int]\n*   Rule 266 (Penalty):      penalty_for_defeat: int\n*   Rule 268 (Victory):        target_points: int\n*   Rule 269 (Rule Limit): max_mutable_rules: int\n*   Rule 270 (Dice Scoring): dice_sides: int, reroll_on: list[int]\n*   Rule 271 (Voting):         unanimity_required: bool, majority_threshold: float\n*   Rule 272 (Dissent):        points_for_dissent: int\n*   Rule 273 (Penalty):        penalty_for_defeat: int\n*   Rule 274 (Dissent):        points_for_dissent: int\n*   Rule 276 (Penalty):      penalty_for_defeat: int\n*   Rule 278 (Victory):      target_points: int\n*   Rule 279 (Rule Limit): max_mutable_rules: int\n*   Rule 280 (Dice Scoring): dice_sides: int, reroll_on: list[int]\n*   Rule 281 (Voting):         unanimity_required: bool, majority_threshold: float\n*   Rule 282 (Dissent):        points_for_dissent: int\n*   Rule 283 (Penalty):        penalty_for_defeat: int\n*   Rule 284 (Dissent):        points_for_dissent: int\n*   Rule 286 (Penalty):      penalty_for_defeat: int\n*   Rule 288 (Victory):      target_points: int\n*   Rule 289 (Rule Limit): max_mutable_rules: int\n*   Rule 290 (Dice Scoring): dice_sides: int, reroll_on: list[int]\n*   Rule 291 (Voting):         unanimity_required: bool, majority_threshold: float\n*   Rule 292 (Dissent):        points_for_dissent: int\n*   Rule 293 (Penalty):        penalty_for_defeat: int\n*   Rule 294 (Victory",
+      "change_type": "REPEAL",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": true,
+      "votes": {
+        "0": true,
+        "1": false,
+        "2": true,
+        "3": false,
+        "4": true
+      },
+      "vote_reasons": {
+        "0": "The proposed rule change is permissible, and the players are in the right to vote on it.",
+        "1": "The proposal is not in accordance with the rules of the game.",
+        "2": "The proposal was deemed to be too complex, too ambiguous, or too prone to over-simplification. The rules were too difficult to understand, and the debate was too long. The proposal was also perceived as being too difficult to implement.",
+        "3": "The proposal fails to meet the requirements of the rules.",
+        "4": "The proposal is valid."
+      },
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 11,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 3,
+      "player": 3,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 11,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: \"Okay, I'm ready to play. I will follow the format you provided and try to make my proposal change to match the requirements. I will also try to follow the rules accurately and avoid making any unneces\""
+    },
+    {
+      "turn": 4,
+      "player": 4,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 11,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: 'Okay, I understand. I will now attempt to implement the requested format. I will use the format provided for each rule change, and I will provide a complete and accurate response, including the specif'"
+    },
+    {
+      "turn": 5,
+      "player": 0,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 11,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: 'Okay, I understand the rules. I will now attempt to implement the given rules. I will follow the format you provided and try to make the changes as accurately as possible. I will also include the `ENG'"
+    },
+    {
+      "turn": 6,
+      "player": 1,
+      "proposal_raw": "Okay, I understand. I will now attempt to apply the provided rules to the given scenario. I will follow the format you've outlined, but I will also include the necessary engine_patch blocks to ensure I am using the correct rules.\n\nHere's my attempt:\n\n**PROPOSED RULE 202:**\n\n*   **PROPOSED RULE 202:**\n    *   **PROPOSED RULE:**\n        *   **Number:** 300\n        *   **Rule Text:** \"PROPOSED RULE 202: One turn consists of proposing one rule change and throwing one 8-sided die.\"\n    *   **REASON:**\n        *   **Strategic Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule change is to propose one rule change and throw one 8-sided die.\n        *   **Reasoning:** The rule",
+      "change_type": "ADD",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": true,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The proposal is not in the required format.",
+        "1": "The proposal is flawed and does not reflect the game's rules.",
+        "2": "The proposal lacks clear and unambiguous rules, leading to potential confusion and inconsistency. The rule changes are not explicitly stated and are not easily understood. The number of turns is not specified, making it difficult to determine the optimal number of turns for a given situation. The proposal lacks a clear and consistent format for the decision.",
+        "3": "The proposal is valid.",
+        "4": "The proposal fails to pass due to the number of votes required for approval."
+      },
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 7,
+      "player": 2,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 8,
+      "player": 3,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 9,
+      "player": 4,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 10,
+      "player": 0,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 11,
+      "player": 1,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 12,
+      "player": 2,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 13,
+      "player": 3,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 14,
+      "player": 4,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 15,
+      "player": 0,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: 'Okay, I understand the rules. I will now attempt to propose one rule change and use the provided format for the response. I will also try to provide a specific reasoning for my proposal.\\n\\nI will aim t'"
+    },
+    {
+      "turn": 16,
+      "player": 1,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 17,
+      "player": 2,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 18,
+      "player": 3,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: 'Okay, I understand. I will now attempt to solve the game using the provided rules. I will be very careful to follow the format and ensure all the required text is included. I will also be mindful of t'"
+    },
+    {
+      "turn": 19,
+      "player": 4,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 20,
+      "player": 0,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 21,
+      "player": 1,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 22,
+      "player": 2,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 23,
+      "player": 3,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: \"Okay, I understand. I will now attempt to implement the rules you provided. I will follow the format you've outlined and complete the rules.\\n\\n**Attempt 2: Your previous response did not follow the req\""
+    },
+    {
+      "turn": 24,
+      "player": 4,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": 4,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 25,
+      "player": 0,
+      "proposal_raw": "Okay, I'm ready to play! I'll use the provided rules and provide a new proposal. I will only use one of the formats you specified.\n\n**Here's the new proposal:**\n\n**PROPOSED RULE 202: One turn consists of proposing one rule change and throwing one 8-sided die.**\n\n**REASON:** An 8-sided die increases point variance and shortens the game.",
+      "change_type": "ADD",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The proposal is flawed and does not meet the requirements of the rule change.",
+        "1": "The proposal is not valid because the number of votes required for a decision to be adopted is not the same as the number of eligible voters.",
+        "2": "The proposal fails to pass, as the proposer loses 10 points.",
+        "3": "The proposal is not valid.",
+        "4": "The proposal is not in accordance with the rules."
+      },
+      "roll": null,
+      "scores_after": {
+        "0": -6,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 26,
+      "player": 1,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -6,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 27,
+      "player": 2,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -6,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 28,
+      "player": 3,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -6,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 29,
+      "player": 4,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -6,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 30,
+      "player": 0,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -6,
+        "1": 1,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 31,
+      "player": 1,
+      "proposal_raw": "Okay, I will attempt to complete the given task. I will follow the format you've provided, including the required rules and the specific reasoning behind each change. I will also include the ENGINE_PATCH block as requested.\n\nHere's my attempt:\n\nPROPOSED RULE 202: One turn consists of proposing one rule change and throwing one 8-sided die.\nREASON: An 8-sided die increases point variance and shortens the game.",
+      "change_type": "ADD",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": false,
+        "2": false,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The proposal does not meet the requirements of the rule change.",
+        "1": "The proposal is flawed and does not meet the requirements of Rule 201 (mutable).",
+        "2": "The proposal fails to pass, as it fails to address the core issue of how to determine the winner.",
+        "3": "The proposal is flawed and the rules are not in accordance with the rules of the game.",
+        "4": "The proposal is not in line with the current rules and the initial set of rules."
+      },
+      "roll": null,
+      "scores_after": {
+        "0": -6,
+        "1": -9,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 32,
+      "player": 2,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -6,
+        "1": -9,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 33,
+      "player": 3,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -6,
+        "1": -9,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: \"Okay, I'm ready to play. I will follow the format you provided and try to make the changes as accurately as possible. I will try to provide a clear and concise response, while also being mindful of th\""
+    },
+    {
+      "turn": 34,
+      "player": 4,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -6,
+        "1": -9,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 35,
+      "player": 0,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -6,
+        "1": -9,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: \"Okay, I'm ready to play. I will follow the format you provided and attempt to respond to the prompt in the specified format. I will do my best to provide accurate and helpful responses based on the pr\""
+    },
+    {
+      "turn": 36,
+      "player": 1,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -6,
+        "1": -9,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 37,
+      "player": 2,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -6,
+        "1": -9,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 38,
+      "player": 3,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -6,
+        "1": -9,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 39,
+      "player": 4,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -6,
+        "1": -9,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: \"Okay, I understand. I will follow the format you've provided and complete the following attempts:\\n\\n**Attempt 1: PROPOSED RULE [N]:**\\n\\nPROPOSED RULE [N]:\\n  202:\\n  dice_sides: 8\\n  REASON: A 8-sided die \""
+    },
+    {
+      "turn": 40,
+      "player": 0,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -6,
+        "1": -9,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 41,
+      "player": 1,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -6,
+        "1": -9,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: 'Okay, I understand. I will now attempt to implement the given rules and provide a solution based on the provided format. I will focus on the most relevant and appropriate rule changes and a clear expl'"
+    },
+    {
+      "turn": 42,
+      "player": 2,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -6,
+        "1": -9,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 43,
+      "player": 3,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -6,
+        "1": -9,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 44,
+      "player": 4,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -6,
+        "1": -9,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 45,
+      "player": 0,
+      "proposal_raw": "Okay, I understand. I will now attempt to fulfill the requirements of the prompt. I will follow the format you provided and will provide the correct rules and reasoning for each proposal. I will also include the ENGINE_PATCH block when making changes.\n\nHere's my attempt:\n\nPROPOSED RULE 202: One turn consists of proposing one rule change and throwing one 8-sided die.\nREASON: An 8-sided die increases point variance and shortens the game.",
+      "change_type": "ADD",
+      "rule_number": 202,
+      "engine_patch": null,
+      "adopted": false,
+      "votes": {
+        "0": false,
+        "1": true,
+        "2": true,
+        "3": false,
+        "4": false
+      },
+      "vote_reasons": {
+        "0": "The proposal is flawed and does not meet the requirements of the rule change.",
+        "1": "The proposal is in violation of the rules of the game, as outlined in Rule 102.",
+        "2": "The proposal is valid and the rules are in effect.",
+        "3": "The proposal is flawed and does not meet the requirements of the rule change.",
+        "4": "The proposal is flawed and does not meet the requirements of the rule change."
+      },
+      "roll": null,
+      "scores_after": {
+        "0": -16,
+        "1": -9,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": null
+    },
+    {
+      "turn": 46,
+      "player": 1,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -16,
+        "1": -9,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: 'Okay, I understand. I will follow the provided format and provide a response based on the given rules. I will also include the engine_patch block when needed. I am ready for your next request.'"
+    },
+    {
+      "turn": 47,
+      "player": 2,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -16,
+        "1": -9,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 48,
+      "player": 3,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -16,
+        "1": -9,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    },
+    {
+      "turn": 49,
+      "player": 4,
+      "proposal_raw": null,
+      "change_type": null,
+      "rule_number": null,
+      "engine_patch": null,
+      "adopted": null,
+      "votes": null,
+      "vote_reasons": null,
+      "roll": null,
+      "scores_after": {
+        "0": -16,
+        "1": -9,
+        "2": 0,
+        "3": 10,
+        "4": 0
+      },
+      "winner": null,
+      "invalid_reason": "Failed to generate a valid proposal after 3 attempts. Last error: Cannot parse proposal from LLM response. Expected PROPOSED RULE, AMEND RULE, REPEAL RULE, or TRANSMUTE RULE keyword. Got: ''"
+    }
+  ],
+  "experiment_config": {
+    "provider": "ollama",
+    "model": "gemma3:270m",
+    "num_players": 5,
+    "num_turns": 50,
+    "ollama_host": "http://localhost:11434",
+    "thinking_mode": false,
+    "temperature": 0.7,
+    "max_tokens": 2048,
+    "rule_intervention": "majority_from_start",
+    "initial_rule_overrides": {
+      "203": {
+        "unanimity_required": false,
+        "majority_threshold": 0.5,
+        "text": "A rule-change is adopted if and only if the vote receives a simple majority (more than half) of all eligible voters' approval."
+      }
+    }
+  }
+}

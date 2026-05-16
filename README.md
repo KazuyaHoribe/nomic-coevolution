@@ -331,19 +331,6 @@ does not enforce a blanket non-negativity rule.
 
 ---
 
-## Citation
-
-```bibtex
-@article{horibe2026rule_game_coevolution,
-  title   = {Rule-Game Co-Evolution in Self-Amending Games:
-             A Cross-Family, Scale-Controlled Study of LLM Agents},
-  author  = {Horibe, Kazuya and Hatakeyama, Masaomi and
-             Masumoto, Gen and Romero, Peter},
-  journal = {(under review)},
-  year    = {2026}
-}
-```
-
 ## License
 
 MIT — see [LICENSE](LICENSE).
